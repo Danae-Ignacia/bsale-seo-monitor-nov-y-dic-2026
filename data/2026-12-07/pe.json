@@ -12,11 +12,11 @@
   "errors4xx5xx": 4,
   "redirects": 0,
   "withJsonLd": 58,
-  "avgResponseMs": 374,
+  "avgResponseMs": 315,
   "issuesBySeverity": {
    "alta": 4,
    "media": 47,
-   "baja": 301
+   "baja": 298
   }
  },
  "robots": {
@@ -91,8 +91,8 @@
    "strategy": "mobile",
    "score": 83,
    "lab": {
-    "LCP": 4654.0601453057725,
-    "CLS": 0,
+    "LCP": 4729.099191258574,
+    "CLS": 0.002883513593306616,
     "TBT": 0
    },
    "fieldPage": {
@@ -130,9 +130,9 @@
   {
    "url": "https://www.bsale.com.pe/sheet/precios",
    "strategy": "mobile",
-   "score": 87,
+   "score": 85,
    "lab": {
-    "LCP": 4054.577789884832,
+    "LCP": 4354.03184557723,
     "CLS": 0.002413649720381543,
     "TBT": 0
    },
@@ -167,11 +167,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 44,
+   "score": 52,
    "lab": {
-    "LCP": 10734.196286815806,
-    "CLS": 0.6826649192339228,
-    "TBT": 216
+    "LCP": 10058.435048159332,
+    "CLS": 0.0027999400328706913,
+    "TBT": 747.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -194,11 +194,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 46,
+   "score": 33,
    "lab": {
-    "LCP": 22078.15788328694,
+    "LCP": 17657.435734064435,
     "CLS": 0,
-    "TBT": 383.998679494769
+    "TBT": 1013
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -221,11 +221,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
    "strategy": "mobile",
-   "score": 27,
+   "score": 51,
    "lab": {
-    "LCP": 24496.002630321665,
-    "CLS": 0.2825801394905148,
-    "TBT": 556
+    "LCP": 20132.403967016362,
+    "CLS": 0.08721136196350465,
+    "TBT": 426
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -248,11 +248,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 48,
+   "score": 61,
    "lab": {
-    "LCP": 25840.731302835222,
-    "CLS": 0,
-    "TBT": 335
+    "LCP": 9382.220974820735,
+    "CLS": 0.04346524858916492,
+    "TBT": 120.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -275,11 +275,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 30,
+   "score": 44,
    "lab": {
-    "LCP": 21086.394805547538,
-    "CLS": 0.02790372182499199,
-    "TBT": 1277.5
+    "LCP": 6692.187281370647,
+    "CLS": 0.02817785686372573,
+    "TBT": 1109.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -300,6 +300,9 @@
    "lcpElement": null
   }
  ],
+ "gsc": {
+  "skipped": "Sin GSC_SERVICE_ACCOUNT_JSON"
+ },
  "keyPages": [
   {
    "url": "https://www.bsale.com.pe/",
@@ -2869,36 +2872,15 @@
   {
    "code": "lab_score_low",
    "severity": "baja",
-   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
-   "detail": "Lighthouse mobile: 44/100 (laboratorio, referencial)",
-   "id": "lab_score_low|https://www.bsale.com.pe/sheet/plan-punto-venta"
-  },
-  {
-   "code": "lab_score_low",
-   "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
-   "detail": "Lighthouse mobile: 46/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 33/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.pe/sheet/facturaelectronica"
   },
   {
    "code": "lab_score_low",
    "severity": "baja",
-   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
-   "detail": "Lighthouse mobile: 48/100 (laboratorio, referencial)",
-   "id": "lab_score_low|https://www.bsale.com.pe/sheet/sistemadeinventario"
-  },
-  {
-   "code": "lab_score_low",
-   "severity": "baja",
-   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
-   "detail": "Lighthouse mobile: 27/100 (laboratorio, referencial)",
-   "id": "lab_score_low|https://www.bsale.com.pe/sheet/softwaredeventa"
-  },
-  {
-   "code": "lab_score_low",
-   "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
-   "detail": "Lighthouse mobile: 30/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 44/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.pe/sheet/tiendaonline-b"
   }
  ]

@@ -2,9 +2,9 @@
 
 | Sitio | URLs | 🔴 Alta | 🟠 Media | ⚪ Baja | Nuevos vs anterior |
 |---|---|---|---|---|---|
-| Bsale Chile | 269 | 7 | 21 | 287 | — |
-| Bsale Perú | 240 | 4 | 47 | 301 | — |
-| Bsale México | 294 | 1 | 51 | 381 | — |
+| Bsale Chile | 269 | 2 | 21 | 294 | — |
+| Bsale Perú | 240 | 4 | 47 | 298 | — |
+| Bsale México | 294 | 1 | 51 | 380 | — |
 
 > Datos medidos automáticamente. Las causas y prioridades deben validarse antes de actuar.
 
@@ -12,9 +12,13 @@
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 269 | 270 | 263 | 7 | 0 | 54 | 576 ms | 7 | 21 | 287 |
+| 269 | 270 | 268 | 2 | 0 | 55 | 325 ms | 2 | 21 | 294 |
 
 _Primera ejecución: aún no hay semana anterior para comparar._
+
+### Search Console — últimos 28 días
+
+_No disponible: Sin GSC_SERVICE_ACCOUNT_JSON_
 
 ### Rastreo para buscadores e IA
 
@@ -25,12 +29,12 @@ _Primera ejecución: aún no hay semana anterior para comparar._
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 1934 ms | 🟢 164 ms | 🟢 0.00 | 83 | — |
+| `/` | 🟢 1934 ms | 🟢 164 ms | 🟢 0.00 | 94 | — |
 | `/sheet/precios` | 🟢 2358 ms | 🟢 199 ms | 🟢 0.00 | 100 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 58 | — |
-| `/sheet/facturaelectronica` | — | — | — | 83 | — |
-| `/sheet/boletaelectronica` | — | — | — | 87 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 56 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 56 | — |
+| `/sheet/facturaelectronica` | — | — | — | 91 | — |
+| `/sheet/boletaelectronica` | — | — | — | 86 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 69 | — |
 | `/sheet/tiendaonline-b` | — | — | — | 86 | — |
 
 Origen completo (usuarios reales): LCP 🟠 2721 ms · INP 🟠 204 ms · CLS 🟢 0.00
@@ -51,15 +55,10 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 ### Problemas detectados
 
-<details><summary>🔴 <b>URL con error 4xx/5xx en sitemap</b> — 7</summary>
+<details><summary>🔴 <b>URL con error 4xx/5xx en sitemap</b> — 2</summary>
 
 - `/brand/principales` — Responde 404 y está en el sitemap
 - `/brand/bsale` — Responde 404 y está en el sitemap
-- `/article/tipos-de-pago-online` — Responde 502 y está en el sitemap
-- `/article/tu-ruta-como-embajador-de-bsale-comienza-ahora` — Responde 502 y está en el sitemap
-- `/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile` — Responde 502 y está en el sitemap
-- `/article/guia-de-despacho-que-es-y-como-crearla` — Responde 502 y está en el sitemap
-- `/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio` — Responde 502 y está en el sitemap
 
 </details>
 
@@ -124,7 +123,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>⚪ <b>Imágenes sin alt</b> — 128</summary>
+<details><summary>⚪ <b>Imágenes sin alt</b> — 133</summary>
 
 - `/sheet/facturaelectronica` — 10 de 14 imágenes sin atributo alt
 - `/sheet/boletaelectronica` — 10 de 22 imágenes sin atributo alt
@@ -151,11 +150,11 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui` — 1 de 12 imágenes sin atributo alt
 - `/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale` — 1 de 14 imágenes sin atributo alt
 - `/article/que-es-el-reporte-consumo-de-folios-rcof` — 1 de 11 imágenes sin atributo alt
-- … y 103 más (ver data/2026-12-07/cl.json)
+- … y 108 más (ver data/2026-12-07/cl.json)
 
 </details>
 
-<details><summary>⚪ <b>Title muy corto o muy largo</b> — 125</summary>
+<details><summary>⚪ <b>Title muy corto o muy largo</b> — 127</summary>
 
 - `/sheet/sistemadeinventario` — Title de 67 caracteres: "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale"
 - `/sheet/controldeinventario-b` — Title de 67 caracteres: "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale"
@@ -182,7 +181,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days` — Title de 74 caracteres: "7 consejos para que tu ecommerce venda más en los cyber days | Bsale Chile"
 - `/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea` — Title de 75 caracteres: "¿Qué es el Ecommerce? Beneficios de tener una Tienda en Línea | Bsale Chile"
 - `/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house` — Title de 69 caracteres: "¡Conoce el caso de éxito del emprendimiento Duck House! | Bsale Chile"
-- … y 100 más (ver data/2026-12-07/cl.json)
+- … y 102 más (ver data/2026-12-07/cl.json)
 
 </details>
 
@@ -249,9 +248,13 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 240 | 241 | 237 | 4 | 0 | 58 | 374 ms | 4 | 47 | 301 |
+| 240 | 241 | 237 | 4 | 0 | 58 | 315 ms | 4 | 47 | 298 |
 
 _Primera ejecución: aún no hay semana anterior para comparar._
+
+### Search Console — últimos 28 días
+
+_No disponible: Sin GSC_SERVICE_ACCOUNT_JSON_
 
 ### Rastreo para buscadores e IA
 
@@ -263,12 +266,12 @@ _Primera ejecución: aún no hay semana anterior para comparar._
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
 | `/` | 🟢 1868 ms | 🟠 203 ms | 🟢 0.00 | 83 | — |
-| `/sheet/precios` | 🟢 1932 ms | — | 🟢 0.00 | 87 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 44 | — |
-| `/sheet/facturaelectronica` | — | — | — | 46 | — |
-| `/sheet/softwaredeventa` | — | — | — | 27 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 48 | — |
-| `/sheet/tiendaonline-b` | — | — | — | 30 | — |
+| `/sheet/precios` | 🟢 1932 ms | — | 🟢 0.00 | 85 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 52 | — |
+| `/sheet/facturaelectronica` | — | — | — | 33 | — |
+| `/sheet/softwaredeventa` | — | — | — | 51 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 61 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 44 | — |
 
 Origen completo (usuarios reales): LCP 🟢 1961 ms · INP 🟢 196 ms · CLS 🟢 0.00
 
@@ -475,21 +478,18 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 5</summary>
-
-- `/sheet/plan-punto-venta` — Lighthouse mobile: 44/100 (laboratorio, referencial)
-- `/sheet/facturaelectronica` — Lighthouse mobile: 46/100 (laboratorio, referencial)
-- `/sheet/sistemadeinventario` — Lighthouse mobile: 48/100 (laboratorio, referencial)
-- `/sheet/softwaredeventa` — Lighthouse mobile: 27/100 (laboratorio, referencial)
-- `/sheet/tiendaonline-b` — Lighthouse mobile: 30/100 (laboratorio, referencial)
-
-</details>
-
 <details><summary>⚪ <b>Poco texto en el HTML inicial</b> — 3</summary>
 
 - `/sheet/login-pruebas` — Solo 21 palabras en el HTML inicial
 - `/sheet/articulos` — Solo 113 palabras en el HTML inicial
 - `/product/sucursal-adicional` — Solo 244 palabras en el HTML inicial
+
+</details>
+
+<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 2</summary>
+
+- `/sheet/facturaelectronica` — Lighthouse mobile: 33/100 (laboratorio, referencial)
+- `/sheet/tiendaonline-b` — Lighthouse mobile: 44/100 (laboratorio, referencial)
 
 </details>
 
@@ -503,9 +503,13 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 294 | 294 | 294 | 0 | 0 | 119 | 261 ms | 1 | 51 | 381 |
+| 294 | 294 | 294 | 0 | 0 | 119 | 255 ms | 1 | 51 | 380 |
 
 _Primera ejecución: aún no hay semana anterior para comparar._
+
+### Search Console — últimos 28 días
+
+_No disponible: Sin GSC_SERVICE_ACCOUNT_JSON_
 
 ### Rastreo para buscadores e IA
 
@@ -516,13 +520,13 @@ _Primera ejecución: aún no hay semana anterior para comparar._
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 2099 ms | 🟢 147 ms | 🟢 0.03 | 56 | — |
-| `/sheet/precios` | — | — | — | 87 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 46 | — |
-| `/sheet/facturaelectronica` | — | — | — | 30 | — |
-| `/sheet/softwaredeventa` | — | — | — | 61 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 54 | — |
-| `/sheet/tiendaonline-b` | — | — | — | 33 | — |
+| `/` | 🟢 2099 ms | 🟢 147 ms | 🟢 0.03 | 61 | — |
+| `/sheet/precios` | — | — | — | 80 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 56 | — |
+| `/sheet/facturaelectronica` | — | — | — | 40 | — |
+| `/sheet/softwaredeventa` | — | — | — | 59 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 62 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 40 | — |
 
 Origen completo (usuarios reales): LCP 🟢 2074 ms · INP 🟢 148 ms · CLS 🟢 0.00
 
@@ -756,11 +760,10 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 3</summary>
+<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 2</summary>
 
-- `/sheet/plan-punto-venta` — Lighthouse mobile: 46/100 (laboratorio, referencial)
-- `/sheet/facturaelectronica` — Lighthouse mobile: 30/100 (laboratorio, referencial)
-- `/sheet/tiendaonline-b` — Lighthouse mobile: 33/100 (laboratorio, referencial)
+- `/sheet/facturaelectronica` — Lighthouse mobile: 40/100 (laboratorio, referencial)
+- `/sheet/tiendaonline-b` — Lighthouse mobile: 40/100 (laboratorio, referencial)
 
 </details>
 
