@@ -12,7 +12,7 @@
   "errors4xx5xx": 4,
   "redirects": 0,
   "withJsonLd": 58,
-  "avgResponseMs": 315,
+  "avgResponseMs": 438,
   "issuesBySeverity": {
    "alta": 4,
    "media": 47,
@@ -89,11 +89,11 @@
   {
    "url": "https://www.bsale.com.pe/",
    "strategy": "mobile",
-   "score": 83,
+   "score": 94,
    "lab": {
-    "LCP": 4729.099191258574,
-    "CLS": 0.002883513593306616,
-    "TBT": 0
+    "LCP": 3155.504049684245,
+    "CLS": 0,
+    "TBT": 7
    },
    "fieldPage": {
     "category": "AVERAGE",
@@ -130,10 +130,10 @@
   {
    "url": "https://www.bsale.com.pe/sheet/precios",
    "strategy": "mobile",
-   "score": 85,
+   "score": 87,
    "lab": {
-    "LCP": 4354.03184557723,
-    "CLS": 0.002413649720381543,
+    "LCP": 4068.560733856666,
+    "CLS": 0,
     "TBT": 0
    },
    "fieldPage": {
@@ -167,11 +167,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 52,
+   "score": 62,
    "lab": {
-    "LCP": 10058.435048159332,
-    "CLS": 0.0027999400328706913,
-    "TBT": 747.5
+    "LCP": 5335.729489946118,
+    "CLS": 0.2845150144374382,
+    "TBT": 139.9999999999991
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -194,11 +194,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 33,
+   "score": 31,
    "lab": {
-    "LCP": 17657.435734064435,
+    "LCP": 18091.431536670356,
     "CLS": 0,
-    "TBT": 1013
+    "TBT": 1200.5000000000036
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -221,11 +221,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
    "strategy": "mobile",
-   "score": 51,
+   "score": 60,
    "lab": {
-    "LCP": 20132.403967016362,
-    "CLS": 0.08721136196350465,
-    "TBT": 426
+    "LCP": 20431.062594558374,
+    "CLS": 0.04545468553543275,
+    "TBT": 197.99999999999818
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -248,11 +248,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 61,
+   "score": 18,
    "lab": {
-    "LCP": 9382.220974820735,
-    "CLS": 0.04346524858916492,
-    "TBT": 120.5
+    "LCP": 21635.23195791411,
+    "CLS": 0.3696132088625042,
+    "TBT": 782.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -275,11 +275,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 44,
+   "score": 17,
    "lab": {
-    "LCP": 6692.187281370647,
-    "CLS": 0.02817785686372573,
-    "TBT": 1109.5
+    "LCP": 18724.07352934638,
+    "CLS": 0.3356269465469069,
+    "TBT": 1010.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -301,7 +301,595 @@
   }
  ],
  "gsc": {
-  "skipped": "Sin GSC_SERVICE_ACCOUNT_JSON"
+  "property": "https://www.bsale.com.pe/",
+  "period": {
+   "startDate": "2026-11-07",
+   "endDate": "2026-12-04"
+  },
+  "previousPeriod": {
+   "startDate": "2026-10-10",
+   "endDate": "2026-11-06"
+  },
+  "totals": {
+   "clicks": 11172,
+   "impressions": 237054,
+   "ctr": 4.71,
+   "position": 7.6,
+   "clicksPrev": 11501,
+   "impressionsPrev": 244843,
+   "ctrPrev": 4.7,
+   "positionPrev": 6.7
+  },
+  "topQueries": [
+   {
+    "key": "bsale",
+    "clicks": 7703,
+    "impressions": 16856,
+    "ctr": 45.7,
+    "position": 1.3,
+    "clicksPrev": 7869,
+    "positionPrev": 1.3
+   },
+   {
+    "key": "bsale peru",
+    "clicks": 603,
+    "impressions": 1651,
+    "ctr": 36.52,
+    "position": 1.5,
+    "clicksPrev": 813,
+    "positionPrev": 1.4
+   },
+   {
+    "key": "besale",
+    "clicks": 175,
+    "impressions": 297,
+    "ctr": 58.92,
+    "position": 1.1,
+    "clicksPrev": 198,
+    "positionPrev": 1.4
+   },
+   {
+    "key": "bsale perú",
+    "clicks": 76,
+    "impressions": 102,
+    "ctr": 74.51,
+    "position": 1,
+    "clicksPrev": 78,
+    "positionPrev": 1
+   },
+   {
+    "key": "basale",
+    "clicks": 71,
+    "impressions": 111,
+    "ctr": 63.96,
+    "position": 1.5,
+    "clicksPrev": 51,
+    "positionPrev": 1.9
+   },
+   {
+    "key": "b sale",
+    "clicks": 69,
+    "impressions": 192,
+    "ctr": 35.94,
+    "position": 1.5,
+    "clicksPrev": 59,
+    "positionPrev": 3.3
+   },
+   {
+    "key": "bsale app",
+    "clicks": 54,
+    "impressions": 109,
+    "ctr": 49.54,
+    "position": 1.1,
+    "clicksPrev": 54,
+    "positionPrev": 1
+   },
+   {
+    "key": "betsale",
+    "clicks": 38,
+    "impressions": 200,
+    "ctr": 19,
+    "position": 1.9,
+    "clicksPrev": 32,
+    "positionPrev": 2.1
+   },
+   {
+    "key": "be sale",
+    "clicks": 35,
+    "impressions": 89,
+    "ctr": 39.33,
+    "position": 1.7,
+    "clicksPrev": 8,
+    "positionPrev": 3.7
+   },
+   {
+    "key": "bsale precios",
+    "clicks": 23,
+    "impressions": 54,
+    "ctr": 42.59,
+    "position": 9.8,
+    "clicksPrev": 18,
+    "positionPrev": 11.9
+   },
+   {
+    "key": "bsale login",
+    "clicks": 21,
+    "impressions": 9938,
+    "ctr": 0.21,
+    "position": 3.3,
+    "clicksPrev": 56,
+    "positionPrev": 3.1
+   },
+   {
+    "key": "bsale.com",
+    "clicks": 18,
+    "impressions": 32,
+    "ctr": 56.25,
+    "position": 2.3,
+    "clicksPrev": 4,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "bssle",
+    "clicks": 17,
+    "impressions": 25,
+    "ctr": 68,
+    "position": 1.1,
+    "clicksPrev": 22,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "baale",
+    "clicks": 16,
+    "impressions": 22,
+    "ctr": 72.73,
+    "position": 1,
+    "clicksPrev": 16,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "basle",
+    "clicks": 15,
+    "impressions": 39,
+    "ctr": 38.46,
+    "position": 1.1,
+    "clicksPrev": 16,
+    "positionPrev": 1.5
+   }
+  ],
+  "topPages": [
+   {
+    "key": "https://www.bsale.com.pe/",
+    "clicks": 9339,
+    "impressions": 41186,
+    "ctr": 22.68,
+    "position": 3,
+    "clicksPrev": 9735,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/10-negocios-rentables-para-emprender-en-peru",
+    "clicks": 681,
+    "impressions": 32516,
+    "ctr": 2.09,
+    "position": 4.6,
+    "clicksPrev": 437,
+    "positionPrev": 4.6
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/precios",
+    "clicks": 190,
+    "impressions": 19727,
+    "ctr": 0.96,
+    "position": 1.4,
+    "clicksPrev": 191,
+    "positionPrev": 1.4
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno",
+    "clicks": 147,
+    "impressions": 26672,
+    "ctr": 0.55,
+    "position": 4.5,
+    "clicksPrev": 166,
+    "positionPrev": 4.5
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/como-validar-y-consultar-comprobantes-electronicos",
+    "clicks": 81,
+    "impressions": 2277,
+    "ctr": 3.56,
+    "position": 8.6,
+    "clicksPrev": 91,
+    "positionPrev": 9.2
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/centro-ayuda",
+    "clicks": 59,
+    "impressions": 1240,
+    "ctr": 4.76,
+    "position": 3.4,
+    "clicksPrev": 36,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/como-abrir-una-licoreria-en-peru-requisitos",
+    "clicks": 52,
+    "impressions": 2542,
+    "ctr": 2.05,
+    "position": 3.8,
+    "clicksPrev": 59,
+    "positionPrev": 3.8
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/12-negocios-para-emprender-los-fines-de-semana-en-peru",
+    "clicks": 36,
+    "impressions": 1049,
+    "ctr": 3.43,
+    "position": 4.2,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/que-productos-vender-en-una-ferreteria",
+    "clicks": 32,
+    "impressions": 31502,
+    "ctr": 0.1,
+    "position": 11.1,
+    "clicksPrev": 29,
+    "positionPrev": 5.2
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/plantillas-ecommerce",
+    "clicks": 28,
+    "impressions": 78,
+    "ctr": 35.9,
+    "position": 4,
+    "clicksPrev": 0,
+    "positionPrev": 2.7
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/como-formalizar-una-empresa-en-peru-guia-paso-a-paso",
+    "clicks": 21,
+    "impressions": 3604,
+    "ctr": 0.58,
+    "position": 6.2,
+    "clicksPrev": 11,
+    "positionPrev": 4.9
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/app-bsale",
+    "clicks": 20,
+    "impressions": 16287,
+    "ctr": 0.12,
+    "position": 1.2,
+    "clicksPrev": 17,
+    "positionPrev": 1.3
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/por-que-bsale",
+    "clicks": 18,
+    "impressions": 17037,
+    "ctr": 0.11,
+    "position": 1.2,
+    "clicksPrev": 11,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "https://www.bsale.com.pe/sheet/trabaja-con-nosotros",
+    "clicks": 18,
+    "impressions": 244,
+    "ctr": 7.38,
+    "position": 2.3,
+    "clicksPrev": 14,
+    "positionPrev": 1.9
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/como-iniciar-un-negocio-de-venta-de-celulares-en-peru",
+    "clicks": 17,
+    "impressions": 801,
+    "ctr": 2.12,
+    "position": 4.5,
+    "clicksPrev": 0,
+    "positionPrev": null
+   }
+  ],
+  "opportunities": [
+   {
+    "key": "factura peruana",
+    "clicks": 1,
+    "impressions": 11112,
+    "ctr": 0.01,
+    "position": 5.4,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "regimenes tributarios",
+    "clicks": 5,
+    "impressions": 1825,
+    "ctr": 0.27,
+    "position": 4.5,
+    "clicksPrev": 3,
+    "positionPrev": 5.8
+   },
+   {
+    "key": "nota de debito",
+    "clicks": 1,
+    "impressions": 766,
+    "ctr": 0.13,
+    "position": 4.6,
+    "clicksPrev": 6,
+    "positionPrev": 3
+   },
+   {
+    "key": "bisel",
+    "clicks": 5,
+    "impressions": 552,
+    "ctr": 0.91,
+    "position": 6.4,
+    "clicksPrev": 11,
+    "positionPrev": 7.5
+   },
+   {
+    "key": "regimenes tributarios sunat",
+    "clicks": 1,
+    "impressions": 420,
+    "ctr": 0.24,
+    "position": 4.6,
+    "clicksPrev": 2,
+    "positionPrev": 5.5
+   },
+   {
+    "key": "sistema de ventas",
+    "clicks": 14,
+    "impressions": 346,
+    "ctr": 4.05,
+    "position": 5.8,
+    "clicksPrev": 9,
+    "positionPrev": 5.4
+   },
+   {
+    "key": "negocios",
+    "clicks": 1,
+    "impressions": 311,
+    "ctr": 0.32,
+    "position": 4.3,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "boleta electronica",
+    "clicks": 0,
+    "impressions": 247,
+    "ctr": 0,
+    "position": 9.7,
+    "clicksPrev": 1,
+    "positionPrev": 10.2
+   },
+   {
+    "key": "amaru superfoods",
+    "clicks": 0,
+    "impressions": 221,
+    "ctr": 0,
+    "position": 6.9,
+    "clicksPrev": 0,
+    "positionPrev": 7.2
+   },
+   {
+    "key": "factura de contingencia",
+    "clicks": 1,
+    "impressions": 171,
+    "ctr": 0.58,
+    "position": 6,
+    "clicksPrev": 1,
+    "positionPrev": 7.8
+   }
+  ],
+  "losers": [
+   {
+    "key": "bsale peru",
+    "clicks": 603,
+    "impressions": 1651,
+    "ctr": 36.52,
+    "position": 1.5,
+    "clicksPrev": 813,
+    "positionPrev": 1.4,
+    "delta": -210
+   },
+   {
+    "key": "bsale",
+    "clicks": 7703,
+    "impressions": 16856,
+    "ctr": 45.7,
+    "position": 1.3,
+    "clicksPrev": 7869,
+    "positionPrev": 1.3,
+    "delta": -166
+   },
+   {
+    "key": "bsale login",
+    "clicks": 21,
+    "impressions": 9938,
+    "ctr": 0.21,
+    "position": 3.3,
+    "clicksPrev": 56,
+    "positionPrev": 3.1,
+    "delta": -35
+   },
+   {
+    "key": "besale",
+    "clicks": 175,
+    "impressions": 297,
+    "ctr": 58.92,
+    "position": 1.1,
+    "clicksPrev": 198,
+    "positionPrev": 1.4,
+    "delta": -23
+   },
+   {
+    "key": "planes bsale",
+    "clicks": 13,
+    "impressions": 16,
+    "ctr": 81.25,
+    "position": 1,
+    "clicksPrev": 29,
+    "positionPrev": 1.3,
+    "delta": -16
+   },
+   {
+    "key": "como ser un experto en ventas",
+    "clicks": 1,
+    "impressions": 89,
+    "ctr": 1.12,
+    "position": 6.8,
+    "clicksPrev": 11,
+    "positionPrev": 7.4,
+    "delta": -10
+   },
+   {
+    "key": "bsale planes",
+    "clicks": 4,
+    "impressions": 9,
+    "ctr": 44.44,
+    "position": 1,
+    "clicksPrev": 13,
+    "positionPrev": 1.7,
+    "delta": -9
+   },
+   {
+    "key": "bisel",
+    "clicks": 5,
+    "impressions": 552,
+    "ctr": 0.91,
+    "position": 6.4,
+    "clicksPrev": 11,
+    "positionPrev": 7.5,
+    "delta": -6
+   },
+   {
+    "key": "bsale login peru",
+    "clicks": 2,
+    "impressions": 996,
+    "ctr": 0.2,
+    "position": 2.3,
+    "clicksPrev": 8,
+    "positionPrev": 2.8,
+    "delta": -6
+   },
+   {
+    "key": "bssle",
+    "clicks": 17,
+    "impressions": 25,
+    "ctr": 68,
+    "position": 1.1,
+    "clicksPrev": 22,
+    "positionPrev": 1.1,
+    "delta": -5
+   }
+  ],
+  "pageLosers": [
+   {
+    "key": "https://www.bsale.com.pe/",
+    "clicks": 9339,
+    "impressions": 41186,
+    "ctr": 22.68,
+    "position": 3,
+    "clicksPrev": 9735,
+    "positionPrev": 2.9,
+    "delta": -396
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio",
+    "clicks": 0,
+    "impressions": 43,
+    "ctr": 0,
+    "position": 5.7,
+    "clicksPrev": 36,
+    "positionPrev": 5.3,
+    "delta": -36
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/que-es-una-nota-de-debito-y-en-que-casos-usarla",
+    "clicks": 16,
+    "impressions": 3552,
+    "ctr": 0.45,
+    "position": 4.8,
+    "clicksPrev": 43,
+    "positionPrev": 3.9,
+    "delta": -27
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno",
+    "clicks": 147,
+    "impressions": 26672,
+    "ctr": 0.55,
+    "position": 4.5,
+    "clicksPrev": 166,
+    "positionPrev": 4.5,
+    "delta": -19
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/cuales-son-los-mejores-sistemas-de-facturacion-electronica",
+    "clicks": 5,
+    "impressions": 845,
+    "ctr": 0.59,
+    "position": 15,
+    "clicksPrev": 23,
+    "positionPrev": 9.5,
+    "delta": -18
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce",
+    "clicks": 5,
+    "impressions": 591,
+    "ctr": 0.85,
+    "position": 13.2,
+    "clicksPrev": 20,
+    "positionPrev": 7.5,
+    "delta": -15
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/con-que-frecuencia-se-debe-realizar-un-inventario",
+    "clicks": 3,
+    "impressions": 1356,
+    "ctr": 0.22,
+    "position": 5.1,
+    "clicksPrev": 17,
+    "positionPrev": 4.7,
+    "delta": -14
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/inventario-de-almacen-entradas-y-salidas",
+    "clicks": 8,
+    "impressions": 872,
+    "ctr": 0.92,
+    "position": 9.6,
+    "clicksPrev": 21,
+    "positionPrev": 6.5,
+    "delta": -13
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/aprende-a-vender-como-un-experto-con-estos-tips",
+    "clicks": 2,
+    "impressions": 1238,
+    "ctr": 0.16,
+    "position": 10.2,
+    "clicksPrev": 15,
+    "positionPrev": 8.2,
+    "delta": -13
+   },
+   {
+    "key": "https://www.bsale.com.pe/article/como-validar-y-consultar-comprobantes-electronicos",
+    "clicks": 81,
+    "impressions": 2277,
+    "ctr": 3.56,
+    "position": 8.6,
+    "clicksPrev": 91,
+    "positionPrev": 9.2,
+    "delta": -10
+   }
+  ]
  },
  "keyPages": [
   {
@@ -311,7 +899,7 @@
    "h1": [
     "Controla tu inventario con un sistema de ventas para pymes del Perú"
    ],
-   "wordCount": 820,
+   "wordCount": 818,
    "jsonLdTypes": [
     "Organization",
     "ContactPoint",
@@ -2303,13 +2891,6 @@
    "id": "title_length|https://www.bsale.com.pe/article/inventario-de-ferreteria-como-organizar-miles-de-productos"
   },
   {
-   "code": "title_length",
-   "severity": "baja",
-   "url": "https://www.bsale.com.pe/article/como-conseguir-financiamiento-para-tu-negocio-en-peru",
-   "detail": "Title de 66 caracteres: \"Cómo conseguir financiamiento para tu negocio en Perú | Bsale Perú\"",
-   "id": "title_length|https://www.bsale.com.pe/article/como-conseguir-financiamiento-para-tu-negocio-en-peru"
-  },
-  {
    "code": "h1_missing",
    "severity": "media",
    "url": "https://www.bsale.com.pe/product/activacion-sucursal-adicional",
@@ -2873,15 +3454,22 @@
    "code": "lab_score_low",
    "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
-   "detail": "Lighthouse mobile: 33/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 31/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.pe/sheet/facturaelectronica"
   },
   {
    "code": "lab_score_low",
    "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
-   "detail": "Lighthouse mobile: 44/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 17/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "Lighthouse mobile: 18/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/sistemadeinventario"
   }
  ]
 }

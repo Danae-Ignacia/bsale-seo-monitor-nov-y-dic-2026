@@ -12,11 +12,11 @@
   "errors4xx5xx": 0,
   "redirects": 0,
   "withJsonLd": 119,
-  "avgResponseMs": 255,
+  "avgResponseMs": 316,
   "issuesBySeverity": {
    "alta": 1,
    "media": 51,
-   "baja": 380
+   "baja": 381
   }
  },
  "robots": {
@@ -89,11 +89,11 @@
   {
    "url": "https://www.bsale.com.mx/",
    "strategy": "mobile",
-   "score": 61,
+   "score": 77,
    "lab": {
-    "LCP": 4019.0544649794583,
-    "CLS": 0.000009233020401796109,
-    "TBT": 480.9999999999991
+    "LCP": 2853.5683805713625,
+    "CLS": 0.05268975064777214,
+    "TBT": 431.5
    },
    "fieldPage": {
     "category": "AVERAGE",
@@ -130,11 +130,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/precios",
    "strategy": "mobile",
-   "score": 80,
+   "score": 76,
    "lab": {
-    "LCP": 958.0034144750025,
-    "CLS": 0.003337409548158517,
-    "TBT": 866.5
+    "LCP": 1006.003888213368,
+    "CLS": 0,
+    "TBT": 1201.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -157,11 +157,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 56,
+   "score": 49,
    "lab": {
-    "LCP": 9532.691219322578,
-    "CLS": 0.16959738060996213,
-    "TBT": 390.5
+    "LCP": 11333.840880368927,
+    "CLS": 0.04810803320013977,
+    "TBT": 1174
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -184,11 +184,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 40,
+   "score": 38,
    "lab": {
-    "LCP": 5101.13978556831,
+    "LCP": 27844.85684781906,
     "CLS": 0,
-    "TBT": 2306.5
+    "TBT": 683.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -211,11 +211,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
    "strategy": "mobile",
-   "score": 59,
+   "score": 55,
    "lab": {
-    "LCP": 2257.605051700905,
+    "LCP": 2364.494287182902,
     "CLS": 0.07321576307433852,
-    "TBT": 1563.5
+    "TBT": 3108
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -238,11 +238,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 62,
+   "score": 61,
    "lab": {
-    "LCP": 3612.3848992063513,
+    "LCP": 4507.026595398987,
     "CLS": 0.1283295420517201,
-    "TBT": 932.4999820719695
+    "TBT": 664.9998007195636
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -265,11 +265,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 40,
+   "score": 35,
    "lab": {
-    "LCP": 13088.695895238496,
-    "CLS": 0.09719663130823963,
-    "TBT": 1041.5
+    "LCP": 15305.81671044125,
+    "CLS": 0.04617268282825428,
+    "TBT": 2763
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -291,7 +291,7 @@
   }
  ],
  "gsc": {
-  "skipped": "Sin GSC_SERVICE_ACCOUNT_JSON"
+  "skipped": "La cuenta de servicio no tiene acceso a bsale.com.mx en Search Console (agrega monitor-seo-2026@monitoreo-semanal-geo-bsale.iam.gserviceaccount.com como usuario de la propiedad)"
  },
  "keyPages": [
   {
@@ -3437,14 +3437,21 @@
    "code": "lab_score_low",
    "severity": "baja",
    "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
-   "detail": "Lighthouse mobile: 40/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 38/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.mx/sheet/facturaelectronica"
   },
   {
    "code": "lab_score_low",
    "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "Lighthouse mobile: 49/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
    "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
-   "detail": "Lighthouse mobile: 40/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 35/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.mx/sheet/tiendaonline-b"
   }
  ]

@@ -12,7 +12,7 @@
   "errors4xx5xx": 2,
   "redirects": 0,
   "withJsonLd": 55,
-  "avgResponseMs": 325,
+  "avgResponseMs": 666,
   "issuesBySeverity": {
    "alta": 2,
    "media": 21,
@@ -92,11 +92,11 @@
   {
    "url": "https://www.bsale.cl/",
    "strategy": "mobile",
-   "score": 94,
+   "score": 93,
    "lab": {
-    "LCP": 3158.5045540128363,
-    "CLS": 0.002565932630264276,
-    "TBT": 0
+    "LCP": 3165.5063489319687,
+    "CLS": 0,
+    "TBT": 7
    },
    "fieldPage": {
     "category": "AVERAGE",
@@ -135,9 +135,9 @@
    "strategy": "mobile",
    "score": 100,
    "lab": {
-    "LCP": 983.0072611388896,
+    "LCP": 984.0047293203988,
     "CLS": 0,
-    "TBT": 13
+    "TBT": 62
    },
    "fieldPage": {
     "category": "SLOW",
@@ -174,11 +174,11 @@
   {
    "url": "https://www.bsale.cl/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 56,
+   "score": 68,
    "lab": {
-    "LCP": 10512.389990276282,
-    "CLS": 0.2689454122798909,
-    "TBT": 175
+    "LCP": 4884.07593755732,
+    "CLS": 0.2350191658287212,
+    "TBT": 80.99999999999955
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -201,10 +201,10 @@
   {
    "url": "https://www.bsale.cl/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 91,
+   "score": 72,
    "lab": {
-    "LCP": 2931.8631361340094,
-    "CLS": 0.08966488713369522,
+    "LCP": 3457.6096625909995,
+    "CLS": 0.3480986610069332,
     "TBT": 0
    },
    "fieldPage": null,
@@ -230,8 +230,8 @@
    "strategy": "mobile",
    "score": 86,
    "lab": {
-    "LCP": 3683.8601780139074,
-    "CLS": 0.08966488713369522,
+    "LCP": 3683.6003604519283,
+    "CLS": 0.08984587001122787,
     "TBT": 0
    },
    "fieldPage": null,
@@ -255,10 +255,10 @@
   {
    "url": "https://www.bsale.cl/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 69,
+   "score": 67,
    "lab": {
-    "LCP": 7059.177818832806,
-    "CLS": 0.1484830076482457,
+    "LCP": 7530.915029224505,
+    "CLS": 0,
     "TBT": 0
    },
    "fieldPage": null,
@@ -282,11 +282,11 @@
   {
    "url": "https://www.bsale.cl/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 86,
+   "score": 85,
    "lab": {
-    "LCP": 3219.0426711906766,
+    "LCP": 3759.3536598682813,
     "CLS": 0.07773179651247769,
-    "TBT": 13
+    "TBT": 0
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -308,7 +308,595 @@
   }
  ],
  "gsc": {
-  "skipped": "Sin GSC_SERVICE_ACCOUNT_JSON"
+  "property": "https://www.bsale.cl/",
+  "period": {
+   "startDate": "2026-11-07",
+   "endDate": "2026-12-04"
+  },
+  "previousPeriod": {
+   "startDate": "2026-10-10",
+   "endDate": "2026-11-06"
+  },
+  "totals": {
+   "clicks": 34312,
+   "impressions": 305212,
+   "ctr": 11.24,
+   "position": 5.6,
+   "clicksPrev": 35850,
+   "impressionsPrev": 310195,
+   "ctrPrev": 11.56,
+   "positionPrev": 5.4
+  },
+  "topQueries": [
+   {
+    "key": "bsale",
+    "clicks": 25422,
+    "impressions": 46221,
+    "ctr": 55,
+    "position": 1.2,
+    "clicksPrev": 26193,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "bsale chile",
+    "clicks": 1746,
+    "impressions": 3433,
+    "ctr": 50.86,
+    "position": 1.2,
+    "clicksPrev": 2178,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "b sale",
+    "clicks": 307,
+    "impressions": 557,
+    "ctr": 55.12,
+    "position": 1.2,
+    "clicksPrev": 307,
+    "positionPrev": 1.5
+   },
+   {
+    "key": "besale",
+    "clicks": 285,
+    "impressions": 516,
+    "ctr": 55.23,
+    "position": 1.5,
+    "clicksPrev": 363,
+    "positionPrev": 1.3
+   },
+   {
+    "key": "bsale.cl",
+    "clicks": 175,
+    "impressions": 281,
+    "ctr": 62.28,
+    "position": 1,
+    "clicksPrev": 181,
+    "positionPrev": 1
+   },
+   {
+    "key": "basale",
+    "clicks": 173,
+    "impressions": 369,
+    "ctr": 46.88,
+    "position": 2.5,
+    "clicksPrev": 167,
+    "positionPrev": 2
+   },
+   {
+    "key": "bsale login",
+    "clicks": 160,
+    "impressions": 29300,
+    "ctr": 0.55,
+    "position": 2.3,
+    "clicksPrev": 249,
+    "positionPrev": 2.2
+   },
+   {
+    "key": "bsale app",
+    "clicks": 117,
+    "impressions": 322,
+    "ctr": 36.34,
+    "position": 1.5,
+    "clicksPrev": 236,
+    "positionPrev": 1.5
+   },
+   {
+    "key": "bsal",
+    "clicks": 106,
+    "impressions": 238,
+    "ctr": 44.54,
+    "position": 1,
+    "clicksPrev": 90,
+    "positionPrev": 1.3
+   },
+   {
+    "key": "bsales",
+    "clicks": 84,
+    "impressions": 145,
+    "ctr": 57.93,
+    "position": 1.4,
+    "clicksPrev": 90,
+    "positionPrev": 1
+   },
+   {
+    "key": "bsle",
+    "clicks": 80,
+    "impressions": 184,
+    "ctr": 43.48,
+    "position": 1.2,
+    "clicksPrev": 104,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "bs",
+    "clicks": 78,
+    "impressions": 1316,
+    "ctr": 5.93,
+    "position": 4.4,
+    "clicksPrev": 73,
+    "positionPrev": 4.2
+   },
+   {
+    "key": "bssle",
+    "clicks": 57,
+    "impressions": 87,
+    "ctr": 65.52,
+    "position": 1.2,
+    "clicksPrev": 53,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "bsake",
+    "clicks": 46,
+    "impressions": 72,
+    "ctr": 63.89,
+    "position": 1,
+    "clicksPrev": 38,
+    "positionPrev": 1
+   },
+   {
+    "key": "ideas de negocios rentables en chile",
+    "clicks": 46,
+    "impressions": 353,
+    "ctr": 13.03,
+    "position": 1.9,
+    "clicksPrev": 45,
+    "positionPrev": 1.5
+   }
+  ],
+  "topPages": [
+   {
+    "key": "https://www.bsale.cl/",
+    "clicks": 30004,
+    "impressions": 112178,
+    "ctr": 26.75,
+    "position": 3.4,
+    "clicksPrev": 31460,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.cl/article/10-negocios-rentables-para-emprender-en-chile",
+    "clicks": 1918,
+    "impressions": 53383,
+    "ctr": 3.59,
+    "position": 4,
+    "clicksPrev": 1981,
+    "positionPrev": 4
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/precios",
+    "clicks": 288,
+    "impressions": 52645,
+    "ctr": 0.55,
+    "position": 1.2,
+    "clicksPrev": 294,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/centro-ayuda",
+    "clicks": 185,
+    "impressions": 47184,
+    "ctr": 0.39,
+    "position": 1.1,
+    "clicksPrev": 202,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/videos-tutoriales",
+    "clicks": 100,
+    "impressions": 11469,
+    "ctr": 0.87,
+    "position": 3.1,
+    "clicksPrev": 94,
+    "positionPrev": 3.2
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/app-bsale",
+    "clicks": 91,
+    "impressions": 68131,
+    "ctr": 0.13,
+    "position": 2.9,
+    "clicksPrev": 102,
+    "positionPrev": 2.7
+   },
+   {
+    "key": "https://www.bsale.cl/article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra",
+    "clicks": 90,
+    "impressions": 3185,
+    "ctr": 2.83,
+    "position": 5,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/login-full?request_cookie_policy=1",
+    "clicks": 73,
+    "impressions": 33316,
+    "ctr": 0.22,
+    "position": 3.2,
+    "clicksPrev": 120,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.cl/article/tipos-de-pago-online",
+    "clicks": 51,
+    "impressions": 655,
+    "ctr": 7.79,
+    "position": 10.4,
+    "clicksPrev": 72,
+    "positionPrev": 7.7
+   },
+   {
+    "key": "https://www.bsale.cl/article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento",
+    "clicks": 49,
+    "impressions": 8363,
+    "ctr": 0.59,
+    "position": 5.8,
+    "clicksPrev": 32,
+    "positionPrev": 5.8
+   },
+   {
+    "key": "https://www.bsale.cl/article/orden-de-compra-que-es-y-como-usarla",
+    "clicks": 42,
+    "impressions": 6954,
+    "ctr": 0.6,
+    "position": 6.5,
+    "clicksPrev": 54,
+    "positionPrev": 6.2
+   },
+   {
+    "key": "https://www.bsale.cl/article/aprende-la-diferencia-entre-boleta-y-factura",
+    "clicks": 38,
+    "impressions": 6168,
+    "ctr": 0.62,
+    "position": 4.3,
+    "clicksPrev": 53,
+    "positionPrev": 4
+   },
+   {
+    "key": "https://www.bsale.cl/article/como-abrir-un-pet-shop-en-chile",
+    "clicks": 37,
+    "impressions": 1963,
+    "ctr": 1.88,
+    "position": 7.2,
+    "clicksPrev": 42,
+    "positionPrev": 6.1
+   },
+   {
+    "key": "https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito",
+    "clicks": 36,
+    "impressions": 9457,
+    "ctr": 0.38,
+    "position": 8.6,
+    "clicksPrev": 56,
+    "positionPrev": 8.5
+   },
+   {
+    "key": "https://www.bsale.cl/article/como-abrir-una-botilleria-en-chile-requisitos-y-pasos",
+    "clicks": 32,
+    "impressions": 7194,
+    "ctr": 0.44,
+    "position": 6.9,
+    "clicksPrev": 34,
+    "positionPrev": 5.8
+   }
+  ],
+  "opportunities": [
+   {
+    "key": "mercado libre",
+    "clicks": 1,
+    "impressions": 3871,
+    "ctr": 0.03,
+    "position": 7.5,
+    "clicksPrev": 1,
+    "positionPrev": 6.8
+   },
+   {
+    "key": "orden de compra",
+    "clicks": 4,
+    "impressions": 3089,
+    "ctr": 0.13,
+    "position": 7,
+    "clicksPrev": 9,
+    "positionPrev": 6.7
+   },
+   {
+    "key": "como hacer crecer",
+    "clicks": 4,
+    "impressions": 2585,
+    "ctr": 0.15,
+    "position": 8.8,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "pos",
+    "clicks": 1,
+    "impressions": 1951,
+    "ctr": 0.05,
+    "position": 5.7,
+    "clicksPrev": 3,
+    "positionPrev": 8.2
+   },
+   {
+    "key": "bs",
+    "clicks": 78,
+    "impressions": 1316,
+    "ctr": 5.93,
+    "position": 4.4,
+    "clicksPrev": 73,
+    "positionPrev": 4.2
+   },
+   {
+    "key": "bisel",
+    "clicks": 26,
+    "impressions": 1179,
+    "ctr": 2.21,
+    "position": 4.7,
+    "clicksPrev": 24,
+    "positionPrev": 4.2
+   },
+   {
+    "key": "punto de venta",
+    "clicks": 7,
+    "impressions": 830,
+    "ctr": 0.84,
+    "position": 12.3,
+    "clicksPrev": 17,
+    "positionPrev": 10.7
+   },
+   {
+    "key": "chipax",
+    "clicks": 1,
+    "impressions": 723,
+    "ctr": 0.14,
+    "position": 8.1,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "sistema pos",
+    "clicks": 2,
+    "impressions": 716,
+    "ctr": 0.28,
+    "position": 7.8,
+    "clicksPrev": 2,
+    "positionPrev": 7.8
+   },
+   {
+    "key": "ecommerce",
+    "clicks": 1,
+    "impressions": 662,
+    "ctr": 0.15,
+    "position": 12.7,
+    "clicksPrev": 0,
+    "positionPrev": null
+   }
+  ],
+  "losers": [
+   {
+    "key": "bsale",
+    "clicks": 25422,
+    "impressions": 46221,
+    "ctr": 55,
+    "position": 1.2,
+    "clicksPrev": 26193,
+    "positionPrev": 1.2,
+    "delta": -771
+   },
+   {
+    "key": "bsale chile",
+    "clicks": 1746,
+    "impressions": 3433,
+    "ctr": 50.86,
+    "position": 1.2,
+    "clicksPrev": 2178,
+    "positionPrev": 1.1,
+    "delta": -432
+   },
+   {
+    "key": "bsale app",
+    "clicks": 117,
+    "impressions": 322,
+    "ctr": 36.34,
+    "position": 1.5,
+    "clicksPrev": 236,
+    "positionPrev": 1.5,
+    "delta": -119
+   },
+   {
+    "key": "bsale login",
+    "clicks": 160,
+    "impressions": 29300,
+    "ctr": 0.55,
+    "position": 2.3,
+    "clicksPrev": 249,
+    "positionPrev": 2.2,
+    "delta": -89
+   },
+   {
+    "key": "besale",
+    "clicks": 285,
+    "impressions": 516,
+    "ctr": 55.23,
+    "position": 1.5,
+    "clicksPrev": 363,
+    "positionPrev": 1.3,
+    "delta": -78
+   },
+   {
+    "key": "negocio",
+    "clicks": 24,
+    "impressions": 2883,
+    "ctr": 0.83,
+    "position": 3.2,
+    "clicksPrev": 57,
+    "positionPrev": 3.7,
+    "delta": -33
+   },
+   {
+    "key": "bsle",
+    "clicks": 80,
+    "impressions": 184,
+    "ctr": 43.48,
+    "position": 1.2,
+    "clicksPrev": 104,
+    "positionPrev": 1.1,
+    "delta": -24
+   },
+   {
+    "key": "negocios rentables",
+    "clicks": 19,
+    "impressions": 268,
+    "ctr": 7.09,
+    "position": 2.5,
+    "clicksPrev": 41,
+    "positionPrev": 1.6,
+    "delta": -22
+   },
+   {
+    "key": "app.bsale",
+    "clicks": 16,
+    "impressions": 102,
+    "ctr": 15.69,
+    "position": 1.3,
+    "clicksPrev": 38,
+    "positionPrev": 1.3,
+    "delta": -22
+   },
+   {
+    "key": "be sale",
+    "clicks": 29,
+    "impressions": 147,
+    "ctr": 19.73,
+    "position": 1.1,
+    "clicksPrev": 47,
+    "positionPrev": 1.2,
+    "delta": -18
+   }
+  ],
+  "pageLosers": [
+   {
+    "key": "https://www.bsale.cl/",
+    "clicks": 30004,
+    "impressions": 112178,
+    "ctr": 26.75,
+    "position": 3.4,
+    "clicksPrev": 31460,
+    "positionPrev": 2.9,
+    "delta": -1456
+   },
+   {
+    "key": "https://www.bsale.cl/article/10-negocios-rentables-para-emprender-en-chile",
+    "clicks": 1918,
+    "impressions": 53383,
+    "ctr": 3.59,
+    "position": 4,
+    "clicksPrev": 1981,
+    "positionPrev": 4,
+    "delta": -63
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/login-full?request_cookie_policy=1",
+    "clicks": 73,
+    "impressions": 33316,
+    "ctr": 0.22,
+    "position": 3.2,
+    "clicksPrev": 120,
+    "positionPrev": 2.9,
+    "delta": -47
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/plantillas-ecommerce",
+    "clicks": 29,
+    "impressions": 194,
+    "ctr": 14.95,
+    "position": 8.9,
+    "clicksPrev": 67,
+    "positionPrev": 5.5,
+    "delta": -38
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/integraciones",
+    "clicks": 31,
+    "impressions": 810,
+    "ctr": 3.83,
+    "position": 11.3,
+    "clicksPrev": 58,
+    "positionPrev": 5.7,
+    "delta": -27
+   },
+   {
+    "key": "https://www.bsale.cl/article/tipos-de-pago-online",
+    "clicks": 51,
+    "impressions": 655,
+    "ctr": 7.79,
+    "position": 10.4,
+    "clicksPrev": 72,
+    "positionPrev": 7.7,
+    "delta": -21
+   },
+   {
+    "key": "https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito",
+    "clicks": 36,
+    "impressions": 9457,
+    "ctr": 0.38,
+    "position": 8.6,
+    "clicksPrev": 56,
+    "positionPrev": 8.5,
+    "delta": -20
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/centro-ayuda",
+    "clicks": 185,
+    "impressions": 47184,
+    "ctr": 0.39,
+    "position": 1.1,
+    "clicksPrev": 202,
+    "positionPrev": 1.1,
+    "delta": -17
+   },
+   {
+    "key": "https://www.bsale.cl/article/aprende-la-diferencia-entre-boleta-y-factura",
+    "clicks": 38,
+    "impressions": 6168,
+    "ctr": 0.62,
+    "position": 4.3,
+    "clicksPrev": 53,
+    "positionPrev": 4,
+    "delta": -15
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/integracion-mercado-libre",
+    "clicks": 7,
+    "impressions": 208,
+    "ctr": 3.37,
+    "position": 8.3,
+    "clicksPrev": 21,
+    "positionPrev": 6.7,
+    "delta": -14
+   }
+  ]
  },
  "keyPages": [
   {
