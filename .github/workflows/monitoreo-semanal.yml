@@ -38,5 +38,12 @@ jobs:
           git config user.name "monitoreo-bot"
           git config user.email "monitoreo-bot@users.noreply.github.com"
           git add data reports
-          git diff --cached --quiet || git commit -m "Monitoreo $(date -u +%F)"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Monitoreo $(date -u +%F)"
+          # Si el repo cambió mientras corría el monitoreo, se sincroniza antes de guardar
+          # (en caso de conflicto se conservan los resultados recién generados).
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
