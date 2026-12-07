@@ -6,17 +6,17 @@
  },
  "date": "2026-12-07",
  "summary": {
-  "sitemapUrls": 268,
-  "audited": 269,
-  "ok200": 267,
-  "errors4xx5xx": 2,
+  "sitemapUrls": 269,
+  "audited": 270,
+  "ok200": 263,
+  "errors4xx5xx": 7,
   "redirects": 0,
   "withJsonLd": 54,
-  "avgResponseMs": 456,
+  "avgResponseMs": 576,
   "issuesBySeverity": {
-   "alta": 2,
+   "alta": 7,
    "media": 21,
-   "baja": 294
+   "baja": 287
   }
  },
  "robots": {
@@ -88,7 +88,225 @@
   ],
   "links": 17
  },
- "psi": [],
+ "psi": [
+  {
+   "url": "https://www.bsale.cl/",
+   "strategy": "mobile",
+   "score": 83,
+   "lab": {
+    "LCP": 4655.070569994863,
+    "CLS": 0,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1934,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 164,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/precios",
+   "strategy": "mobile",
+   "score": 100,
+   "lab": {
+    "LCP": 966.0040553015648,
+    "CLS": 0,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2358,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 199,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "strategy": "mobile",
+   "score": 58,
+   "lab": {
+    "LCP": 10623.519632729,
+    "CLS": 0,
+    "TBT": 320
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "strategy": "mobile",
+   "score": 83,
+   "lab": {
+    "LCP": 3493.5832387436694,
+    "CLS": 0,
+    "TBT": 145
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "strategy": "mobile",
+   "score": 87,
+   "lab": {
+    "LCP": 3625.81152243987,
+    "CLS": 0.04448433663699621,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "strategy": "mobile",
+   "score": 56,
+   "lab": {
+    "LCP": 7582.954320083989,
+    "CLS": 0.3696132088625042,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "strategy": "mobile",
+   "score": 86,
+   "lab": {
+    "LCP": 3797.317167468679,
+    "CLS": 0.07773179651247769,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2721,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 204,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  }
+ ],
  "keyPages": [
   {
    "url": "https://www.bsale.cl/",
@@ -97,7 +315,7 @@
    "h1": [
     "Controla tu inventario con un sistema de ventas para pymes en Chile"
    ],
-   "wordCount": 814,
+   "wordCount": 812,
    "jsonLdTypes": [
     "Organization",
     "ContactPoint",
@@ -932,7 +1150,7 @@
    "code": "thin_content",
    "severity": "baja",
    "url": "https://www.bsale.cl/article/cookies",
-   "detail": "Solo 158 palabras en el HTML inicial",
+   "detail": "Solo 156 palabras en el HTML inicial",
    "id": "thin_content|https://www.bsale.cl/article/cookies"
   },
   {
@@ -974,7 +1192,7 @@
    "code": "thin_content",
    "severity": "baja",
    "url": "https://www.bsale.cl/article/pruebaart",
-   "detail": "Solo 150 palabras en el HTML inicial",
+   "detail": "Solo 148 palabras en el HTML inicial",
    "id": "thin_content|https://www.bsale.cl/article/pruebaart"
   },
   {
@@ -1146,11 +1364,11 @@
    "id": "img_no_alt|https://www.bsale.cl/article/6-consejos-para-que-tu-ecommerce-venda-mas-en-este-black-friday"
   },
   {
-   "code": "img_no_alt",
-   "severity": "baja",
+   "code": "http_error",
+   "severity": "alta",
    "url": "https://www.bsale.cl/article/tipos-de-pago-online",
-   "detail": "3 de 12 imágenes sin atributo alt",
-   "id": "img_no_alt|https://www.bsale.cl/article/tipos-de-pago-online"
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/article/tipos-de-pago-online"
   },
   {
    "code": "img_no_alt",
@@ -1286,11 +1504,11 @@
    "id": "img_no_alt|https://www.bsale.cl/article/entrevista-a-aaron-bravo-dueno-de-nutrafit-el-80-de-las-ventas-actuales-son-por-nuestro-ecommerce"
   },
   {
-   "code": "img_no_alt",
-   "severity": "baja",
+   "code": "http_error",
+   "severity": "alta",
    "url": "https://www.bsale.cl/article/tu-ruta-como-embajador-de-bsale-comienza-ahora",
-   "detail": "1 de 10 imágenes sin atributo alt",
-   "id": "img_no_alt|https://www.bsale.cl/article/tu-ruta-como-embajador-de-bsale-comienza-ahora"
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/article/tu-ruta-como-embajador-de-bsale-comienza-ahora"
   },
   {
    "code": "img_no_alt",
@@ -1573,18 +1791,11 @@
    "id": "title_length|https://www.bsale.cl/article/como-hacer-un-buen-cierre-de-caja-para-evitar-perdidas-en-tu-empresa"
   },
   {
-   "code": "title_length",
-   "severity": "baja",
+   "code": "http_error",
+   "severity": "alta",
    "url": "https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile",
-   "detail": "Title de 70 caracteres: \"Participamos en el 8º encuentro de MDA partners en Chile | Bsale Chile\"",
-   "id": "title_length|https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile"
-  },
-  {
-   "code": "img_no_alt",
-   "severity": "baja",
-   "url": "https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile",
-   "detail": "2 de 11 imágenes sin atributo alt",
-   "id": "img_no_alt|https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile"
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile"
   },
   {
    "code": "title_length",
@@ -1692,11 +1903,11 @@
    "id": "title_length|https://www.bsale.cl/article/5-estrategias-para-aumentar-tus-ventas-en-fiestas-patrias"
   },
   {
-   "code": "img_no_alt",
-   "severity": "baja",
+   "code": "http_error",
+   "severity": "alta",
    "url": "https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla",
-   "detail": "2 de 12 imágenes sin atributo alt",
-   "id": "img_no_alt|https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla"
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla"
   },
   {
    "code": "title_length",
@@ -1874,18 +2085,11 @@
    "id": "img_no_alt|https://www.bsale.cl/article/bsale-te-ayuda-a-impulsar-las-ventas-de-tu-e-commerce"
   },
   {
-   "code": "title_length",
-   "severity": "baja",
+   "code": "http_error",
+   "severity": "alta",
    "url": "https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio",
-   "detail": "Title de 69 caracteres: \"[Webinar] Conoce cómo agilizar los cobros de tu negocio | Bsale Chile\"",
-   "id": "title_length|https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio"
-  },
-  {
-   "code": "img_no_alt",
-   "severity": "baja",
-   "url": "https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio",
-   "detail": "1 de 9 imágenes sin atributo alt",
-   "id": "img_no_alt|https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio"
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio"
   },
   {
    "code": "title_length",

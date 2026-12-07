@@ -12,11 +12,11 @@
   "errors4xx5xx": 0,
   "redirects": 0,
   "withJsonLd": 119,
-  "avgResponseMs": 418,
+  "avgResponseMs": 261,
   "issuesBySeverity": {
    "alta": 1,
    "media": 51,
-   "baja": 379
+   "baja": 381
   }
  },
  "robots": {
@@ -85,7 +85,211 @@
   ],
   "links": 13
  },
- "psi": [],
+ "psi": [
+  {
+   "url": "https://www.bsale.com.mx/",
+   "strategy": "mobile",
+   "score": 56,
+   "lab": {
+    "LCP": 5647.644232178592,
+    "CLS": 0.0005585546207506936,
+    "TBT": 654.9999999999991
+   },
+   "fieldPage": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2099,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 147,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 3,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/precios",
+   "strategy": "mobile",
+   "score": 87,
+   "lab": {
+    "LCP": 944.0355150153242,
+    "CLS": 0.003337409548158517,
+    "TBT": 500.5
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "strategy": "mobile",
+   "score": 46,
+   "lab": {
+    "LCP": 8107.63300646077,
+    "CLS": 0.2447217049710121,
+    "TBT": 563.9999999999991
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "strategy": "mobile",
+   "score": 30,
+   "lab": {
+    "LCP": 24333.66933814241,
+    "CLS": 0,
+    "TBT": 1340.5
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "strategy": "mobile",
+   "score": 61,
+   "lab": {
+    "LCP": 2278.0524091652123,
+    "CLS": 0.07321576307433852,
+    "TBT": 1390
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "strategy": "mobile",
+   "score": 54,
+   "lab": {
+    "LCP": 11143.597310486584,
+    "CLS": 0.1283295420517201,
+    "TBT": 523
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "strategy": "mobile",
+   "score": 33,
+   "lab": {
+    "LCP": 14612.727346843283,
+    "CLS": 0.09719663130823963,
+    "TBT": 2205
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 2074,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 148,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  }
+ ],
  "keyPages": [
   {
    "url": "https://www.bsale.com.mx/",
@@ -94,7 +298,7 @@
    "h1": [
     "Controla tu inventario con un sistema punto de venta desde cualquier lugar"
    ],
-   "wordCount": 813,
+   "wordCount": 811,
    "jsonLdTypes": [
     "Organization",
     "ContactPoint",
@@ -2779,13 +2983,6 @@
    "id": "title_length|https://www.bsale.com.mx/article/como-elegir-la-ubicacion-de-un-negocio-7-factores-clave"
   },
   {
-   "code": "title_length",
-   "severity": "baja",
-   "url": "https://www.bsale.com.mx/article/como-conseguir-financiamiento-para-tu-negocio-en-mexico",
-   "detail": "Title de 70 caracteres: \"Cómo conseguir financiamiento para tu negocio en México | Bsale Mexico\"",
-   "id": "title_length|https://www.bsale.com.mx/article/como-conseguir-financiamiento-para-tu-negocio-en-mexico"
-  },
-  {
    "code": "img_no_alt",
    "severity": "baja",
    "url": "https://www.bsale.com.mx/product/5-000-sku-adicionales",
@@ -3232,6 +3429,27 @@
    "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
    "detail": "https://www.bsale.com.pe/sheet/tiendaonline-b (es-pe) no enlaza de vuelta con hreflang",
    "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "Lighthouse mobile: 46/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "Lighthouse mobile: 30/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "Lighthouse mobile: 33/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.mx/sheet/tiendaonline-b"
   }
  ]
 }

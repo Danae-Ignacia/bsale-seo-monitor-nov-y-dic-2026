@@ -8,15 +8,15 @@
  "summary": {
   "sitemapUrls": 240,
   "audited": 241,
-  "ok200": 233,
-  "errors4xx5xx": 8,
+  "ok200": 237,
+  "errors4xx5xx": 4,
   "redirects": 0,
   "withJsonLd": 58,
-  "avgResponseMs": 596,
+  "avgResponseMs": 374,
   "issuesBySeverity": {
-   "alta": 8,
-   "media": 45,
-   "baja": 290
+   "alta": 4,
+   "media": 47,
+   "baja": 301
   }
  },
  "robots": {
@@ -85,7 +85,221 @@
   ],
   "links": 13
  },
- "psi": [],
+ "psi": [
+  {
+   "url": "https://www.bsale.com.pe/",
+   "strategy": "mobile",
+   "score": 83,
+   "lab": {
+    "LCP": 4654.0601453057725,
+    "CLS": 0,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1868,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 203,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/precios",
+   "strategy": "mobile",
+   "score": 87,
+   "lab": {
+    "LCP": 4054.577789884832,
+    "CLS": 0.002413649720381543,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1932,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "strategy": "mobile",
+   "score": 44,
+   "lab": {
+    "LCP": 10734.196286815806,
+    "CLS": 0.6826649192339228,
+    "TBT": 216
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "strategy": "mobile",
+   "score": 46,
+   "lab": {
+    "LCP": 22078.15788328694,
+    "CLS": 0,
+    "TBT": 383.998679494769
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "strategy": "mobile",
+   "score": 27,
+   "lab": {
+    "LCP": 24496.002630321665,
+    "CLS": 0.2825801394905148,
+    "TBT": 556
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "strategy": "mobile",
+   "score": 48,
+   "lab": {
+    "LCP": 25840.731302835222,
+    "CLS": 0,
+    "TBT": 335
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "strategy": "mobile",
+   "score": 30,
+   "lab": {
+    "LCP": 21086.394805547538,
+    "CLS": 0.02790372182499199,
+    "TBT": 1277.5
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1961,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 196,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  }
+ ],
  "keyPages": [
   {
    "url": "https://www.bsale.com.pe/",
@@ -378,11 +592,11 @@
    "id": "http_error|https://www.bsale.com.pe/brand/principales"
   },
   {
-   "code": "fetch_error",
+   "code": "http_error",
    "severity": "alta",
    "url": "https://www.bsale.com.pe/brand/pivot",
-   "detail": "No respondió: timeout",
-   "id": "fetch_error|https://www.bsale.com.pe/brand/pivot"
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/brand/pivot"
   },
   {
    "code": "h1_missing",
@@ -497,11 +711,11 @@
    "id": "img_no_alt|https://www.bsale.com.pe/sheet/vendeporinternet"
   },
   {
-   "code": "http_error",
-   "severity": "alta",
+   "code": "thin_content",
+   "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/articulos",
-   "detail": "Responde 502 y está en el sitemap",
-   "id": "http_error|https://www.bsale.com.pe/sheet/articulos"
+   "detail": "Solo 113 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.pe/sheet/articulos"
   },
   {
    "code": "title_length",
@@ -595,11 +809,11 @@
    "id": "title_length|https://www.bsale.com.pe/article/conoce-las-7-pasarelas-de-pago-mas-usadas-en-peru-ecommerce"
   },
   {
-   "code": "fetch_error",
-   "severity": "alta",
+   "code": "img_no_alt",
+   "severity": "baja",
    "url": "https://www.bsale.com.pe/article/10-consejos-para-enamorar-a-tus-clientes-tips",
-   "detail": "No respondió: timeout",
-   "id": "fetch_error|https://www.bsale.com.pe/article/10-consejos-para-enamorar-a-tus-clientes-tips"
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/10-consejos-para-enamorar-a-tus-clientes-tips"
   },
   {
    "code": "title_length",
@@ -1050,11 +1264,11 @@
    "id": "http_error|https://www.bsale.com.pe/article/politica-de-privacidad"
   },
   {
-   "code": "http_error",
-   "severity": "alta",
+   "code": "img_no_alt",
+   "severity": "baja",
    "url": "https://www.bsale.com.pe/article/7-ideas-de-marketing-para-el-dia-de-san-valentin",
-   "detail": "Responde 502 y está en el sitemap",
-   "id": "http_error|https://www.bsale.com.pe/article/7-ideas-de-marketing-para-el-dia-de-san-valentin"
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/7-ideas-de-marketing-para-el-dia-de-san-valentin"
   },
   {
    "code": "title_length",
@@ -1491,11 +1705,18 @@
    "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-y-kambista-se-alian-para-brindarte-la-mejor-tasa-de-cambio"
   },
   {
-   "code": "http_error",
-   "severity": "alta",
+   "code": "title_length",
+   "severity": "baja",
    "url": "https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales",
-   "detail": "Responde 502 y está en el sitemap",
-   "id": "http_error|https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales"
+   "detail": "Title de 87 caracteres: \"Webinar: ¿cómo optimizar la gestión de tu inventario en fechas especiales? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales"
   },
   {
    "code": "title_length",
@@ -2583,6 +2804,13 @@
    "id": "title_duplicate|https://www.bsale.com.pe/sheet/tiendaonline-b"
   },
   {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/articulos",
+   "detail": "Title repetido en 2 URLs (\"Política de privacidad | Bsale\"): https://www.bsale.com.pe/article/los-terminos-y-condiciones",
+   "id": "title_duplicate|https://www.bsale.com.pe/sheet/articulos"
+  },
+  {
    "code": "description_duplicate",
    "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/precios",
@@ -2611,6 +2839,13 @@
    "id": "description_duplicate|https://www.bsale.com.pe/sheet/tiendaonline-b"
   },
   {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/articulos",
+   "detail": "Description repetido en 2 URLs (\"Conoce nuestras políticas de privacidad con respecto a los datos de us\"): https://www.bsale.com.pe/article/los-terminos-y-condiciones",
+   "id": "description_duplicate|https://www.bsale.com.pe/sheet/articulos"
+  },
+  {
    "code": "hreflang_target_error",
    "severity": "media",
    "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
@@ -2623,6 +2858,48 @@
    "url": "https://www.bsale.com.pe/sheet/precios",
    "detail": "Página clave no está en el sitemap",
    "id": "key_not_in_sitemap|https://www.bsale.com.pe/sheet/precios"
+  },
+  {
+   "code": "cwv_inp",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/",
+   "detail": "INP p75 (usuarios reales, mobile) = 203 ms → Necesita mejora",
+   "id": "cwv_inp|https://www.bsale.com.pe/"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "detail": "Lighthouse mobile: 44/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/plan-punto-venta"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "detail": "Lighthouse mobile: 46/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/facturaelectronica"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "Lighthouse mobile: 48/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "Lighthouse mobile: 27/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "lab_score_low",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "Lighthouse mobile: 30/100 (laboratorio, referencial)",
+   "id": "lab_score_low|https://www.bsale.com.pe/sheet/tiendaonline-b"
   }
  ]
 }
