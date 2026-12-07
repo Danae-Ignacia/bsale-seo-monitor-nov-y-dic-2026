@@ -27,6 +27,7 @@ jobs:
       - name: Ejecutar monitoreo
         env:
           PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: node src/run.mjs
 
       - name: Resumen en la ejecución

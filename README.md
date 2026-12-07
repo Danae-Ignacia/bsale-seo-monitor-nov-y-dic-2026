@@ -15,6 +15,7 @@ Usa solo Node.js 20+, sin dependencias.
 | Datos estructurados | JSON-LD con errores de sintaxis; páginas clave sin schema; tipos presentes |
 | Contenido para IA | Palabras visibles en el HTML inicial (lo que leen los crawlers que no ejecutan JS) |
 | Rendimiento | LCP, INP y CLS de usuarios reales (CrUX) y Lighthouse móvil en páginas clave (requiere `PSI_API_KEY`) |
+| Search Console | Clics, impresiones, CTR y posición de los últimos 28 días frente a los 28 anteriores; consultas y páginas principales; oportunidades (posiciones 4–15 con muchas impresiones); consultas y páginas que pierden clics (requiere `GSC_SERVICE_ACCOUNT_JSON`) |
 
 Las páginas clave de cada país se definen en `config/sites.json` → `keyPaths`.
 
@@ -44,13 +45,21 @@ Resultados:
 
 Sin la key, el monitoreo funciona igual y solo omite Core Web Vitals.
 
+### Search Console
+
+1. En Google Cloud Console (mismo proyecto), habilita **Google Search Console API**.
+2. **IAM y administración → Cuentas de servicio → Crear**, sin roles. Luego **Claves → Agregar clave → JSON**.
+3. En Search Console, para cada propiedad: **Configuración → Usuarios y permisos → Agregar usuario**, con el correo de la cuenta de servicio y permiso **Restringido**. Esto lo tiene que hacer un propietario verificado.
+4. En GitHub, crea el secret `GSC_SERVICE_ACCOUNT_JSON` con el contenido completo del archivo JSON.
+
+El monitor detecta solo si la propiedad es de dominio (`sc-domain:bsale.cl`) o de prefijo de URL. Un país sin acceso aparece como "no disponible" y el resto sigue funcionando.
+
 ## Análisis con Claude
 
 `prompts/analisis-semanal.md` contiene las instrucciones para que Claude lea el informe, compare semanas y entregue un top 5 de acciones priorizadas, separando datos medidos de hipótesis.
 
 ## Próximas etapas
 
-- **Search Console**: clics, impresiones, CTR y posición por país y página; consultas que suben o bajan; cobertura de indexación. Requiere una cuenta de servicio de Google Cloud agregada como usuario en cada propiedad.
 - **Visibilidad en IA (GEO)**: un set fijo de preguntas por país, consultadas en varios modelos, para medir si se menciona a Bsale, en qué posición y con qué fuentes.
 
 ## Notas

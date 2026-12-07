@@ -8,6 +8,7 @@ import { checkLlms } from './checks/llms.mjs';
 import { checkSitemap } from './checks/sitemap.mjs';
 import { auditPages, checkHreflang } from './checks/pages.mjs';
 import { checkPsi } from './checks/psi.mjs';
+import { gscSession, checkGsc } from './checks/gsc.mjs';
 import { normalizeUrl } from './lib/parse.mjs';
 import { buildReport } from './report.mjs';
 
@@ -36,6 +37,9 @@ async function previousSnapshot(siteId) {
   return null;
 }
 
+const gsc = await gscSession();
+log(`Search Console: ${gsc.skipped || `${gsc.properties.length} propiedades accesibles`}`);
+
 const snapshots = [];
 for (const site of cfg.sites.filter((s) => !onlySites || onlySites.includes(s.id))) {
   log(`== ${site.name}`);
@@ -61,6 +65,8 @@ for (const site of cfg.sites.filter((s) => !onlySites || onlySites.includes(s.id
 
   const psi = withPsi ? await checkPsi(keyUrls) : { skipped: '--no-psi', results: [], issues: [] };
   log(`PSI: ${psi.skipped || `${psi.results.length} URLs`}`);
+  const searchConsole = await checkGsc(site, gsc);
+  log(`Search Console: ${searchConsole.skipped || searchConsole.property}`);
 
   const issues = [...robots.issues, ...llms.issues, ...sitemap.issues, ...pages.issues, ...hreflangIssues, ...keyIssues, ...psi.issues].map((i) => ({
     ...i,
@@ -83,6 +89,7 @@ for (const site of cfg.sites.filter((s) => !onlySites || onlySites.includes(s.id
     robots: { bots: robots.bots, sitemaps: robots.sitemaps },
     llms: { status: llms.status, bytes: llms.bytes, sections: llms.sections, links: llms.links },
     psi: psi.results,
+    gsc: searchConsole,
     keyPages: keyRecords.map((r) => ({
       url: r.url, title: r.title, description: r.description, h1: r.h1, wordCount: r.wordCount,
       jsonLdTypes: [...new Set(r.jsonLd.flatMap((j) => j.types || []))], hreflang: r.hreflang.map((h) => h.lang),

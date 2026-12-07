@@ -70,6 +70,35 @@ function cwvCell(m, isCls) {
   return `${icon} ${isCls ? (m.p75 / 100).toFixed(2) : m.p75 + ' ms'}`;
 }
 
+
+const fmt = (n) => Math.round(n).toLocaleString('es-CL');
+const pct = (a, b) => (b ? `${a >= b ? '+' : ''}${Math.round(((a - b) / b) * 100)} %` : '—');
+
+function gscSection(g) {
+  const out = ['### Search Console — últimos 28 días', ''];
+  if (!g) return [];
+  if (g.skipped) return [...out, `_No disponible: ${g.skipped}_`, ''];
+  const t = g.totals;
+  const posDelta = t.positionPrev ? (t.position <= t.positionPrev ? `mejoró ${Math.abs(t.position - t.positionPrev).toFixed(1)}` : `empeoró ${(t.position - t.positionPrev).toFixed(1)}`) : '—';
+  out.push(
+    `Propiedad \`${g.property}\` · ${g.period.startDate} a ${g.period.endDate}, comparado con los 28 días anteriores.`, '',
+    '| Clics | Impresiones | CTR | Posición media |', '|---|---|---|---|',
+    `| ${fmt(t.clicks)} (${pct(t.clicks, t.clicksPrev)}) | ${fmt(t.impressions)} (${pct(t.impressions, t.impressionsPrev)}) | ${t.ctr} % (antes ${t.ctrPrev} %) | ${t.position} (${posDelta}) |`, ''
+  );
+  const table = (title, rows, label, extra) => {
+    if (!rows.length) return;
+    out.push(`**${title}**`, '', `| ${label} | Clics | Δ clics | Impresiones | CTR | Posición |`, '|---|---|---|---|---|---|');
+    rows.forEach((r) => out.push(`| ${esc(extra ? short(r.key) : r.key).slice(0, 90)} | ${fmt(r.clicks)} | ${r.clicks - r.clicksPrev >= 0 ? '+' : ''}${fmt(r.clicks - r.clicksPrev)} | ${fmt(r.impressions)} | ${r.ctr} % | ${r.position}${r.positionPrev != null ? ` (antes ${r.positionPrev})` : ''} |`));
+    out.push('');
+  };
+  table('Consultas con más clics', g.topQueries.slice(0, 10), 'Consulta');
+  table('Oportunidades: muchas impresiones en posiciones 4–15', g.opportunities, 'Consulta');
+  table('Consultas que más clics perdieron', g.losers, 'Consulta');
+  table('Páginas con más clics', g.topPages.slice(0, 10), 'Página', true);
+  table('Páginas que más clics perdieron', g.pageLosers, 'Página', true);
+  return out;
+}
+
 function siteSection({ current: c, previous: p }) {
   const out = [];
   const s = c.summary;
@@ -118,6 +147,8 @@ function siteSection({ current: c, previous: p }) {
   } else {
     out.push('_Primera ejecución: aún no hay semana anterior para comparar._', '');
   }
+
+  out.push(...gscSection(c.gsc));
 
   // Rastreo para IA
   const bots = Object.entries(c.robots.bots || {});

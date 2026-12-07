@@ -20,7 +20,8 @@ Un informe en español de máximo una página por sitio, con:
    - Quién probablemente debe hacerlo (frontend, contenido, equipo de plataforma), sin asumir responsabilidades de otros equipos.
 3. **Regresiones**: problemas nuevos frente a la semana anterior, sobre todo en páginas clave.
 4. **Mejoras confirmadas**: problemas resueltos.
-5. **Patrones entre países**: el mismo problema en dos o tres sitios suele venir de un componente o plantilla compartida. Señálalo.
+5. **Search Console**: cruza los problemas técnicos con el tráfico real. Prioriza las páginas que pierden clics o que tienen oportunidades (posiciones 4–15 con muchas impresiones) y que además tienen problemas técnicos.
+6. **Patrones entre países**: el mismo problema en dos o tres sitios suele venir de un componente o plantilla compartida. Señálalo.
 
 ## Reglas
 
