@@ -1,0 +1,71 @@
+{
+  "userAgent": "BsaleSEOMonitor/1.0 (+monitoreo interno SEO/GEO)",
+  "concurrencyPerSite": 3,
+  "requestTimeoutMs": 20000,
+  "aiBots": [
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "PerplexityBot",
+    "Google-Extended",
+    "Applebot-Extended",
+    "CCBot",
+    "Bingbot",
+    "Googlebot"
+  ],
+  "trustedHosts": ["(^|\\.)bsale\\.(cl|com\\.pe|com\\.mx|dev)$"],
+  "suspiciousUrlPatterns": ["(^|[/-])pruebas?", "(^|[/-])test(s|ing)?([/-]|\\d|$)", "no-borrar", "no-comprar"],
+  "sites": [
+    {
+      "id": "cl",
+      "name": "Bsale Chile",
+      "origin": "https://www.bsale.cl",
+      "lang": "es-CL",
+      "aliasHosts": ["bsale.cl"],
+      "keyPaths": [
+        "/",
+        "/sheet/precios",
+        "/sheet/plan-punto-venta",
+        "/sheet/facturaelectronica",
+        "/sheet/boletaelectronica",
+        "/sheet/sistemadeinventario",
+        "/sheet/tiendaonline-b"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "Bsale Perú",
+      "origin": "https://www.bsale.com.pe",
+      "lang": "es-PE",
+      "aliasHosts": ["bsale.com.pe", "bsale.pe", "www.bsale.pe"],
+      "keyPaths": [
+        "/",
+        "/sheet/precios",
+        "/sheet/plan-punto-venta",
+        "/sheet/facturaelectronica",
+        "/sheet/softwaredeventa",
+        "/sheet/sistemadeinventario",
+        "/sheet/tiendaonline-b"
+      ]
+    },
+    {
+      "id": "mx",
+      "name": "Bsale México",
+      "origin": "https://www.bsale.com.mx",
+      "lang": "es-MX",
+      "aliasHosts": ["bsale.com.mx", "bsale.mx", "www.bsale.mx"],
+      "keyPaths": [
+        "/",
+        "/sheet/precios",
+        "/sheet/plan-punto-venta",
+        "/sheet/facturaelectronica",
+        "/sheet/softwaredeventa",
+        "/sheet/sistemadeinventario",
+        "/sheet/tiendaonline-b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2628 @@
+{
+ "site": {
+  "id": "pe",
+  "name": "Bsale Perú",
+  "origin": "https://www.bsale.com.pe"
+ },
+ "date": "2026-12-07",
+ "summary": {
+  "sitemapUrls": 240,
+  "audited": 241,
+  "ok200": 233,
+  "errors4xx5xx": 8,
+  "redirects": 0,
+  "withJsonLd": 58,
+  "avgResponseMs": 596,
+  "issuesBySeverity": {
+   "alta": 8,
+   "media": 45,
+   "baja": 290
+  }
+ },
+ "robots": {
+  "bots": {
+   "GPTBot": {
+    "group": "gptbot",
+    "blockedPaths": []
+   },
+   "OAI-SearchBot": {
+    "group": "oai-searchbot",
+    "blockedPaths": []
+   },
+   "ChatGPT-User": {
+    "group": "chatgpt-user",
+    "blockedPaths": []
+   },
+   "ClaudeBot": {
+    "group": "claudebot",
+    "blockedPaths": []
+   },
+   "Claude-SearchBot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Claude-User": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "PerplexityBot": {
+    "group": "perplexitybot",
+    "blockedPaths": []
+   },
+   "Google-Extended": {
+    "group": "google-extended",
+    "blockedPaths": []
+   },
+   "Applebot-Extended": {
+    "group": "applebot-extended",
+    "blockedPaths": []
+   },
+   "CCBot": {
+    "group": "ccbot",
+    "blockedPaths": []
+   },
+   "Bingbot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Googlebot": {
+    "group": "*",
+    "blockedPaths": []
+   }
+  },
+  "sitemaps": [
+   "https://www.bsale.com.pe/sitemap.xml"
+  ]
+ },
+ "llms": {
+  "status": 200,
+  "bytes": 1955,
+  "sections": [
+   "Producto",
+   "Servicios e integraciones",
+   "Comunidad",
+   "Optional"
+  ],
+  "links": 13
+ },
+ "psi": [],
+ "keyPages": [
+  {
+   "url": "https://www.bsale.com.pe/",
+   "title": "Sistema de punto de venta para pymes | Bsale Perú",
+   "description": "Controla inventario, emite boleta y factura electrónica, y vende desde un solo lugar con Bsale. Sistema de ventas para pymes en Perú.",
+   "h1": [
+    "Controla tu inventario con un sistema de ventas para pymes del Perú"
+   ],
+   "wordCount": 820,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-cl",
+    "es-pe",
+    "es-mx",
+    "x-default"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/precios",
+   "title": "Precios - Pagos mensuales o anuales | Bsale",
+   "description": "Elige el plan que mejor se acomode a las necesidades de tu negocio. Cotiza y compara los planes que ofrecemos para ti. Si aún dudas ¡Prueba gratis!",
+   "h1": [
+    "Nuestros precios"
+   ],
+   "wordCount": 1544,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-pe",
+    "es-cl",
+    "es-mx",
+    "x-default"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "title": "Plan Estándar Venta Directa | Bsale",
+   "description": "Conoce las distintas características del punto de venta - POS. Podrás hacer ventas rápidas desde los terminales TPV, usando distintas formas de pago.",
+   "h1": [],
+   "wordCount": 855,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "title": "Emite Factura Electrónica - Sistema autorizado por SII | Bsale",
+   "description": "Sistema de venta con reportes y factura electrónica. Incluye informes de venta en línea y un excelente servicio post venta. ¡Pruébalo gratis!",
+   "h1": [
+    "Sistema de Facturación",
+    "Haz crecer tu negocio con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Lo que dicen nuestros clientes"
+   ],
+   "wordCount": 647,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "title": "Sistema de Venta para Pymes - Fácil de implementar y usar | Bsale",
+   "description": "Descubre cómo Bsale ayuda a los emprendedores a mejorar su trabajo. ¡Pruébalo gratis! Bsale mejorará la productividad de tu empresa.",
+   "h1": [
+    "Sistema de Ventas e Inventario",
+    "Aumenta tus ventas con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Lo que dicen nuestros clientes"
+   ],
+   "wordCount": 654,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "title": "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale",
+   "description": "Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con Bsale. ¡Pruébalo hoy! Sistema con reportes en tiempo real de ventas.",
+   "h1": [
+    "Sistema de Control de Inventario",
+    "Aumenta tus ventas con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Lo que dicen nuestros clientes"
+   ],
+   "wordCount": 637,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "title": "Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale",
+   "description": "Vende online con boleta electrónica y control de stock. Todo lo que necesitas para partir vendiendo en línea sin complicaciones técnicas. ¡Llama hoy!",
+   "h1": [
+    "Abre tu tienda en línea en segundos.",
+    "Llega a más clientes",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Lo que dicen nuestros clientes"
+   ],
+   "wordCount": 567,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/login-pruebas",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.pe/sheet/login-pruebas"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/sheet/plan-punto-venta"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.pe/sheet/plan-punto-venta"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
+   "detail": "16 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.pe/sheet/plan-punto-venta"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "detail": "6 H1: \"Sistema de Facturación\", \"Haz crecer tu negocio con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/facturaelectronica"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.pe/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "detail": "8 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
+   "detail": "11 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.pe/sheet/facturaelectronica"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "6 H1: \"Sistema de Ventas e Inventario\", \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "5 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "11 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "Title de 67 caracteres: \"Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "6 H1: \"Sistema de Control de Inventario\", \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "11 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "6 H1: \"Abre tu tienda en línea en segundos.\", \"Llega a más clientes\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "9 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "11 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/brand/principales",
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/brand/principales"
+  },
+  {
+   "code": "fetch_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/brand/pivot",
+   "detail": "No respondió: timeout",
+   "id": "fetch_error|https://www.bsale.com.pe/brand/pivot"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/canales-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/sheet/canales-venta"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/ecommerce-bsale",
+   "detail": "3 H1: \"Vende por Internet con tu Ecommerce\", \"¡Visita nuestras plantillas!\", \"Dedicate a hacer crecer tu negocio\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/ecommerce-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/ecommerce-bsale",
+   "detail": "1 de 30 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/ecommerce-bsale"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/lectordecodigo",
+   "detail": "5 H1: \"Sistema con Código de Barra\", \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/lectordecodigo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/lectordecodigo",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/lectordecodigo"
+  },
+  {
+   "code": "canonical_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/login-pruebas",
+   "detail": "Sin <link rel=\"canonical\">",
+   "id": "canonical_missing|https://www.bsale.com.pe/sheet/login-pruebas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/login-pruebas",
+   "detail": "Title de 23 caracteres: \"Acceso Clientes | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/sheet/login-pruebas"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/login-pruebas",
+   "detail": "Solo 21 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.pe/sheet/login-pruebas"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/puntodeventa-b",
+   "detail": "6 H1: \"¡Vende más trabajando menos!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/puntodeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/puntodeventa-b",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/puntodeventa-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/rrss",
+   "detail": "6 H1: \"Vende Por Internet con tu Ecommerce\", \"VENDE POR INTERNET\", \"Así de fácil es tener tu ecommerce con Bsale\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/rrss"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/rrss",
+   "detail": "8 de 30 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/rrss"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeventa-b",
+   "detail": "6 H1: \"¡Controla tus ventas desde un mismo lugar!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeventa-b",
+   "detail": "5 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/vendeporinternet",
+   "detail": "6 H1: \"Vende Por Internet con tu Ecommerce\", \"VENDE POR INTERNET\", \"Así de fácil es tener tu ecommerce con Bsale\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/sheet/vendeporinternet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/vendeporinternet",
+   "detail": "8 de 27 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/sheet/vendeporinternet"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/sheet/articulos",
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/sheet/articulos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-regimenes-tributarios-y-libros-contables-sunat",
+   "detail": "Title de 93 caracteres: \"Todo lo que debemos saber sobre Regímenes Tributarios y libros contables [Sunat] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-regimenes-tributarios-y-libros-contables-sunat"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-regimenes-tributarios-y-libros-contables-sunat",
+   "detail": "3 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-regimenes-tributarios-y-libros-contables-sunat"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/vitrinas-y-escaparates-5-consejos-para-atraer-mas-clientes",
+   "detail": "Title de 72 caracteres: \"Vitrinas y Escaparates: 5 Consejos Para Atraer Más Clientes | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/vitrinas-y-escaparates-5-consejos-para-atraer-mas-clientes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/vitrinas-y-escaparates-5-consejos-para-atraer-mas-clientes",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/vitrinas-y-escaparates-5-consejos-para-atraer-mas-clientes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce",
+   "detail": "Title de 81 caracteres: \"Las 5 Mejores Plataformas de Ecommerce Presentes en Perú [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce",
+   "detail": "6 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-beneficios-de-formalizar-una-empresa-pymes",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/6-beneficios-de-formalizar-una-empresa-pymes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-beneficios-de-tener-un-sistema-de-control-de-inventarios-stock",
+   "detail": "Title de 79 caracteres: \"5 Beneficios De Tener Un Sistema De Control De Inventarios [STOCK] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/5-beneficios-de-tener-un-sistema-de-control-de-inventarios-stock"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-beneficios-de-tener-un-sistema-de-control-de-inventarios-stock",
+   "detail": "5 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/5-beneficios-de-tener-un-sistema-de-control-de-inventarios-stock"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/4-estrategias-para-fidelizar-a-tus-clientes-ventas",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/4-estrategias-para-fidelizar-a-tus-clientes-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-maneras-que-un-sistema-de-ventas-ayuda-a-las-pymes",
+   "detail": "5 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/5-maneras-que-un-sistema-de-ventas-ayuda-a-las-pymes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/estrategias-de-control-de-inventarios-stock",
+   "detail": "2 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/estrategias-de-control-de-inventarios-stock"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/conoce-las-7-pasarelas-de-pago-mas-usadas-en-peru-ecommerce",
+   "detail": "Title de 74 caracteres: \"Conoce Las 7 Pasarelas De Pago Más Usadas En Perú [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/conoce-las-7-pasarelas-de-pago-mas-usadas-en-peru-ecommerce"
+  },
+  {
+   "code": "fetch_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/article/10-consejos-para-enamorar-a-tus-clientes-tips",
+   "detail": "No respondió: timeout",
+   "id": "fetch_error|https://www.bsale.com.pe/article/10-consejos-para-enamorar-a-tus-clientes-tips"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/quieres-abrir-tu-tienda-online-8-pasos-para-crear-exitosamente-tu-e-commerce-ecommerce",
+   "detail": "Title de 103 caracteres: \"¿Quieres Abrir Tu Tienda Online? 8 Pasos Para Crear Exitosamente Tu E-commerce [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/quieres-abrir-tu-tienda-online-8-pasos-para-crear-exitosamente-tu-e-commerce-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/quieres-abrir-tu-tienda-online-8-pasos-para-crear-exitosamente-tu-e-commerce-ecommerce",
+   "detail": "12 de 20 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/quieres-abrir-tu-tienda-online-8-pasos-para-crear-exitosamente-tu-e-commerce-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-consejos-para-elegir-los-equipos-para-tu-punto-de-venta-equipos",
+   "detail": "Title de 80 caracteres: \"6 Consejos Para Elegir Los Equipos Para Tu Punto De Venta [Equipos] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/6-consejos-para-elegir-los-equipos-para-tu-punto-de-venta-equipos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-consejos-para-elegir-los-equipos-para-tu-punto-de-venta-equipos",
+   "detail": "7 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/6-consejos-para-elegir-los-equipos-para-tu-punto-de-venta-equipos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-ayudar-a-mi-negocio-en-tiempos-de-coronavirus-covid",
+   "detail": "Title de 71 caracteres: \"Cómo Ayudar A Mi Negocio En Tiempos De Coronavirus [COVID] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-ayudar-a-mi-negocio-en-tiempos-de-coronavirus-covid"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-ayudar-a-mi-negocio-en-tiempos-de-coronavirus-covid",
+   "detail": "2 de 28 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-ayudar-a-mi-negocio-en-tiempos-de-coronavirus-covid"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/trucos-para-fotografiar-tus-productos-desde-casa-tips",
+   "detail": "Title de 68 caracteres: \"Trucos Para Fotografiar Tus Productos Desde Casa [Tips] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/trucos-para-fotografiar-tus-productos-desde-casa-tips"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/trucos-para-fotografiar-tus-productos-desde-casa-tips",
+   "detail": "21 de 29 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/trucos-para-fotografiar-tus-productos-desde-casa-tips"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-claves-para-crear-tus-primeras-campanas-de-publicidad-en-internet",
+   "detail": "Title de 80 caracteres: \"5 Claves Para Crear Tus Primeras Campañas De Publicidad En Internet | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/5-claves-para-crear-tus-primeras-campanas-de-publicidad-en-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-claves-para-crear-tus-primeras-campanas-de-publicidad-en-internet",
+   "detail": "18 de 26 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/5-claves-para-crear-tus-primeras-campanas-de-publicidad-en-internet"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-razones-por-las-que-vender-en-facebook-potencia-tu-ecommerce",
+   "detail": "Title de 75 caracteres: \"6 Razones Por Las Que Vender En Facebook Potencia Tu Ecommerce | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/6-razones-por-las-que-vender-en-facebook-potencia-tu-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-razones-por-las-que-vender-en-facebook-potencia-tu-ecommerce",
+   "detail": "10 de 18 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/6-razones-por-las-que-vender-en-facebook-potencia-tu-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/entrevista-a-mateo-ruiz-de-somocurcio-cofundador-de-amaru-superfoods-bsale-fue-una-solucion-recontra-buena-y-rapida",
+   "detail": "Title de 131 caracteres: \"Entrevista A Mateo Ruiz de Somocurcio, Cofundador De Amaru Superfoods “Bsale fue una solución recontra buena y rápida” | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/entrevista-a-mateo-ruiz-de-somocurcio-cofundador-de-amaru-superfoods-bsale-fue-una-solucion-recontra-buena-y-rapida"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/entrevista-a-mateo-ruiz-de-somocurcio-cofundador-de-amaru-superfoods-bsale-fue-una-solucion-recontra-buena-y-rapida",
+   "detail": "5 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/entrevista-a-mateo-ruiz-de-somocurcio-cofundador-de-amaru-superfoods-bsale-fue-una-solucion-recontra-buena-y-rapida"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/logistica-en-un-ecommerce-6-puntos-claves-ecommerce",
+   "detail": "Title de 67 caracteres: \"Logística En Un Ecommerce: 6 Puntos Claves [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/logistica-en-un-ecommerce-6-puntos-claves-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/8-recomendaciones-para-reactivar-las-ventas-en-tu-negocio",
+   "detail": "Title de 70 caracteres: \"8 Recomendaciones Para Reactivar Las Ventas En Tu Negocio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/8-recomendaciones-para-reactivar-las-ventas-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/8-recomendaciones-para-reactivar-las-ventas-en-tu-negocio",
+   "detail": "3 de 21 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/8-recomendaciones-para-reactivar-las-ventas-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/punto-de-venta-movil-para-pymes-beneficios-y-usabilidad",
+   "detail": "Title de 69 caracteres: \"Punto De Venta Móvil Para Pymes: Beneficios y Usabilidad | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/punto-de-venta-movil-para-pymes-beneficios-y-usabilidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/punto-de-venta-movil-para-pymes-beneficios-y-usabilidad",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/punto-de-venta-movil-para-pymes-beneficios-y-usabilidad"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/colas-en-tu-tienda-en-tiempos-de-pandemia-reduce-las-aglomeraciones",
+   "detail": "Title de 82 caracteres: \"¿Colas En Tu Tienda? En Tiempos De Pandemia Reduce Las Aglomeraciones | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/colas-en-tu-tienda-en-tiempos-de-pandemia-reduce-las-aglomeraciones"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/colas-en-tu-tienda-en-tiempos-de-pandemia-reduce-las-aglomeraciones",
+   "detail": "15 de 23 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/colas-en-tu-tienda-en-tiempos-de-pandemia-reduce-las-aglomeraciones"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/los-5-casos-en-que-sunat-permite-emitir-facturas-fisicas-de-contingencia-facturacion",
+   "detail": "Title de 99 caracteres: \"Los 5 Casos En Que SUNAT Permite Emitir Facturas Físicas De Contingencia [facturación] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/los-5-casos-en-que-sunat-permite-emitir-facturas-fisicas-de-contingencia-facturacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/los-5-casos-en-que-sunat-permite-emitir-facturas-fisicas-de-contingencia-facturacion",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/los-5-casos-en-que-sunat-permite-emitir-facturas-fisicas-de-contingencia-facturacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-claves-para-empezar-a-vender-mediante-dropshipping-ventas",
+   "detail": "Title de 74 caracteres: \"5 Claves Para Empezar A Vender Mediante Dropshipping [ventas] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/5-claves-para-empezar-a-vender-mediante-dropshipping-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-claves-para-empezar-a-vender-mediante-dropshipping-ventas",
+   "detail": "8 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/5-claves-para-empezar-a-vender-mediante-dropshipping-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-como-ayuda-a-las-pymes-a-mejorar-la-gestion-de-sus-ventas-ventas",
+   "detail": "Title de 88 caracteres: \"Bsale: ¿Cómo Ayuda A Las Pymes A Mejorar La Gestión De Sus Ventas? [Ventas] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-como-ayuda-a-las-pymes-a-mejorar-la-gestion-de-sus-ventas-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-como-ayuda-a-las-pymes-a-mejorar-la-gestion-de-sus-ventas-ventas",
+   "detail": "9 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-como-ayuda-a-las-pymes-a-mejorar-la-gestion-de-sus-ventas-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/las-6-redes-sociales-mas-usadas-en-un-negocio-redes-sociales",
+   "detail": "Title de 75 caracteres: \"Las 6 Redes Sociales Más Usadas En Un Negocio [redes sociales] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/las-6-redes-sociales-mas-usadas-en-un-negocio-redes-sociales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/las-6-redes-sociales-mas-usadas-en-un-negocio-redes-sociales",
+   "detail": "7 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/las-6-redes-sociales-mas-usadas-en-un-negocio-redes-sociales"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-consejos-para-aumentar-las-ventas-en-tu-tienda-online-ecommerce",
+   "detail": "Title de 81 caracteres: \"10 Consejos Para Aumentar Las Ventas En Tu Tienda Online [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/10-consejos-para-aumentar-las-ventas-en-tu-tienda-online-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-consejos-para-aumentar-las-ventas-en-tu-tienda-online-ecommerce",
+   "detail": "14 de 22 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/10-consejos-para-aumentar-las-ventas-en-tu-tienda-online-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-ventajas-de-usar-factura-y-boleta-electronica-facturacion",
+   "detail": "Title de 74 caracteres: \"6 Ventajas de usar factura y boleta electrónica [facturación] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/6-ventajas-de-usar-factura-y-boleta-electronica-facturacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-ventajas-de-usar-factura-y-boleta-electronica-facturacion",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/6-ventajas-de-usar-factura-y-boleta-electronica-facturacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/mama-y-emprendedora-5-razones-de-su-exito",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/mama-y-emprendedora-5-razones-de-su-exito"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/7-metricas-claves-para-medir-el-rendimiento-de-tu-ecommerce-con-google-analytics-ecommerce",
+   "detail": "Title de 105 caracteres: \"7 Métricas Claves Para Medir El Rendimiento De Tu Ecommerce Con Google Analytics [Ecommerce] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/7-metricas-claves-para-medir-el-rendimiento-de-tu-ecommerce-con-google-analytics-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/7-metricas-claves-para-medir-el-rendimiento-de-tu-ecommerce-con-google-analytics-ecommerce",
+   "detail": "7 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/7-metricas-claves-para-medir-el-rendimiento-de-tu-ecommerce-con-google-analytics-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/guia-para-hacer-crecer-tu-negocio-10-consejos-para-expandir-una-pequena-empresa-pymes",
+   "detail": "Title de 101 caracteres: \"Guía Para Hacer Crecer Tu Negocio: 10 Consejos Para Expandir Una Pequeña Empresa [Pymes] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/guia-para-hacer-crecer-tu-negocio-10-consejos-para-expandir-una-pequena-empresa-pymes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/guia-para-hacer-crecer-tu-negocio-10-consejos-para-expandir-una-pequena-empresa-pymes",
+   "detail": "6 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/guia-para-hacer-crecer-tu-negocio-10-consejos-para-expandir-una-pequena-empresa-pymes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-reporte-de-inventario-y-como-se-usa-stock",
+   "detail": "Title de 68 caracteres: \"¿Qué Es Un Reporte De Inventario Y Cómo Se Usa? [stock] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/que-es-un-reporte-de-inventario-y-como-se-usa-stock"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-reporte-de-inventario-y-como-se-usa-stock",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/que-es-un-reporte-de-inventario-y-como-se-usa-stock"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-mamis-chef-tienda-de-reposteria-especializada",
+   "detail": "Title de 86 caracteres: \"Conoce el caso de éxito de Mamis Chef, tienda de repostería especializada | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-mamis-chef-tienda-de-reposteria-especializada"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-mamis-chef-tienda-de-reposteria-especializada",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-mamis-chef-tienda-de-reposteria-especializada"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-hacer-crecer-tu-negocio-edicion-petshop",
+   "detail": "6 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-hacer-crecer-tu-negocio-edicion-petshop"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio",
+   "detail": "Title de 68 caracteres: \"10 Ideas De Halloween Para Atraer Clientes A Tu Negocio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio",
+   "detail": "3 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-un-ose-sunat",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/todo-lo-que-debemos-saber-sobre-un-ose-sunat"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/ventajas-de-usar-un-sistema-de-ventas-online-sistema",
+   "detail": "Title de 67 caracteres: \"Ventajas De Usar Un Sistema De Ventas Online [Sistema] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/ventajas-de-usar-un-sistema-de-ventas-online-sistema"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/ventajas-de-usar-un-sistema-de-ventas-online-sistema",
+   "detail": "7 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/ventajas-de-usar-un-sistema-de-ventas-online-sistema"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/ventajas-de-las-aplicaciones-moviles",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/ventajas-de-las-aplicaciones-moviles"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-punto-de-venta-pos-definicion-y-beneficios",
+   "detail": "Title de 70 caracteres: \"¿Qué es un Punto De Venta (POS)?: Definición y Beneficios | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/que-es-un-punto-de-venta-pos-definicion-y-beneficios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-ecommerce-tienda-en-linea-definicion-y-beneficios",
+   "detail": "Title de 77 caracteres: \"¿Qué es un Ecommerce (Tienda En Línea)?: Definición Y Beneficios | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/que-es-un-ecommerce-tienda-en-linea-definicion-y-beneficios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-ecommerce-tienda-en-linea-definicion-y-beneficios",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/que-es-un-ecommerce-tienda-en-linea-definicion-y-beneficios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas",
+   "detail": "Title de 74 caracteres: \"¿Cuánto Te Ayuda Realmente Un Sistema De Ventas A Vender Más? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas",
+   "detail": "8 H1: \"¿Cuánto Te Ayuda Realmente Un Sistema De Ventas A \", \"1) Te ayuda a ahorrar horas/hombre para enfocarte \", \"2) Monitorea inventario en tiempo real para no per\"",
+   "id": "h1_multiple|https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas",
+   "detail": "6 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuanto-te-ayuda-realmente-un-sistema-de-ventas-a-vender-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/plan-comercial-para-pymes-como-hacerlo",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/plan-comercial-para-pymes-como-hacerlo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/6-razones-por-las-que-debo-vender-por-internet",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/6-razones-por-las-que-debo-vender-por-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/mes-del-amor-como-hacer-que-tu-marca-sea-amada",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/mes-del-amor-como-hacer-que-tu-marca-sea-amada"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/article/politica-de-cookies",
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/article/politica-de-cookies"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-sistemas-de-facturacion-electronica",
+   "detail": "Title de 71 caracteres: \"Cuáles Son Los Mejores Sistemas De Facturación Electrónica | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/cuales-son-los-mejores-sistemas-de-facturacion-electronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-sistemas-de-facturacion-electronica",
+   "detail": "8 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuales-son-los-mejores-sistemas-de-facturacion-electronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/4-herramientas-para-hacer-mas-rentable-tu-bodega",
+   "detail": "5 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/4-herramientas-para-hacer-mas-rentable-tu-bodega"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-crear-una-empresa-en-peru",
+   "detail": "4 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-crear-una-empresa-en-peru"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/article/politica-de-privacidad",
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/article/politica-de-privacidad"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/article/7-ideas-de-marketing-para-el-dia-de-san-valentin",
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/article/7-ideas-de-marketing-para-el-dia-de-san-valentin"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/campana-escolar-2023-como-impulsar-las-ventas-de-tu-negocio",
+   "detail": "Title de 75 caracteres: \"Campaña escolar 2023: ¿cómo impulsar las ventas de tu negocio? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/campana-escolar-2023-como-impulsar-las-ventas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/campana-escolar-2023-como-impulsar-las-ventas-de-tu-negocio",
+   "detail": "3 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/campana-escolar-2023-como-impulsar-las-ventas-de-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/control-de-inventarios-en-que-consiste-como-hacerlo-y-por-que-es-importante",
+   "detail": "Title de 92 caracteres: \"Control de inventarios: ¿en qué consiste, cómo hacerlo y por qué es importante? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/control-de-inventarios-en-que-consiste-como-hacerlo-y-por-que-es-importante"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru",
+   "detail": "Title de 93 caracteres: \"1ra edición de la Feria Digital de Bsale conectó a emprendedores de Chile y Perú | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru",
+   "detail": "1 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-softwares-para-toma-de-inventario-en-peru",
+   "detail": "Title de 79 caracteres: \"¿Cuáles Son Los Mejores Softwares Para Toma de Inventario En Perú? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/cuales-son-los-mejores-softwares-para-toma-de-inventario-en-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-softwares-para-toma-de-inventario-en-peru",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuales-son-los-mejores-softwares-para-toma-de-inventario-en-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/historias-de-emprendimientos-que-nos-impulsan",
+   "detail": "12 de 20 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/historias-de-emprendimientos-que-nos-impulsan"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/reporte-de-ventas-que-es-y-como-crearlo",
+   "detail": "3 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/reporte-de-ventas-que-es-y-como-crearlo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-el-granero-de-lima-tienda-ecosostenible",
+   "detail": "Title de 80 caracteres: \"Conoce El Caso De Éxito De El Granero De Lima, Tienda Ecosostenible | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-el-granero-de-lima-tienda-ecosostenible"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-el-granero-de-lima-tienda-ecosostenible",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/conoce-el-caso-de-exito-de-el-granero-de-lima-tienda-ecosostenible"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/los-mejores-sistemas-de-venta",
+   "detail": "6 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/los-mejores-sistemas-de-venta"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-bsale-ayudo-a-wawow-petshop-y-consultorio-veterinario-con-su-control-de-inventario",
+   "detail": "Title de 101 caracteres: \"Cómo Bsale ayudó a Wawow, petshop y consultorio veterinario con su control de inventario | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-bsale-ayudo-a-wawow-petshop-y-consultorio-veterinario-con-su-control-de-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-bsale-ayudo-a-wawow-petshop-y-consultorio-veterinario-con-su-control-de-inventario",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-bsale-ayudo-a-wawow-petshop-y-consultorio-veterinario-con-su-control-de-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/los-terminos-y-condiciones",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/los-terminos-y-condiciones"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-afecta-el-ano-nuevo-chino-a-los-negocios",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-afecta-el-ano-nuevo-chino-a-los-negocios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-alcanzar-tus-metas-de-ventas-en-el-2023",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-alcanzar-tus-metas-de-ventas-en-el-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/historias-que-inspiran-oh-jala-una-panaderia-diferente",
+   "detail": "Title de 69 caracteres: \"Historias que inspiran: Oh-Jalá, una panadería diferente | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/historias-que-inspiran-oh-jala-una-panaderia-diferente"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/historias-que-inspiran-oh-jala-una-panaderia-diferente",
+   "detail": "7 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/historias-que-inspiran-oh-jala-una-panaderia-diferente"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-bsale-te-ayuda-a-reducir-gastos-en-tu-negocio",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-bsale-te-ayuda-a-reducir-gastos-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-la-escasez-del-agua-afecta-a-los-negocios",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-la-escasez-del-agua-afecta-a-los-negocios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-debes-considerar-al-emitir-facturas-electronicas-en-el-2023",
+   "detail": "Title de 78 caracteres: \"¿Qué debes considerar al emitir facturas electrónicas en el 2023? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/que-debes-considerar-al-emitir-facturas-electronicas-en-el-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-debes-considerar-al-emitir-facturas-electronicas-en-el-2023",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/que-debes-considerar-al-emitir-facturas-electronicas-en-el-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-hacer-una-cotizacion-para-tus-clientes",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-hacer-una-cotizacion-para-tus-clientes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-vs-shopify-como-elegir-la-mejor-plataforma-de-e-commerce-para-tu-negocio",
+   "detail": "Title de 94 caracteres: \"Bsale vs Shopify: ¿cómo elegir la mejor plataforma de e-commerce para tu negocio? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-vs-shopify-como-elegir-la-mejor-plataforma-de-e-commerce-para-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-vs-shopify-como-elegir-la-mejor-plataforma-de-e-commerce-para-tu-negocio",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-vs-shopify-como-elegir-la-mejor-plataforma-de-e-commerce-para-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-bsale-ayuda-a-cuidar-el-medio-ambiente",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-bsale-ayuda-a-cuidar-el-medio-ambiente"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/impulsa-las-ventas-de-tu-e-commerce-con-bsale",
+   "detail": "5 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/impulsa-las-ventas-de-tu-e-commerce-con-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-software-para-hacer-cotizaciones",
+   "detail": "Title de 70 caracteres: \"¿Cuáles son los mejores software para hacer cotizaciones? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/cuales-son-los-mejores-software-para-hacer-cotizaciones"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuales-son-los-mejores-software-para-hacer-cotizaciones",
+   "detail": "7 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuales-son-los-mejores-software-para-hacer-cotizaciones"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/3-consejos-para-impulsar-las-ventas-de-tu-tienda-online-en-fechas-especiales",
+   "detail": "Title de 89 caracteres: \"3 consejos para impulsar las ventas de tu tienda online en fechas especiales | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/3-consejos-para-impulsar-las-ventas-de-tu-tienda-online-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/3-consejos-para-impulsar-las-ventas-de-tu-tienda-online-en-fechas-especiales",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/3-consejos-para-impulsar-las-ventas-de-tu-tienda-online-en-fechas-especiales"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tips-para-reducir-el-abandono-del-carrito-de-compras-de-tu-tienda-online",
+   "detail": "Title de 85 caracteres: \"Tips para reducir el abandono del carrito de compras de tu tienda online | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/tips-para-reducir-el-abandono-del-carrito-de-compras-de-tu-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tips-para-reducir-el-abandono-del-carrito-de-compras-de-tu-tienda-online",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/tips-para-reducir-el-abandono-del-carrito-de-compras-de-tu-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/4-estrategias-para-promocionar-un-producto-en-internet",
+   "detail": "Title de 67 caracteres: \"4 estrategias para promocionar un producto en Internet | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/4-estrategias-para-promocionar-un-producto-en-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/4-estrategias-para-promocionar-un-producto-en-internet",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/4-estrategias-para-promocionar-un-producto-en-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-crear-una-pagina-web-para-mi-negocio",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-crear-una-pagina-web-para-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-estuvo-presente-en-dos-importantes-ferias-del-rubro-maternidad",
+   "detail": "Title de 81 caracteres: \"Bsale estuvo presente en dos importantes ferias del rubro maternidad | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-estuvo-presente-en-dos-importantes-ferias-del-rubro-maternidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-estuvo-presente-en-dos-importantes-ferias-del-rubro-maternidad",
+   "detail": "5 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-estuvo-presente-en-dos-importantes-ferias-del-rubro-maternidad"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-poner-mi-negocio-en-google-maps-y-cuales-son-los-beneficios",
+   "detail": "Title de 79 caracteres: \"¿Cómo poner mi negocio en Google Maps y cuáles son los beneficios? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-poner-mi-negocio-en-google-maps-y-cuales-son-los-beneficios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-poner-mi-negocio-en-google-maps-y-cuales-son-los-beneficios",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-poner-mi-negocio-en-google-maps-y-cuales-son-los-beneficios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tips-para-hacer-un-buen-cierre-de-caja-y-evitar-perdidas-en-tu-negocio",
+   "detail": "Title de 83 caracteres: \"Tips para hacer un buen cierre de caja y evitar pérdidas en tu negocio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/tips-para-hacer-un-buen-cierre-de-caja-y-evitar-perdidas-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tips-para-hacer-un-buen-cierre-de-caja-y-evitar-perdidas-en-tu-negocio",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/tips-para-hacer-un-buen-cierre-de-caja-y-evitar-perdidas-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/fiestas-patrias-como-preparar-tu-negocio-para-vender-mas",
+   "detail": "Title de 72 caracteres: \"Fiestas Patrias: ¿cómo preparar tu negocio para vender más? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/fiestas-patrias-como-preparar-tu-negocio-para-vender-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/fiestas-patrias-como-preparar-tu-negocio-para-vender-mas",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/fiestas-patrias-como-preparar-tu-negocio-para-vender-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/para-que-sirve-la-rotacion-de-inventarios",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/para-que-sirve-la-rotacion-de-inventarios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/gestiona-facilmente-tus-cobros-en-linea-con-bsale-y-flow",
+   "detail": "Title de 69 caracteres: \"Gestiona fácilmente tus cobros en línea con Bsale y Flow | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/gestiona-facilmente-tus-cobros-en-linea-con-bsale-y-flow"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/gestiona-facilmente-tus-cobros-en-linea-con-bsale-y-flow",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/gestiona-facilmente-tus-cobros-en-linea-con-bsale-y-flow"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuenta-tu-historia-y-gana-un-ano-gratis-de-bsale",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuenta-tu-historia-y-gana-un-ano-gratis-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-anular-una-factura-electronica",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-anular-una-factura-electronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/claves-para-escoger-las-mejores-pasarelas-de-pago-para-tu-tienda-online",
+   "detail": "Title de 84 caracteres: \"Claves para escoger las mejores pasarelas de pago para tu tienda online | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/claves-para-escoger-las-mejores-pasarelas-de-pago-para-tu-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/claves-para-escoger-las-mejores-pasarelas-de-pago-para-tu-tienda-online",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/claves-para-escoger-las-mejores-pasarelas-de-pago-para-tu-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/black-friday-2023-4-consejos-para-preparar-tu-inventario",
+   "detail": "Title de 70 caracteres: \"Black Friday 2023: 4 consejos para preparar tu inventario | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/black-friday-2023-4-consejos-para-preparar-tu-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/black-friday-2023-4-consejos-para-preparar-tu-inventario",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/black-friday-2023-4-consejos-para-preparar-tu-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/coem-2023-bsale-participo-y-premio-a-los-emprendedores",
+   "detail": "Title de 68 caracteres: \"COEM 2023: Bsale participó y premió a los emprendedores | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/coem-2023-bsale-participo-y-premio-a-los-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/coem-2023-bsale-participo-y-premio-a-los-emprendedores",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/coem-2023-bsale-participo-y-premio-a-los-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-estuvo-presente-en-la-feria-expotextil-2023",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-estuvo-presente-en-la-feria-expotextil-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/guia-de-remision-que-es-y-como-crearla",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/guia-de-remision-que-es-y-como-crearla"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/taller-de-inventario-emprendedores-aprendieron-a-dominar-su-stock-con-bsale",
+   "detail": "Title de 89 caracteres: \"Taller de inventario: emprendedores aprendieron a dominar su stock con Bsale | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/taller-de-inventario-emprendedores-aprendieron-a-dominar-su-stock-con-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/taller-de-inventario-emprendedores-aprendieron-a-dominar-su-stock-con-bsale",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/taller-de-inventario-emprendedores-aprendieron-a-dominar-su-stock-con-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-y-kambista-se-alian-para-brindarte-la-mejor-tasa-de-cambio",
+   "detail": "Title de 77 caracteres: \"Bsale y Kambista se alían para brindarte la mejor tasa de cambio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-y-kambista-se-alian-para-brindarte-la-mejor-tasa-de-cambio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-y-kambista-se-alian-para-brindarte-la-mejor-tasa-de-cambio",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-y-kambista-se-alian-para-brindarte-la-mejor-tasa-de-cambio"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales",
+   "detail": "Responde 502 y está en el sitemap",
+   "id": "http_error|https://www.bsale.com.pe/article/webinar-como-optimizar-la-gestion-de-tu-inventario-en-fechas-especiales"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/feria-navidena-asi-fue-nuestro-encuentro-con-clientes-y-emprendedores",
+   "detail": "Title de 83 caracteres: \"Feria Navideña: así fue nuestro encuentro con clientes y emprendedores | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/feria-navidena-asi-fue-nuestro-encuentro-con-clientes-y-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/feria-navidena-asi-fue-nuestro-encuentro-con-clientes-y-emprendedores",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/feria-navidena-asi-fue-nuestro-encuentro-con-clientes-y-emprendedores"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/calendario-de-ferias-y-eventos-para-emprendedores-que-no-puedes-perderte",
+   "detail": "Title de 85 caracteres: \"Calendario de ferias y eventos para emprendedores que no puedes perderte | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/calendario-de-ferias-y-eventos-para-emprendedores-que-no-puedes-perderte"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/calendario-de-ferias-y-eventos-para-emprendedores-que-no-puedes-perderte",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/calendario-de-ferias-y-eventos-para-emprendedores-que-no-puedes-perderte"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-estuvo-en-conecta-2024",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-estuvo-en-conecta-2024"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/ventas-bajo-control-asi-fue-el-taller-brindado-por-bsale-y-daniel-iriarte",
+   "detail": "Title de 87 caracteres: \"Ventas bajo control: así fue el taller brindado por Bsale y Daniel Iriarte | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/ventas-bajo-control-asi-fue-el-taller-brindado-por-bsale-y-daniel-iriarte"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/ventas-bajo-control-asi-fue-el-taller-brindado-por-bsale-y-daniel-iriarte",
+   "detail": "2 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/ventas-bajo-control-asi-fue-el-taller-brindado-por-bsale-y-daniel-iriarte"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-tips-de-daniel-bonifaz-para-cuidar-las-finanzas-de-tu-emprendimiento",
+   "detail": "Title de 84 caracteres: \"10 Tips de Daniel Bonifaz para cuidar las finanzas de tu emprendimiento | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/10-tips-de-daniel-bonifaz-para-cuidar-las-finanzas-de-tu-emprendimiento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/10-tips-de-daniel-bonifaz-para-cuidar-las-finanzas-de-tu-emprendimiento",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/10-tips-de-daniel-bonifaz-para-cuidar-las-finanzas-de-tu-emprendimiento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/recomienda-bsale-y-obten-un-mes-gratis",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/recomienda-bsale-y-obten-un-mes-gratis"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sabes-que-son-las-boletas-y-facturas-de-contingencia-sepa-cuando-y-como-usarlas-facturacion",
+   "detail": "Title de 108 caracteres: \"¿Sabes Qué Son Las Boletas Y Facturas de Contingencia? Sepa Cuándo Y Cómo Usarlas [facturacion] | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/sabes-que-son-las-boletas-y-facturas-de-contingencia-sepa-cuando-y-como-usarlas-facturacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sabes-que-son-las-boletas-y-facturas-de-contingencia-sepa-cuando-y-como-usarlas-facturacion",
+   "detail": "5 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/sabes-que-son-las-boletas-y-facturas-de-contingencia-sepa-cuando-y-como-usarlas-facturacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-medios-de-pago-debo-implementar-en-mi-negocio",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/que-medios-de-pago-debo-implementar-en-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/domina-tu-stock-lecciones-y-testimonios-de-nuestro-segundo-taller-para-emprendedores",
+   "detail": "Title de 98 caracteres: \"Domina tu stock: lecciones y testimonios de nuestro segundo taller para emprendedores | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/domina-tu-stock-lecciones-y-testimonios-de-nuestro-segundo-taller-para-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/domina-tu-stock-lecciones-y-testimonios-de-nuestro-segundo-taller-para-emprendedores",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/domina-tu-stock-lecciones-y-testimonios-de-nuestro-segundo-taller-para-emprendedores"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/webinar-impulsa-tus-ventas-online-en-fechas-especiales",
+   "detail": "Title de 69 caracteres: \"[Webinar] Impulsa tus ventas online en fechas especiales | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/webinar-impulsa-tus-ventas-online-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/webinar-impulsa-tus-ventas-online-en-fechas-especiales",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/webinar-impulsa-tus-ventas-online-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-participo-en-la-expo-proveedores-2024",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-participo-en-la-expo-proveedores-2024"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuando-vence-el-periodo-de-flexibilizacion-de-las-guias-de-remision-electronicas",
+   "detail": "Title de 95 caracteres: \"¿Cuándo vence el periodo de flexibilización de las Guías de Remisión Electrónicas? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/cuando-vence-el-periodo-de-flexibilizacion-de-las-guias-de-remision-electronicas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/cuando-vence-el-periodo-de-flexibilizacion-de-las-guias-de-remision-electronicas",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/cuando-vence-el-periodo-de-flexibilizacion-de-las-guias-de-remision-electronicas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-hacer-un-inventario-en-excel-plantilla-gratis",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-hacer-un-inventario-en-excel-plantilla-gratis"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/expo-detalles-2024-bsale-compartio-con-emprendedores-de-la-industria-del-calzado-en-peru",
+   "detail": "Title de 102 caracteres: \"Expo Detalles 2024: Bsale compartió con emprendedores de la industria del calzado en Perú | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/expo-detalles-2024-bsale-compartio-con-emprendedores-de-la-industria-del-calzado-en-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/expo-detalles-2024-bsale-compartio-con-emprendedores-de-la-industria-del-calzado-en-peru",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/expo-detalles-2024-bsale-compartio-con-emprendedores-de-la-industria-del-calzado-en-peru"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-en-expo-plast-2024-asi-fue-nuestra-participacion",
+   "detail": "Title de 68 caracteres: \"Bsale en Expo Plast 2024: así fue nuestra participación | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-en-expo-plast-2024-asi-fue-nuestra-participacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-en-expo-plast-2024-asi-fue-nuestra-participacion",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-en-expo-plast-2024-asi-fue-nuestra-participacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/3-herramientas-digitales-que-necesitas-para-vender-por-internet",
+   "detail": "Title de 76 caracteres: \"3 herramientas digitales que necesitas para vender por Internet | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/3-herramientas-digitales-que-necesitas-para-vender-por-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/3-herramientas-digitales-que-necesitas-para-vender-por-internet",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/3-herramientas-digitales-que-necesitas-para-vender-por-internet"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-organizar-tu-funnel-de-ventas-para-potenciar-el-exito-de-tu-negocio",
+   "detail": "Title de 87 caracteres: \"¿Cómo organizar tu funnel de ventas para potenciar el éxito de tu negocio? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-organizar-tu-funnel-de-ventas-para-potenciar-el-exito-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-organizar-tu-funnel-de-ventas-para-potenciar-el-exito-de-tu-negocio",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-organizar-tu-funnel-de-ventas-para-potenciar-el-exito-de-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tecnosalud-la-importancia-del-control-del-inventario-en-el-sector-salud",
+   "detail": "Title de 85 caracteres: \"Tecnosalud: la importancia del control del inventario en el sector salud | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/tecnosalud-la-importancia-del-control-del-inventario-en-el-sector-salud"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/tecnosalud-la-importancia-del-control-del-inventario-en-el-sector-salud",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/tecnosalud-la-importancia-del-control-del-inventario-en-el-sector-salud"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/checklist-alista-tu-negocio-para-la-campana-navidena",
+   "detail": "Title de 66 caracteres: \"Checklist: alista tu negocio para la campaña navideña | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/checklist-alista-tu-negocio-para-la-campana-navidena"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/checklist-alista-tu-negocio-para-la-campana-navidena",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/checklist-alista-tu-negocio-para-la-campana-navidena"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/expotextil-cuales-son-los-retos-de-gestionar-el-stock-de-un-negocio-del-sector-textil",
+   "detail": "Title de 101 caracteres: \"Expotextil: ¿Cuáles son los retos de gestionar el stock de un negocio del sector textil? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/expotextil-cuales-son-los-retos-de-gestionar-el-stock-de-un-negocio-del-sector-textil"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/expotextil-cuales-son-los-retos-de-gestionar-el-stock-de-un-negocio-del-sector-textil",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/expotextil-cuales-son-los-retos-de-gestionar-el-stock-de-un-negocio-del-sector-textil"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/campana-escolar-2025-como-preparar-tu-inventario",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/campana-escolar-2025-como-preparar-tu-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/calendario-de-ferias-para-emprendedores-en-el-2025",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/calendario-de-ferias-para-emprendedores-en-el-2025"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/san-valentin-como-gestionar-el-inventario-de-tu-tienda-de-regalos",
+   "detail": "Title de 81 caracteres: \"San Valentín: ¿cómo gestionar el inventario de tu tienda de regalos? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/san-valentin-como-gestionar-el-inventario-de-tu-tienda-de-regalos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/san-valentin-como-gestionar-el-inventario-de-tu-tienda-de-regalos",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/san-valentin-como-gestionar-el-inventario-de-tu-tienda-de-regalos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/quieres-crecer-en-el-mercado-gamer-conoce-la-estrategia-que-impulso-el-exito-de-este-emprendimiento",
+   "detail": "Title de 114 caracteres: \"¿Quieres crecer en el mercado gamer? Conoce la estrategia que impulsó el éxito de este emprendimiento | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/quieres-crecer-en-el-mercado-gamer-conoce-la-estrategia-que-impulso-el-exito-de-este-emprendimiento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/quieres-crecer-en-el-mercado-gamer-conoce-la-estrategia-que-impulso-el-exito-de-este-emprendimiento",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/quieres-crecer-en-el-mercado-gamer-conoce-la-estrategia-que-impulso-el-exito-de-este-emprendimiento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/vendes-online-conoce-como-dar-el-siguiente-paso-con-una-tienda-fisica",
+   "detail": "Title de 84 caracteres: \"¿Vendes online? Conoce cómo dar el siguiente paso con una tienda física | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/vendes-online-conoce-como-dar-el-siguiente-paso-con-una-tienda-fisica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/vendes-online-conoce-como-dar-el-siguiente-paso-con-una-tienda-fisica",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/vendes-online-conoce-como-dar-el-siguiente-paso-con-una-tienda-fisica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/taller-para-emprendedores-como-puedo-aparecer-en-google-maps",
+   "detail": "Title de 76 caracteres: \"Taller para emprendedores: ¿cómo puedo aparecer en Google Maps? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/taller-para-emprendedores-como-puedo-aparecer-en-google-maps"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/taller-para-emprendedores-como-puedo-aparecer-en-google-maps",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/taller-para-emprendedores-como-puedo-aparecer-en-google-maps"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/e-summit-peru-como-evolucionara-el-e-commerce-en-el-2025",
+   "detail": "Title de 72 caracteres: \"E-summit Perú: ¿cómo evolucionará el e-commerce en el 2025? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/e-summit-peru-como-evolucionara-el-e-commerce-en-el-2025"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/e-summit-peru-como-evolucionara-el-e-commerce-en-el-2025",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/e-summit-peru-como-evolucionara-el-e-commerce-en-el-2025"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/crecer-con-tecnologia-asi-fue-la-participacion-de-gustavo-montero-en-el-peru-business-fest",
+   "detail": "Title de 104 caracteres: \"Crecer con tecnología: así fue la participación de Gustavo Montero en el Perú Business Fest | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/crecer-con-tecnologia-asi-fue-la-participacion-de-gustavo-montero-en-el-peru-business-fest"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/crecer-con-tecnologia-asi-fue-la-participacion-de-gustavo-montero-en-el-peru-business-fest",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/crecer-con-tecnologia-asi-fue-la-participacion-de-gustavo-montero-en-el-peru-business-fest"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-las-empresas-estan-aprovechando-la-digitalizacion",
+   "detail": "Title de 69 caracteres: \"¿Cómo las empresas están aprovechando la digitalización? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-las-empresas-estan-aprovechando-la-digitalizacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-las-empresas-estan-aprovechando-la-digitalizacion",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/como-las-empresas-estan-aprovechando-la-digitalizacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/emprendebroders-como-convertir-la-tecnologia-en-una-aliada-para-los-emprendimientos",
+   "detail": "Title de 99 caracteres: \"Emprendebroders: ¿cómo convertir la tecnología en una aliada para los emprendimientos? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/emprendebroders-como-convertir-la-tecnologia-en-una-aliada-para-los-emprendimientos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/emprendebroders-como-convertir-la-tecnologia-en-una-aliada-para-los-emprendimientos",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/emprendebroders-como-convertir-la-tecnologia-en-una-aliada-para-los-emprendimientos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-en-la-expo-food-tech-un-encuentro-clave-para-los-negocios-de-alimentos-y-bebidas",
+   "detail": "Title de 100 caracteres: \"Bsale en la Expo Food Tech: un encuentro clave para los negocios de alimentos y bebidas | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-en-la-expo-food-tech-un-encuentro-clave-para-los-negocios-de-alimentos-y-bebidas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-en-la-expo-food-tech-un-encuentro-clave-para-los-negocios-de-alimentos-y-bebidas",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/bsale-en-la-expo-food-tech-un-encuentro-clave-para-los-negocios-de-alimentos-y-bebidas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-lecciones-de-gustavo-montero-para-escalar-tu-idea-de-negocio",
+   "detail": "Title de 75 caracteres: \"5 lecciones de Gustavo Montero para escalar tu idea de negocio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/5-lecciones-de-gustavo-montero-para-escalar-tu-idea-de-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/5-lecciones-de-gustavo-montero-para-escalar-tu-idea-de-negocio",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/5-lecciones-de-gustavo-montero-para-escalar-tu-idea-de-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/el-granero-de-lima-como-bsale-los-ayudo-a-potenciar-el-negocio-de-sus-suenos",
+   "detail": "Title de 92 caracteres: \"El Granero de Lima: ¿cómo Bsale los ayudó a potenciar el negocio de sus sueños? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/el-granero-de-lima-como-bsale-los-ayudo-a-potenciar-el-negocio-de-sus-suenos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/el-granero-de-lima-como-bsale-los-ayudo-a-potenciar-el-negocio-de-sus-suenos",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/el-granero-de-lima-como-bsale-los-ayudo-a-potenciar-el-negocio-de-sus-suenos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/aprende-a-vender-como-un-experto-con-estos-tips",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/aprende-a-vender-como-un-experto-con-estos-tips"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/gamarra-no-para-bsale-mostro-como-la-tecnologia-potencia-los-negocios-de-moda",
+   "detail": "Title de 91 caracteres: \"Gamarra no Para: Bsale mostró cómo la tecnología potencia los negocios de moda | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/gamarra-no-para-bsale-mostro-como-la-tecnologia-potencia-los-negocios-de-moda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/gamarra-no-para-bsale-mostro-como-la-tecnologia-potencia-los-negocios-de-moda",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/gamarra-no-para-bsale-mostro-como-la-tecnologia-potencia-los-negocios-de-moda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/alquilar-un-sistema-de-ventas-o-comprarlo-cual-es-la-mejor-opcion",
+   "detail": "Title de 81 caracteres: \"Alquilar un sistema de ventas o comprarlo: ¿cuál es la mejor opción? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/alquilar-un-sistema-de-ventas-o-comprarlo-cual-es-la-mejor-opcion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/alquilar-un-sistema-de-ventas-o-comprarlo-cual-es-la-mejor-opcion",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/alquilar-un-sistema-de-ventas-o-comprarlo-cual-es-la-mejor-opcion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sire-en-bsale-como-simplificar-tu-gestion-tributaria-y-ahorrar-tiempo",
+   "detail": "Title de 83 caracteres: \"SIRE en Bsale: cómo simplificar tu gestión tributaria y ahorrar tiempo | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/sire-en-bsale-como-simplificar-tu-gestion-tributaria-y-ahorrar-tiempo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sire-en-bsale-como-simplificar-tu-gestion-tributaria-y-ahorrar-tiempo",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/article/sire-en-bsale-como-simplificar-tu-gestion-tributaria-y-ahorrar-tiempo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-y-mercado-libre-se-unen-para-impulsar-e-commerce",
+   "detail": "Title de 67 caracteres: \"Bsale y Mercado Libre se unen para impulsar e-commerce | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-y-mercado-libre-se-unen-para-impulsar-e-commerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/boleta-electronica-vs-factura-cual-te-conviene-segun-tu-negocio",
+   "detail": "Title de 77 caracteres: \"Boleta electrónica vs factura: cuál te conviene según tu negocio | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/boleta-electronica-vs-factura-cual-te-conviene-segun-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/que-es-un-sistema-de-puntos-y-como-ayuda-a-ganar-mas",
+   "detail": "Title de 67 caracteres: \"¿Qué es un sistema de puntos y cómo ayuda a ganar más? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/que-es-un-sistema-de-puntos-y-como-ayuda-a-ganar-mas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/lector-de-codigo-de-barras-desde-el-celular-como-ordenar-inventario",
+   "detail": "Title de 83 caracteres: \"Lector de código de barras desde el celular: ¿cómo ordenar inventario? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/lector-de-codigo-de-barras-desde-el-celular-como-ordenar-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/metodo-turbo-diagnostico-de-negocio-para-mejorar-inventario-y-operacion",
+   "detail": "Title de 85 caracteres: \"Método Turbo: diagnóstico de negocio para mejorar inventario y operación | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/metodo-turbo-diagnostico-de-negocio-para-mejorar-inventario-y-operacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/bsale-en-esummit-peru-ecommerce-2026-como-escalar-con-control",
+   "detail": "Title de 75 caracteres: \"Bsale en eSummit Perú Ecommerce 2026: cómo escalar con control | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/bsale-en-esummit-peru-ecommerce-2026-como-escalar-con-control"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sistema-para-negocios-pequenos-que-necesita-una-tienda",
+   "detail": "Title de 68 caracteres: \"Sistema para negocios pequeños: qué necesita una tienda | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/sistema-para-negocios-pequenos-que-necesita-una-tienda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/sistema-de-ventas-automatiza-tu-negocio-con-yavendio",
+   "detail": "Title de 66 caracteres: \"Sistema de ventas: automatiza tu negocio con YaVendió | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/sistema-de-ventas-automatiza-tu-negocio-con-yavendio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/confeccion-textil-como-controlar-pedidos-e-inventario",
+   "detail": "Title de 66 caracteres: \"Confección textil cómo controlar pedidos e inventario | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/confeccion-textil-como-controlar-pedidos-e-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-controlar-el-inventario-de-una-tienda-de-calzado",
+   "detail": "Title de 66 caracteres: \"Cómo controlar el inventario de una tienda de calzado | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-controlar-el-inventario-de-una-tienda-de-calzado"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-formalizar-una-empresa-en-peru-guia-paso-a-paso",
+   "detail": "Title de 67 caracteres: \"¿Cómo formalizar una empresa en Perú? Guía paso a paso | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-formalizar-una-empresa-en-peru-guia-paso-a-paso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-importar-productos-a-peru-para-vender-guia-paso-a-paso",
+   "detail": "Title de 73 caracteres: \"Cómo importar productos a Perú para vender: guía paso a paso | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-importar-productos-a-peru-para-vender-guia-paso-a-paso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/12-negocios-para-emprender-los-fines-de-semana-en-peru",
+   "detail": "Title de 67 caracteres: \"12 negocios para emprender los fines de semana en Perú | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/12-negocios-para-emprender-los-fines-de-semana-en-peru"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/herramientas-digitales-para-tiendas-de-ropa-cuales-usar",
+   "detail": "Title de 71 caracteres: \"Herramientas digitales para tiendas de ropa: ¿cuáles usar? | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/herramientas-digitales-para-tiendas-de-ropa-cuales-usar"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-iniciar-un-negocio-de-venta-de-celulares-en-peru",
+   "detail": "Title de 66 caracteres: \"Cómo iniciar un negocio de venta de celulares en Perú | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-iniciar-un-negocio-de-venta-de-celulares-en-peru"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-hablar-de-inventario-con-un-negocio-guia-practica",
+   "detail": "Title de 68 caracteres: \"Cómo hablar de inventario con un negocio: guía práctica | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-hablar-de-inventario-con-un-negocio-guia-practica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/inventario-de-ferreteria-como-organizar-miles-de-productos",
+   "detail": "Title de 72 caracteres: \"Inventario de ferretería: cómo organizar miles de productos | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/inventario-de-ferreteria-como-organizar-miles-de-productos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/article/como-conseguir-financiamiento-para-tu-negocio-en-peru",
+   "detail": "Title de 66 caracteres: \"Cómo conseguir financiamiento para tu negocio en Perú | Bsale Perú\"",
+   "id": "title_length|https://www.bsale.com.pe/article/como-conseguir-financiamiento-para-tu-negocio-en-peru"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-sucursal-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-sucursal-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-sucursal-adicional",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-sucursal-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-5000-sku-adicionales",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-5000-sku-adicionales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-5000-sku-adicionales",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-5000-sku-adicionales"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/1000-cpe-adicionales",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/1000-cpe-adicionales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/1000-cpe-adicionales",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/1000-cpe-adicionales"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-almacen-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-almacen-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-almacen-adicional",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-almacen-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/capacitacion-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/capacitacion-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/capacitacion-adicional",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/capacitacion-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-ecommerce",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-ecommerce",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-ecommerce"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-modulo-pos",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-modulo-pos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-modulo-pos",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-modulo-pos"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/5-000-sku-adicionales",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/5-000-sku-adicionales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/5-000-sku-adicionales",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/5-000-sku-adicionales"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/almacen-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/almacen-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/almacen-adicional",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/almacen-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/reactivacion-bsale",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/reactivacion-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/reactivacion-bsale",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/reactivacion-bsale"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/sucursal-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/sucursal-adicional"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/sucursal-adicional",
+   "detail": "Solo 244 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.pe/product/sucursal-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/sucursal-adicional",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/sucursal-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-mercado-libre",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-mercado-libre"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-mercado-libre",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-mercado-libre"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-temporal-bsale",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-temporal-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-temporal-bsale",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-temporal-bsale"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/cambio-plantilla-ecommerce",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/cambio-plantilla-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/cambio-plantilla-ecommerce",
+   "detail": "1 de 5 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/cambio-plantilla-ecommerce"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-ecommerce",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bsale-plan-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-ecommerce",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bsale-plan-ecommerce"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-estandar",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bsale-plan-estandar"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-estandar",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bsale-plan-estandar"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/dns-adicional",
+   "detail": "Title de 21 caracteres: \"DNS Adicional | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/product/dns-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/dns-adicional",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/dns-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/dns-adicional",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/dns-adicional"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-basico",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bsale-plan-basico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-basico",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bsale-plan-basico"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/integracion-mercado-libre",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/integracion-mercado-libre"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/integracion-mercado-libre",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/integracion-mercado-libre"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/activacion-integracion-con-facebook-e-instagram",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/activacion-integracion-con-facebook-e-instagram"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/activacion-integracion-con-facebook-e-instagram",
+   "detail": "2 de 5 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/activacion-integracion-con-facebook-e-instagram"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/cambio-de-ruc",
+   "detail": "Title de 21 caracteres: \"Cambio de RUC | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/product/cambio-de-ruc"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/cambio-de-ruc",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/cambio-de-ruc"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/cambio-de-ruc",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/cambio-de-ruc"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-full",
+   "detail": "Title de 23 caracteres: \"Bsale Plan Full | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/product/bsale-plan-full"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-full",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bsale-plan-full"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bsale-plan-full",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bsale-plan-full"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/pack-9-rollos-termicos-bsale",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/pack-9-rollos-termicos-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/pack-9-rollos-termicos-bsale",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/pack-9-rollos-termicos-bsale"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/integracion-falabella-by-pivot",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/integracion-falabella-by-pivot"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/integracion-falabella-by-pivot",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/integracion-falabella-by-pivot"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/integracion-ripley",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/integracion-ripley"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/integracion-ripley",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/integracion-ripley"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/implementacion-inventario",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/implementacion-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/implementacion-inventario",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/implementacion-inventario"
+  },
+  {
+   "code": "description_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/capacitacion-metodo-turbo",
+   "detail": "Description de 62 caracteres",
+   "id": "description_length|https://www.bsale.com.pe/product/capacitacion-metodo-turbo"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/capacitacion-metodo-turbo",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/capacitacion-metodo-turbo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/capacitacion-metodo-turbo",
+   "detail": "1 de 5 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/capacitacion-metodo-turbo"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bolsa-de-1000-mensajes-de-cobranza-por-sms",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bolsa-de-1000-mensajes-de-cobranza-por-sms"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bolsa-de-1000-mensajes-de-cobranza-por-sms",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bolsa-de-1000-mensajes-de-cobranza-por-sms"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/bolsa-de-3000-mensajes-de-cobranza-por-whatsapp",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/bolsa-de-3000-mensajes-de-cobranza-por-whatsapp"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/bolsa-de-3000-mensajes-de-cobranza-por-whatsapp",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/bolsa-de-3000-mensajes-de-cobranza-por-whatsapp"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/integracion-shopify",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/integracion-shopify"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/integracion-shopify",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/integracion-shopify"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/catalogo-digital",
+   "detail": "Title de 24 caracteres: \"Catálogo digital | Bsale\"",
+   "id": "title_length|https://www.bsale.com.pe/product/catalogo-digital"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/product/catalogo-digital",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.pe/product/catalogo-digital"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/product/catalogo-digital",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.pe/product/catalogo-digital"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/precios",
+   "detail": "Title repetido en 14 URLs (\"Precios - Pagos mensuales o anuales | Bsale\"): https://www.bsale.com.pe/collection/servicios-adicionales-canales, https://www.bsale.com.pe/collection/servicios-adicionales, https://www.bsale.com.pe/collection/servicios-relacionados…",
+   "id": "title_duplicate|https://www.bsale.com.pe/sheet/precios"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "Title repetido en 2 URLs (\"Sistema de Venta para Pymes - Fácil de implementar y usar | Bsale\"): https://www.bsale.com.pe/sheet/sistemadeventa-b",
+   "id": "title_duplicate|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "Title repetido en 2 URLs (\"Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale\"): https://www.bsale.com.pe/sheet/ecommerce-bsale",
+   "id": "title_duplicate|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/precios",
+   "detail": "Description repetido en 14 URLs (\"Elige el plan que mejor se acomode a las necesidades de tu negocio. Co\"): https://www.bsale.com.pe/collection/servicios-adicionales-canales, https://www.bsale.com.pe/collection/servicios-adicionales, https://www.bsale.com.pe/collection/servicios-relacionados…",
+   "id": "description_duplicate|https://www.bsale.com.pe/sheet/precios"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "Description repetido en 2 URLs (\"Descubre cómo Bsale ayuda a los emprendedores a mejorar su trabajo. ¡P\"): https://www.bsale.com.pe/sheet/sistemadeventa-b",
+   "id": "description_duplicate|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
+   "detail": "Description repetido en 2 URLs (\"Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con \"): https://www.bsale.com.pe/sheet/puntodeventa-b",
+   "id": "description_duplicate|https://www.bsale.com.pe/sheet/sistemadeinventario"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
+   "detail": "Description repetido en 2 URLs (\"Vende online con boleta electrónica y control de stock. Todo lo que ne\"): https://www.bsale.com.pe/sheet/ecommerce-bsale",
+   "id": "description_duplicate|https://www.bsale.com.pe/sheet/tiendaonline-b"
+  },
+  {
+   "code": "hreflang_target_error",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/softwaredeventa",
+   "detail": "hreflang es-cl → https://www.bsale.cl/sheet/softwaredeventa responde 404",
+   "id": "hreflang_target_error|https://www.bsale.com.pe/sheet/softwaredeventa"
+  },
+  {
+   "code": "key_not_in_sitemap",
+   "severity": "media",
+   "url": "https://www.bsale.com.pe/sheet/precios",
+   "detail": "Página clave no está en el sitemap",
+   "id": "key_not_in_sitemap|https://www.bsale.com.pe/sheet/precios"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+name: Monitoreo SEO/GEO semanal
+
+on:
+  schedule:
+    # Lunes 10:17 UTC (≈ 07:17 Chile, 05:17 Perú, 04:17 México)
+    - cron: '17 10 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitoreo
+  cancel-in-progress: false
+
+jobs:
+  monitoreo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ejecutar monitoreo
+        env:
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+        run: node src/run.mjs
+
+      - name: Resumen en la ejecución
+        run: cat reports/latest.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar resultados en el repo
+        run: |
+          git config user.name "monitoreo-bot"
+          git config user.email "monitoreo-bot@users.noreply.github.com"
+          git add data reports
+          git diff --cached --quiet || git commit -m "Monitoreo $(date -u +%F)"
+          git push

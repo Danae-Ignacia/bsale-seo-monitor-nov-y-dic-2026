@@ -1,0 +1,3237 @@
+{
+ "site": {
+  "id": "mx",
+  "name": "Bsale México",
+  "origin": "https://www.bsale.com.mx"
+ },
+ "date": "2026-12-07",
+ "summary": {
+  "sitemapUrls": 294,
+  "audited": 294,
+  "ok200": 294,
+  "errors4xx5xx": 0,
+  "redirects": 0,
+  "withJsonLd": 119,
+  "avgResponseMs": 418,
+  "issuesBySeverity": {
+   "alta": 1,
+   "media": 51,
+   "baja": 379
+  }
+ },
+ "robots": {
+  "bots": {
+   "GPTBot": {
+    "group": "gptbot",
+    "blockedPaths": []
+   },
+   "OAI-SearchBot": {
+    "group": "oai-searchbot",
+    "blockedPaths": []
+   },
+   "ChatGPT-User": {
+    "group": "chatgpt-user",
+    "blockedPaths": []
+   },
+   "ClaudeBot": {
+    "group": "claudebot",
+    "blockedPaths": []
+   },
+   "Claude-SearchBot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Claude-User": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "PerplexityBot": {
+    "group": "perplexitybot",
+    "blockedPaths": []
+   },
+   "Google-Extended": {
+    "group": "google-extended",
+    "blockedPaths": []
+   },
+   "Applebot-Extended": {
+    "group": "applebot-extended",
+    "blockedPaths": []
+   },
+   "CCBot": {
+    "group": "ccbot",
+    "blockedPaths": []
+   },
+   "Bingbot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Googlebot": {
+    "group": "*",
+    "blockedPaths": []
+   }
+  },
+  "sitemaps": [
+   "https://www.bsale.com.mx/sitemap.xml"
+  ]
+ },
+ "llms": {
+  "status": 200,
+  "bytes": 2055,
+  "sections": [
+   "Producto",
+   "Servicios e integraciones",
+   "Comunidad",
+   "Optional"
+  ],
+  "links": 13
+ },
+ "psi": [],
+ "keyPages": [
+  {
+   "url": "https://www.bsale.com.mx/",
+   "title": "Sistema de Punto de venta y control de inventario | Bsale México",
+   "description": "Software punto de venta para Pymes en México. Controla inventario, ventas y facturación desde un solo sistema. Prueba gratis Bsale por 30 días.",
+   "h1": [
+    "Controla tu inventario con un sistema punto de venta desde cualquier lugar"
+   ],
+   "wordCount": 813,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "ReadAction",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-cl",
+    "es-pe",
+    "es-mx"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/precios",
+   "title": "Precios y planes de Bsale México | Desde $860 MXN al mes",
+   "description": "Compara los planes Básico, Estándar y Full de Bsale: desde $860 MXN al mes con IVA incluido, usuarios ilimitados, CFDI y 0% comisión. Prueba gratis 30 días.",
+   "h1": [
+    "Nuestros precios"
+   ],
+   "wordCount": 1461,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "ReadAction",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-mx",
+    "es-pe",
+    "es-cl",
+    "x-default"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "title": "Plan Estándar Venta Directa | Bsale",
+   "description": "Conoce las distintas características del punto de venta - POS. Podrás hacer ventas rápidas desde los terminales TPV, usando distintas formas de pago.",
+   "h1": [],
+   "wordCount": 1563,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "title": "Emite Factura Electrónica - Sistema autorizado por SII | Bsale",
+   "description": "Sistema de venta con reportes y factura electrónica. Incluye informes de venta en línea y un excelente servicio post venta. ¡Pruébalo gratis!",
+   "h1": [
+    "Sistema de Facturación Electrónica CFDI 4.0",
+    "Haz crecer tu negocio con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Ellos ya están en buenas manos"
+   ],
+   "wordCount": 640,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "title": "Software de Venta para Pymes - Ahorra tiempo y modernízate | Bsale",
+   "description": "Bsale mejorará la productividad de tu empresa. Descubre cómo Bsale ayuda a los emprendedores a mejorar su trabajo. ¡Pruébalo gratis!",
+   "h1": [
+    "Aumenta tus ventas con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Ellos ya están en buenas manos"
+   ],
+   "wordCount": 652,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "title": "Sistema de Inventario en Línea - Controle y ahorre tiempo | Bsale",
+   "description": "Ordene su empresa y gestiónelo de manera eficiente con el sistema de Bsale. ¡Pruébalo hoy! Sistema con reportes en tiempo real de ventas.",
+   "h1": [],
+   "wordCount": 73,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "title": "Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale",
+   "description": "Vende online con boleta electrónica y control de stock. Todo lo que necesitas para partir vendiendo en línea sin complicaciones técnicas. ¡Llama hoy!",
+   "h1": [
+    "Abre tu tienda en línea en segundos.",
+    "Llega a más clientes",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Ellos ya están en buenas manos"
+   ],
+   "wordCount": 547,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/precios",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/precios. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/precios"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/plan-basico",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/plan-basico. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/plan-basico"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/plan-punto-venta",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/plan-punto-venta. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/plan-omnicanal",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/plan-omnicanal. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/plan-omnicanal"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/app-bsale",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/app-bsale. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/app-bsale"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/servicios-adicionales",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/servicios-adicionales. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/servicios-adicionales"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/integraciones",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/integraciones. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/integraciones"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/clientes",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/clientes. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/clientes"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/embajadores",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/embajadores. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/embajadores"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/blog",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/blog. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/blog"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/nosotros",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/nosotros. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/nosotros"
+  },
+  {
+   "code": "llms_redirect_link",
+   "severity": "media",
+   "url": "https://www.bsale.mx/sheet/centro-ayuda",
+   "detail": "Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/centro-ayuda. Conviene enlazar la URL final.",
+   "id": "llms_redirect_link|https://www.bsale.mx/sheet/centro-ayuda"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/collection/test-certificacion-no-comprar",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/collection/test-certificacion-no-comprar"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/collection/servicios-mi-cuenta-no-borrar",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/collection/servicios-mi-cuenta-no-borrar"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/collection/test-rollos-termicos",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/collection/test-rollos-termicos"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/login-pruebas",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/sheet/login-pruebas"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/prueba1",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/sheet/prueba1"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/article/prueba-danae",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/article/prueba-danae"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/product/test-certificacion-no-comprar",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.com.mx/product/test-certificacion-no-comprar"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/",
+   "detail": "17 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "21 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "6 H1: \"Sistema de Facturación Electrónica CFDI 4.0\", \"Haz crecer tu negocio con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "7 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "10 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "Title de 66 caracteres: \"Software de Venta para Pymes - Ahorra tiempo y modernízate | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "5 H1: \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\", \"Tabla Comparativa\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "10 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "thin_content",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "Solo 73 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "8 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "6 H1: \"Abre tu tienda en línea en segundos.\", \"Llega a más clientes\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "8 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "10 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/boletaelectronica",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/boletaelectronica"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/boletaelectronica",
+   "detail": "Solo 73 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/sheet/boletaelectronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/boletaelectronica",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/boletaelectronica"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/canales-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/canales-venta"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/canales-venta",
+   "detail": "1 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/canales-venta"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/controldeinventario-b",
+   "detail": "Title de 67 caracteres: \"Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/sheet/controldeinventario-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/controldeinventario-b",
+   "detail": "6 H1: \"¡Tu inventario bajo control!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/controldeinventario-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/controldeinventario-b",
+   "detail": "6 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/controldeinventario-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/ecommerce-bsale",
+   "detail": "3 H1: \"Vende por Internet con tu Ecommerce\", \"¡Visita nuestras plantillas!\", \"Dedicate a hacer crecer tu negocio\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/ecommerce-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/ecommerce-bsale",
+   "detail": "1 de 30 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/ecommerce-bsale"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/lectordecodigo",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/lectordecodigo"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/lectordecodigo",
+   "detail": "Solo 73 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/sheet/lectordecodigo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/lectordecodigo",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/lectordecodigo"
+  },
+  {
+   "code": "canonical_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/login-pruebas",
+   "detail": "Sin <link rel=\"canonical\">",
+   "id": "canonical_missing|https://www.bsale.com.mx/sheet/login-pruebas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/login-pruebas",
+   "detail": "Title de 23 caracteres: \"Acceso Clientes | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/sheet/login-pruebas"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/login-pruebas",
+   "detail": "Solo 23 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/sheet/login-pruebas"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/puntodeventa-b",
+   "detail": "6 H1: \"¡Vende más trabajando menos!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/puntodeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/puntodeventa-b",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/puntodeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/rrss",
+   "detail": "1 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/rrss"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeventa-b",
+   "detail": "6 H1: \"¡Controla tus ventas desde un mismo lugar!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeventa-b",
+   "detail": "4 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/vendeporinternet",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/vendeporinternet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/vendeporinternet",
+   "detail": "1 de 20 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/sheet/vendeporinternet"
+  },
+  {
+   "code": "canonical_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Sin <link rel=\"canonical\">",
+   "id": "canonical_missing|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "title_missing",
+   "severity": "alta",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Sin <title>",
+   "id": "title_missing|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "lang_missing",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Sin atributo lang en <html>",
+   "id": "lang_missing|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/articulos",
+   "detail": "Solo 0 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/sheet/articulos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-control-de-inventario",
+   "detail": "Title de 73 caracteres: \"¿Cuáles son los mejores sistemas de control de inventario? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-control-de-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-control-de-inventario",
+   "detail": "8 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-control-de-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-ventas-en-mexico",
+   "detail": "Title de 68 caracteres: \"¿Cuáles son los mejores sistemas de ventas en México? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-ventas-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-ventas-en-mexico",
+   "detail": "3 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/cuales-son-los-mejores-sistemas-de-ventas-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cuales-son-las-mejores-plataformas-de-ecommerce",
+   "detail": "5 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/cuales-son-las-mejores-plataformas-de-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/llegada-bsale-mexico",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/llegada-bsale-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-rendir-el-tiempo-en-mi-negocio",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-rendir-el-tiempo-en-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-mas-atractivo-el-instagram-de-mi-negocio",
+   "detail": "Title de 66 caracteres: \"Cómo hacer más atractivo el Instagram de mi negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-hacer-mas-atractivo-el-instagram-de-mi-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-mas-atractivo-el-instagram-de-mi-negocio",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-mas-atractivo-el-instagram-de-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-puedo-conseguir-mejores-precios-para-mi-tienda-de-abarrotes",
+   "detail": "Title de 81 caracteres: \"¿Cómo puedo conseguir mejores precios para mi tienda de abarrotes? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-puedo-conseguir-mejores-precios-para-mi-tienda-de-abarrotes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-puedo-conseguir-mejores-precios-para-mi-tienda-de-abarrotes",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-puedo-conseguir-mejores-precios-para-mi-tienda-de-abarrotes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-elegir-el-mejor-plan-bsale-para-mi-negocio",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-elegir-el-mejor-plan-bsale-para-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/vender-productos-de-belleza-deja-buenas-ganancias",
+   "detail": "Title de 66 caracteres: \"¿Vender productos de belleza deja buenas ganancias? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/vender-productos-de-belleza-deja-buenas-ganancias"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados",
+   "detail": "Title de 70 caracteres: \"Cómo evitar el robo hormiga ejecutado por los empleados | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/consejos-para-convertir-tu-negocio-en-un-exito-rotundo",
+   "detail": "Title de 70 caracteres: \"Consejos para convertir tu negocio en un éxito rotundo. | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/consejos-para-convertir-tu-negocio-en-un-exito-rotundo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/consejos-para-convertir-tu-negocio-en-un-exito-rotundo",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/consejos-para-convertir-tu-negocio-en-un-exito-rotundo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos",
+   "detail": "Title de 73 caracteres: \"¿Cómo empezar un emprendimiento con menos de 10,000 pesos? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos",
+   "detail": "6 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso",
+   "detail": "Title de 95 caracteres: \"¿Sabes si tu negocio es exitoso? ¿Cuándo se considera que un negocio es exitoso? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tienes-una-pyme-esto-es-lo-que-tienes-que-saber-acerca-de-tu-pago-de-impuestos",
+   "detail": "Title de 97 caracteres: \"¿Tienes una PyME? ¡Esto es lo que tienes que saber acerca de tu pago de impuestos! | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/tienes-una-pyme-esto-es-lo-que-tienes-que-saber-acerca-de-tu-pago-de-impuestos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tienes-una-pyme-esto-es-lo-que-tienes-que-saber-acerca-de-tu-pago-de-impuestos",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tienes-una-pyme-esto-es-lo-que-tienes-que-saber-acerca-de-tu-pago-de-impuestos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/estos-son-los-negocios-que-reviven-el-dia-de-muertos-cual-nos-falto",
+   "detail": "Title de 85 caracteres: \"Estos son los negocios que reviven el día de muertos, ¿Cuál nos faltó? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/estos-son-los-negocios-que-reviven-el-dia-de-muertos-cual-nos-falto"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/estos-son-los-negocios-que-reviven-el-dia-de-muertos-cual-nos-falto",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/estos-son-los-negocios-que-reviven-el-dia-de-muertos-cual-nos-falto"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-se-beneficia-tu-negocio-con-el-buen-fin",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-se-beneficia-tu-negocio-con-el-buen-fin"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/recomienda-bsale-y-gana-ingresos-extras",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/recomienda-bsale-y-gana-ingresos-extras"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/expo-cerveza-en-mexico-la-reunion-de-la-cadena-productiva-de-la-cerveza",
+   "detail": "Title de 87 caracteres: \"Expo cerveza en México, la reunión de la cadena productiva de la cerveza | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/expo-cerveza-en-mexico-la-reunion-de-la-cadena-productiva-de-la-cerveza"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/expo-cerveza-en-mexico-la-reunion-de-la-cadena-productiva-de-la-cerveza",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/expo-cerveza-en-mexico-la-reunion-de-la-cadena-productiva-de-la-cerveza"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-ofrenda-de-dia-de-muertos-te-decimos-como-ponerla-en-tu-tienda-fisica",
+   "detail": "Title de 88 caracteres: \"La ofrenda de Día de muertos, te decimos cómo ponerla en tu tienda física | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/la-ofrenda-de-dia-de-muertos-te-decimos-como-ponerla-en-tu-tienda-fisica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-ofrenda-de-dia-de-muertos-te-decimos-como-ponerla-en-tu-tienda-fisica",
+   "detail": "3 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/la-ofrenda-de-dia-de-muertos-te-decimos-como-ponerla-en-tu-tienda-fisica"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/prueba-danae",
+   "detail": "6 H1: \"Ventas más rápidas con un Sistema de Punto de Vent\", \"Un sistema pensado en hacer tu día a día más produ\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.com.mx/article/prueba-danae"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/prueba-danae",
+   "detail": "11 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/prueba-danae"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/duck-house-un-emprendimiento-de-patos",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/duck-house-un-emprendimiento-de-patos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/digitaliza-tu-negocio-te-ayudamos-con-estos-tips",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/digitaliza-tu-negocio-te-ayudamos-con-estos-tips"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/maneja-tu-negocio-desde-casa-no-te-pierdas-ningun-detalle",
+   "detail": "Title de 73 caracteres: \"Maneja tu negocio desde casa, no te pierdas ningún detalle | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/maneja-tu-negocio-desde-casa-no-te-pierdas-ningun-detalle"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/maneja-tu-negocio-desde-casa-no-te-pierdas-ningun-detalle",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/maneja-tu-negocio-desde-casa-no-te-pierdas-ningun-detalle"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-mexico-una-herramienta-que-te-hara-elevar-tus-ventas",
+   "detail": "Title de 74 caracteres: \"Bsale México, una herramienta que te hará elevar tus ventas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-mexico-una-herramienta-que-te-hara-elevar-tus-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-mexico-una-herramienta-que-te-hara-elevar-tus-ventas",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-mexico-una-herramienta-que-te-hara-elevar-tus-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-avispado-vale-por-dos-que-tanto-se-da-el-robo-hormiga",
+   "detail": "Title de 83 caracteres: \"Emprendedor avispado vale por dos: ¿qué tanto se da el robo hormiga? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/emprendedor-avispado-vale-por-dos-que-tanto-se-da-el-robo-hormiga"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-avispado-vale-por-dos-que-tanto-se-da-el-robo-hormiga",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/emprendedor-avispado-vale-por-dos-que-tanto-se-da-el-robo-hormiga"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/los-sneakers-son-tan-costosos-que-requieren-de-un-inventario-exacto",
+   "detail": "Title de 82 caracteres: \"Los sneakers son tan costosos que requieren de un inventario exacto | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/los-sneakers-son-tan-costosos-que-requieren-de-un-inventario-exacto"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/los-sneakers-son-tan-costosos-que-requieren-de-un-inventario-exacto",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/los-sneakers-son-tan-costosos-que-requieren-de-un-inventario-exacto"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/las-ferias-y-expos-sirven-para-que-mi-negocio-crezca",
+   "detail": "Title de 69 caracteres: \"¿Las ferias y expos sirven para que mi negocio crezca? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/las-ferias-y-expos-sirven-para-que-mi-negocio-crezca"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/las-ferias-y-expos-sirven-para-que-mi-negocio-crezca",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/las-ferias-y-expos-sirven-para-que-mi-negocio-crezca"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-mejorar-las-ventas-en-mi-negocio",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-mejorar-las-ventas-en-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-cuadre-lo-que-dice-tu-inventario-con-lo-que-existe-fisicamente-en-bodega",
+   "detail": "Title de 91 caracteres: \"Que cuadre lo que dice tu inventario con lo que existe físicamente en bodega | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/que-cuadre-lo-que-dice-tu-inventario-con-lo-que-existe-fisicamente-en-bodega"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-cuadre-lo-que-dice-tu-inventario-con-lo-que-existe-fisicamente-en-bodega",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/que-cuadre-lo-que-dice-tu-inventario-con-lo-que-existe-fisicamente-en-bodega"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-puedo-hacer-mi-pagina-web",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-puedo-hacer-mi-pagina-web"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/top-ten-de-podcast-para-emprender-tu-propio-negocio",
+   "detail": "Title de 66 caracteres: \"Top ten de podcast para emprender tu propio negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/top-ten-de-podcast-para-emprender-tu-propio-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/top-ten-de-podcast-para-emprender-tu-propio-negocio",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/top-ten-de-podcast-para-emprender-tu-propio-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio",
+   "detail": "Title de 71 caracteres: \"Las mermas por robo o extravío pueden quebrar tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/vendiendo-en-facebook-diario-de-una-emprendedora",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/vendiendo-en-facebook-diario-de-una-emprendedora"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/buscando-una-aceleradora-de-pymes",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/buscando-una-aceleradora-de-pymes"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tu-mercancia-es-tu-inversion-cuidala",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tu-mercancia-es-tu-inversion-cuidala"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/incentivos-para-los-empleados-forma-el-mejor-equipo",
+   "detail": "Title de 67 caracteres: \"Incentivos para los empleados, forma el mejor equipo | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/incentivos-para-los-empleados-forma-el-mejor-equipo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/incentivos-para-los-empleados-forma-el-mejor-equipo",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/incentivos-para-los-empleados-forma-el-mejor-equipo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/preparate-para-navidad-cuales-productos-se-venden-mas",
+   "detail": "Title de 69 caracteres: \"Prepárate para Navidad, cuáles productos se venden más | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/preparate-para-navidad-cuales-productos-se-venden-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/preparate-para-navidad-cuales-productos-se-venden-mas",
+   "detail": "4 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/preparate-para-navidad-cuales-productos-se-venden-mas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-caducidad-de-mis-productos-que-hacer-si-estan-por-vencer",
+   "detail": "Title de 76 caracteres: \"La caducidad de mis productos ¿qué hacer si están por vencer? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/la-caducidad-de-mis-productos-que-hacer-si-estan-por-vencer"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-caducidad-de-mis-productos-que-hacer-si-estan-por-vencer",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/la-caducidad-de-mis-productos-que-hacer-si-estan-por-vencer"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/enterate-al-momento-cuanto-vendio-tu-negocio-aqui-te-decimos-como-hacerlo",
+   "detail": "Title de 89 caracteres: \"Entérate al momento cuánto vendió tu negocio, aquí te decimos cómo hacerlo | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/enterate-al-momento-cuanto-vendio-tu-negocio-aqui-te-decimos-como-hacerlo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/enterate-al-momento-cuanto-vendio-tu-negocio-aqui-te-decimos-como-hacerlo",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/enterate-al-momento-cuanto-vendio-tu-negocio-aqui-te-decimos-como-hacerlo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-los-vinos-y-licores-como-deben-almacenarse",
+   "detail": "Title de 72 caracteres: \"Emprendedor. ¿Los vinos y licores, cómo deben almacenarse | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/emprendedor-los-vinos-y-licores-como-deben-almacenarse"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-los-vinos-y-licores-como-deben-almacenarse",
+   "detail": "3 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/emprendedor-los-vinos-y-licores-como-deben-almacenarse"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-decorar-mi-negocio-para-navidad",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-decorar-mi-negocio-para-navidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-conseguir-clientes-potenciales",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-conseguir-clientes-potenciales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-crear-una-empresa-paso-a-paso-en-mexico",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-crear-una-empresa-paso-a-paso-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-asistio-a-desayuno-de-socios-de-coparmex",
+   "detail": "1 de 6 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-asistio-a-desayuno-de-socios-de-coparmex"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-se-reunio-con-emprendedores-cerveceros-en-la-expo-cerveza-2022",
+   "detail": "Title de 83 caracteres: \"Bsale se reunió con emprendedores cerveceros en la Expo Cerveza 2022 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-se-reunio-con-emprendedores-cerveceros-en-la-expo-cerveza-2022"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-se-reunio-con-emprendedores-cerveceros-en-la-expo-cerveza-2022",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-se-reunio-con-emprendedores-cerveceros-en-la-expo-cerveza-2022"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-participo-en-la-expo-cafe-y-el-salon-de-chocolate-y-cacao",
+   "detail": "Title de 78 caracteres: \"Bsale participó en la Expo Café y el Salón de Chocolate y Cacao | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-participo-en-la-expo-cafe-y-el-salon-de-chocolate-y-cacao"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-participo-en-la-expo-cafe-y-el-salon-de-chocolate-y-cacao",
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-participo-en-la-expo-cafe-y-el-salon-de-chocolate-y-cacao"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-estuvo-presente-en-la-8-edicion-del-expo-sport",
+   "detail": "Title de 68 caracteres: \"Bsale estuvo presente en la 8° edición del Expo Sport | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-estuvo-presente-en-la-8-edicion-del-expo-sport"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-estuvo-presente-en-la-8-edicion-del-expo-sport",
+   "detail": "2 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-estuvo-presente-en-la-8-edicion-del-expo-sport"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-fue-parte-del-encuentro-de-negocios-organizado-por-sedeco",
+   "detail": "Title de 78 caracteres: \"Bsale fue parte del Encuentro de Negocios organizado por SEDECO | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-fue-parte-del-encuentro-de-negocios-organizado-por-sedeco"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-fue-parte-del-encuentro-de-negocios-organizado-por-sedeco",
+   "detail": "2 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-fue-parte-del-encuentro-de-negocios-organizado-por-sedeco"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-aprovechar-las-rebajas-de-enero-para-tu-negocio",
+   "detail": "Title de 69 caracteres: \"¿Cómo aprovechar las rebajas de enero para tu negocio? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-aprovechar-las-rebajas-de-enero-para-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-aprovechar-las-rebajas-de-enero-para-tu-negocio",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-aprovechar-las-rebajas-de-enero-para-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios",
+   "detail": "Title de 94 caracteres: \"Prueba gratis la mejor plataforma de gestión de ventas y control de inventarios | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/prueba-gratis-la-mejor-plataforma-de-gestion-de-ventas-y-control-de-inventarios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/top-cinco-de-libros-para-vender-mas",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/top-cinco-de-libros-para-vender-mas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-necesitas-para-rentar-un-local",
+   "detail": "4 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/que-necesitas-para-rentar-un-local"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/genera-ingresos-recomendando-bsale",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/genera-ingresos-recomendando-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/en-cuanto-mas-te-preparas-mas-ganas-los-cursos-de-ventas",
+   "detail": "Title de 73 caracteres: \"En cuanto más te preparas, más ganas. Los cursos de ventas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/en-cuanto-mas-te-preparas-mas-ganas-los-cursos-de-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/en-cuanto-mas-te-preparas-mas-ganas-los-cursos-de-ventas",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/en-cuanto-mas-te-preparas-mas-ganas-los-cursos-de-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cinco-consejos-para-mejorar-tu-negocio",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/cinco-consejos-para-mejorar-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/realiza-un-podcast-narrando-tus-experiencias-en-tu-negocio-te-decimos-como",
+   "detail": "Title de 90 caracteres: \"Realiza un podcast narrando tus experiencias en tu negocio, te decimos cómo | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/realiza-un-podcast-narrando-tus-experiencias-en-tu-negocio-te-decimos-como"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/realiza-un-podcast-narrando-tus-experiencias-en-tu-negocio-te-decimos-como",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/realiza-un-podcast-narrando-tus-experiencias-en-tu-negocio-te-decimos-como"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/renunciar-al-trabajo-y-emprender-pros-y-contras",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/renunciar-al-trabajo-y-emprender-pros-y-contras"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cursos-gratuitos-de-google-un-listado-que-te-va-a-volar-la-cabeza",
+   "detail": "Title de 81 caracteres: \"Cursos gratuitos de Google, un listado que te va a volar la cabeza | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/cursos-gratuitos-de-google-un-listado-que-te-va-a-volar-la-cabeza"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cursos-gratuitos-de-google-un-listado-que-te-va-a-volar-la-cabeza",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/cursos-gratuitos-de-google-un-listado-que-te-va-a-volar-la-cabeza"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/webinar-que-es-y-para-que-sirve",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/webinar-que-es-y-para-que-sirve"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/realiza-videos-mostrando-tu-mercancia-te-decimos-como",
+   "detail": "Title de 69 caracteres: \"Realiza videos mostrando tu mercancía, te decimos cómo | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/realiza-videos-mostrando-tu-mercancia-te-decimos-como"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/realiza-videos-mostrando-tu-mercancia-te-decimos-como",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/realiza-videos-mostrando-tu-mercancia-te-decimos-como"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ideas-originales-para-vender-mas-en-san-valentin",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/ideas-originales-para-vender-mas-en-san-valentin"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/factura-4-0-que-es-y-cuando-entra-en-vigor",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/factura-4-0-que-es-y-cuando-entra-en-vigor"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sustentabilidad-el-desafio-para-las-pymes-este-2023",
+   "detail": "Title de 67 caracteres: \"Sustentabilidad, el desafío para las PYMES este 2023 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sustentabilidad-el-desafio-para-las-pymes-este-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sustentabilidad-el-desafio-para-las-pymes-este-2023",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sustentabilidad-el-desafio-para-las-pymes-este-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/planificacion-estrategica-maximiza-tus-ventas-en-el-2023",
+   "detail": "Title de 72 caracteres: \"Planificación estratégica: maximiza tus ventas en el 2023 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/planificacion-estrategica-maximiza-tus-ventas-en-el-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/planificacion-estrategica-maximiza-tus-ventas-en-el-2023",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/planificacion-estrategica-maximiza-tus-ventas-en-el-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-como-medir-el-exito-de-un-negocio-los-kpis",
+   "detail": "Title de 72 caracteres: \"Emprendedor, ¿cómo medir el éxito de un negocio? Los KPIs | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/emprendedor-como-medir-el-exito-de-un-negocio-los-kpis"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedor-como-medir-el-exito-de-un-negocio-los-kpis",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/emprendedor-como-medir-el-exito-de-un-negocio-los-kpis"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/inicia-este-2023-realizando-mejoras-en-tu-negocio",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/inicia-este-2023-realizando-mejoras-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/historias-de-emprendimientos-que-nos-impulsan",
+   "detail": "11 de 18 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/historias-de-emprendimientos-que-nos-impulsan"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/para-que-sirve-un-reporte-de-inventario",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/para-que-sirve-un-reporte-de-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ano-nuevo-vida-nueva-como-actualizar-tu-negocio",
+   "detail": "Title de 66 caracteres: \"Año nuevo, vida nueva, ¿cómo actualizar tu negocio? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/ano-nuevo-vida-nueva-como-actualizar-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ano-nuevo-vida-nueva-como-actualizar-tu-negocio",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/ano-nuevo-vida-nueva-como-actualizar-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-planificar-y-potenciar-tus-presupuestos-este-2023",
+   "detail": "Title de 69 caracteres: \"Cómo planificar y potenciar tus presupuestos este 2023 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-planificar-y-potenciar-tus-presupuestos-este-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-planificar-y-potenciar-tus-presupuestos-este-2023",
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-planificar-y-potenciar-tus-presupuestos-este-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/este-2023-registra-tu-marca-te-decimos-como",
+   "detail": "3 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/este-2023-registra-tu-marca-te-decimos-como"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/comienza-el-ano-creando-tu-propio-e-commerce",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/comienza-el-ano-creando-tu-propio-e-commerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/whatsapp-empresarial-la-tendencia-de-comunicacion-para-este-2023",
+   "detail": "Title de 80 caracteres: \"WhatsApp empresarial, la tendencia de comunicación para este 2023 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/whatsapp-empresarial-la-tendencia-de-comunicacion-para-este-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/whatsapp-empresarial-la-tendencia-de-comunicacion-para-este-2023",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/whatsapp-empresarial-la-tendencia-de-comunicacion-para-este-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-vender-en-mercado-libre-y-no-fracasar-en-el-intento",
+   "detail": "Title de 71 caracteres: \"Cómo vender en Mercado Libre y no fracasar en el intento | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-vender-en-mercado-libre-y-no-fracasar-en-el-intento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-vender-en-mercado-libre-y-no-fracasar-en-el-intento",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-vender-en-mercado-libre-y-no-fracasar-en-el-intento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-un-inventario-sigue-estas-recomendaciones",
+   "detail": "Title de 69 caracteres: \"¿Cómo hacer un inventario? Sigue estas recomendaciones | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-hacer-un-inventario-sigue-estas-recomendaciones"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-un-inventario-sigue-estas-recomendaciones",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-un-inventario-sigue-estas-recomendaciones"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/los-cinco-errores-mas-comunes-de-los-emprendedores",
+   "detail": "5 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/los-cinco-errores-mas-comunes-de-los-emprendedores"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/guia-practica-para-encontrar-una-idea-de-negocio-que-funcione",
+   "detail": "Title de 76 caracteres: \"Guía práctica para encontrar una idea de negocio que funcione | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/guia-practica-para-encontrar-una-idea-de-negocio-que-funcione"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/guia-practica-para-encontrar-una-idea-de-negocio-que-funcione",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/guia-practica-para-encontrar-una-idea-de-negocio-que-funcione"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/vende-mas-con-estos-cinco-trucos-psicologicos",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/vende-mas-con-estos-cinco-trucos-psicologicos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-tener-el-control-del-inventario",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-tener-el-control-del-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
+   "detail": "Title de 83 caracteres: \"Quién es quién en el almacén. El encargado de control de inventarios | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
+   "detail": "5 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-eterna-disyuntiva-hablarle-de-tu-o-de-usted-a-un-cliente",
+   "detail": "Title de 74 caracteres: \"La eterna disyuntiva hablarle de tú o de usted a un cliente | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/la-eterna-disyuntiva-hablarle-de-tu-o-de-usted-a-un-cliente"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-eterna-disyuntiva-hablarle-de-tu-o-de-usted-a-un-cliente",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/la-eterna-disyuntiva-hablarle-de-tu-o-de-usted-a-un-cliente"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/farderos-que-significa-y-como-prevenir-robo-en-tienda",
+   "detail": "Title de 68 caracteres: \"Farderos qué significa y cómo prevenir robo en tienda | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/farderos-que-significa-y-como-prevenir-robo-en-tienda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedores-el-pronostico-de-ventas-y-la-demanda-de-un-producto",
+   "detail": "Title de 81 caracteres: \"Emprendedores, el pronóstico de ventas y la demanda de un producto | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/emprendedores-el-pronostico-de-ventas-y-la-demanda-de-un-producto"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendedores-el-pronostico-de-ventas-y-la-demanda-de-un-producto",
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/emprendedores-el-pronostico-de-ventas-y-la-demanda-de-un-producto"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/almacen-registros-de-entradas-y-salidas",
+   "detail": "4 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/almacen-registros-de-entradas-y-salidas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/historias-que-inspiran-white-space-diseno-para-tus-espacios",
+   "detail": "Title de 76 caracteres: \"Historias que inspiran: White Space, diseño para tus espacios | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/historias-que-inspiran-white-space-diseno-para-tus-espacios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/historias-que-inspiran-white-space-diseno-para-tus-espacios",
+   "detail": "5 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/historias-que-inspiran-white-space-diseno-para-tus-espacios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-te-ayuda-a-reducir-gastos-en-tu-negocio",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-te-ayuda-a-reducir-gastos-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-las-ventajas-de-emitir-tus-facturas-4-0-con-bsale",
+   "detail": "Title de 71 caracteres: \"Conoce las ventajas de emitir tus facturas 4.0 con Bsale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/conoce-las-ventajas-de-emitir-tus-facturas-4-0-con-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-las-ventajas-de-emitir-tus-facturas-4-0-con-bsale",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/conoce-las-ventajas-de-emitir-tus-facturas-4-0-con-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-se-reunio-con-empresarios-mexicanos-en-el-networking-de-coparmex",
+   "detail": "Title de 85 caracteres: \"Bsale se reunió con empresarios mexicanos en el networking de COPARMEX | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-se-reunio-con-empresarios-mexicanos-en-el-networking-de-coparmex"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-se-reunio-con-empresarios-mexicanos-en-el-networking-de-coparmex",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-se-reunio-con-empresarios-mexicanos-en-el-networking-de-coparmex"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-una-cotizacion-formal-para-tus-clientes",
+   "detail": "Title de 67 caracteres: \"¿Cómo hacer una cotización formal para tus clientes? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-hacer-una-cotizacion-formal-para-tus-clientes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-vs-shopify-que-plataforma-escoger-para-mi-e-commerce",
+   "detail": "Title de 76 caracteres: \"Bsale vs Shopify: ¿qué plataforma escoger para mi e-commerce? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-vs-shopify-que-plataforma-escoger-para-mi-e-commerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-vs-shopify-que-plataforma-escoger-para-mi-e-commerce",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-vs-shopify-que-plataforma-escoger-para-mi-e-commerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-cancelar-el-cfdi-4-0-conoce-los-motivos-y-el-proceso",
+   "detail": "Title de 74 caracteres: \"¿Cómo cancelar el CFDI 4.0? Conoce los motivos y el proceso | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-cancelar-el-cfdi-4-0-conoce-los-motivos-y-el-proceso"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-cancelar-el-cfdi-4-0-conoce-los-motivos-y-el-proceso",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-cancelar-el-cfdi-4-0-conoce-los-motivos-y-el-proceso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-como-bsale-contribuye-con-el-cuidado-del-medio-ambiente",
+   "detail": "Title de 77 caracteres: \"Conoce cómo Bsale contribuye con el cuidado del medio ambiente | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/conoce-como-bsale-contribuye-con-el-cuidado-del-medio-ambiente"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-como-bsale-contribuye-con-el-cuidado-del-medio-ambiente",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/conoce-como-bsale-contribuye-con-el-cuidado-del-medio-ambiente"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-como-impulsar-las-ventas-de-tu-e-commerce-con-bsale",
+   "detail": "Title de 73 caracteres: \"Conoce cómo impulsar las ventas de tu e-commerce con Bsale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/conoce-como-impulsar-las-ventas-de-tu-e-commerce-con-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-como-impulsar-las-ventas-de-tu-e-commerce-con-bsale",
+   "detail": "6 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/conoce-como-impulsar-las-ventas-de-tu-e-commerce-con-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-potenciar-tu-e-commerce-en-fechas-especiales",
+   "detail": "Title de 66 caracteres: \"¿Cómo potenciar tu e-commerce en fechas especiales? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-potenciar-tu-e-commerce-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-potenciar-tu-e-commerce-en-fechas-especiales",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-potenciar-tu-e-commerce-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-empezar-a-vender-por-internet",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-empezar-a-vender-por-internet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/5-tips-para-vender-mas-durante-el-hot-sale",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/5-tips-para-vender-mas-durante-el-hot-sale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-vivimos-la-expo-merceria-y-manualidades",
+   "detail": "4 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/asi-vivimos-la-expo-merceria-y-manualidades"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-participo-en-el-encuentro-de-negocios-chile-mexico",
+   "detail": "Title de 71 caracteres: \"Bsale participó en el Encuentro de Negocios Chile-México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-participo-en-el-encuentro-de-negocios-chile-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-participo-en-el-encuentro-de-negocios-chile-mexico",
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-participo-en-el-encuentro-de-negocios-chile-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-reducir-el-abandono-del-carrito-de-compras-en-tu-tienda-online",
+   "detail": "Title de 84 caracteres: \"¿Cómo reducir el abandono del carrito de compras en tu tienda online? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-reducir-el-abandono-del-carrito-de-compras-en-tu-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/no-pierdas-ventas-6-consejos-para-evitar-quedarte-sin-existencias",
+   "detail": "Title de 82 caracteres: \"¡No pierdas ventas! 6 consejos para evitar quedarte sin existencias | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/no-pierdas-ventas-6-consejos-para-evitar-quedarte-sin-existencias"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/no-pierdas-ventas-6-consejos-para-evitar-quedarte-sin-existencias",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/no-pierdas-ventas-6-consejos-para-evitar-quedarte-sin-existencias"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-escoger-el-mejor-sistema-de-punto-de-venta-en-mexico",
+   "detail": "Title de 74 caracteres: \"¿Cómo escoger el mejor sistema de punto de venta en México? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-escoger-el-mejor-sistema-de-punto-de-venta-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-escoger-el-mejor-sistema-de-punto-de-venta-en-mexico",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-escoger-el-mejor-sistema-de-punto-de-venta-en-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tips-para-evitar-retrasos-en-el-cobro-de-tus-facturas",
+   "detail": "Title de 68 caracteres: \"Tips para evitar retrasos en el cobro de tus facturas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/tips-para-evitar-retrasos-en-el-cobro-de-tus-facturas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tips-para-evitar-retrasos-en-el-cobro-de-tus-facturas",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tips-para-evitar-retrasos-en-el-cobro-de-tus-facturas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-fue-nuestra-experiencia-en-la-79-edicion-de-intermoda",
+   "detail": "Title de 73 caracteres: \"Así fue nuestra experiencia en la 79° edición de Intermoda | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/asi-fue-nuestra-experiencia-en-la-79-edicion-de-intermoda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-fue-nuestra-experiencia-en-la-79-edicion-de-intermoda",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/asi-fue-nuestra-experiencia-en-la-79-edicion-de-intermoda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/impulsa-tu-negocio-con-un-ano-gratis-de-bsale",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/impulsa-tu-negocio-con-un-ano-gratis-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-el-inventario-de-una-tienda-de-ropa",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-el-inventario-de-una-tienda-de-ropa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/xtrong-2023-asi-lo-vivimos-en-bsale",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/xtrong-2023-asi-lo-vivimos-en-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-un-inventario-en-excel",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-un-inventario-en-excel"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sobrestock-o-exceso-de-almacenamiento-en-que-consiste-y-como-evitarlo",
+   "detail": "Title de 87 caracteres: \"Sobrestock o exceso de almacenamiento: ¿en qué consiste y cómo evitarlo? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sobrestock-o-exceso-de-almacenamiento-en-que-consiste-y-como-evitarlo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sobrestock-o-exceso-de-almacenamiento-en-que-consiste-y-como-evitarlo",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sobrestock-o-exceso-de-almacenamiento-en-que-consiste-y-como-evitarlo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/buen-fin-2023-4-estrategias-para-vender-mas-con-tu-negocio",
+   "detail": "Title de 74 caracteres: \"Buen Fin 2023: 4 estrategias para vender más con tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/buen-fin-2023-4-estrategias-para-vender-mas-con-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/buen-fin-2023-4-estrategias-para-vender-mas-con-tu-negocio",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/buen-fin-2023-4-estrategias-para-vender-mas-con-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-tuvo-una-destacada-participacion-en-la-expocerveza",
+   "detail": "Title de 71 caracteres: \"Bsale tuvo una destacada participación en la Expocerveza | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-tuvo-una-destacada-participacion-en-la-expocerveza"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-tuvo-una-destacada-participacion-en-la-expocerveza",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-tuvo-una-destacada-participacion-en-la-expocerveza"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/conoce-los-principales-metodos-de-control-de-inventarios",
+   "detail": "Title de 71 caracteres: \"Conoce los principales métodos de control de inventarios | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/conoce-los-principales-metodos-de-control-de-inventarios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tips-para-escoger-el-mejor-sistema-de-inventario-para-tu-tienda-de-ropa",
+   "detail": "Title de 86 caracteres: \"Tips para escoger el mejor sistema de inventario para tu tienda de ropa | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/tips-para-escoger-el-mejor-sistema-de-inventario-para-tu-tienda-de-ropa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tips-para-escoger-el-mejor-sistema-de-inventario-para-tu-tienda-de-ropa",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tips-para-escoger-el-mejor-sistema-de-inventario-para-tu-tienda-de-ropa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-y-victoria-147-brindaron-taller-de-control-de-inventario-a-emprendedoras",
+   "detail": "Title de 93 caracteres: \"Bsale y Victoria 147 brindaron taller de control de inventario a emprendedoras | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-y-victoria-147-brindaron-taller-de-control-de-inventario-a-emprendedoras"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-y-victoria-147-brindaron-taller-de-control-de-inventario-a-emprendedoras",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-y-victoria-147-brindaron-taller-de-control-de-inventario-a-emprendedoras"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-nos-fue-en-la-10-edicion-de-la-expo-sport",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/asi-nos-fue-en-la-10-edicion-de-la-expo-sport"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ferias-en-mexico-2024-conoce-las-expos-y-eventos-de-emprendimiento-que-se-celebraran-este-ano",
+   "detail": "Title de 109 caracteres: \"Ferias en México 2024: conoce las expos y eventos de emprendimiento que se celebrarán este año | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/ferias-en-mexico-2024-conoce-las-expos-y-eventos-de-emprendimiento-que-se-celebraran-este-ano"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ferias-en-mexico-2024-conoce-las-expos-y-eventos-de-emprendimiento-que-se-celebraran-este-ano",
+   "detail": "2 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/ferias-en-mexico-2024-conoce-las-expos-y-eventos-de-emprendimiento-que-se-celebraran-este-ano"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-2024-un-evento-imperdible-para-los-negocios-de-moda",
+   "detail": "Title de 77 caracteres: \"Intermoda 2024, un evento imperdible para los negocios de moda | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/intermoda-2024-un-evento-imperdible-para-los-negocios-de-moda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-2024-un-evento-imperdible-para-los-negocios-de-moda",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/intermoda-2024-un-evento-imperdible-para-los-negocios-de-moda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-edicion-80-celebrando-40-anos-de-moda-innovacion-y-sustentabilidad",
+   "detail": "Title de 93 caracteres: \"Intermoda Edición 80: Celebrando 40 Años de Moda, Innovación y Sustentabilidad | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/intermoda-edicion-80-celebrando-40-anos-de-moda-innovacion-y-sustentabilidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-edicion-80-celebrando-40-anos-de-moda-innovacion-y-sustentabilidad",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/intermoda-edicion-80-celebrando-40-anos-de-moda-innovacion-y-sustentabilidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-tuvo-una-exitosa-presentacion-en-intermoda",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-tuvo-una-exitosa-presentacion-en-intermoda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-importancia-de-la-digitalizacion-de-los-emprendimientos-de-moda-mexicanos",
+   "detail": "Title de 91 caracteres: \"La importancia de la digitalización de los emprendimientos de moda mexicanos | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/la-importancia-de-la-digitalizacion-de-los-emprendimientos-de-moda-mexicanos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/la-importancia-de-la-digitalizacion-de-los-emprendimientos-de-moda-mexicanos",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/la-importancia-de-la-digitalizacion-de-los-emprendimientos-de-moda-mexicanos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/referidos-bsale-como-acceder-a-descuentos-en-tu-sistema-de-ventas",
+   "detail": "Title de 84 caracteres: \"Referidos Bsale: ¿ cómo acceder a descuentos en tu sistema de ventas? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/referidos-bsale-como-acceder-a-descuentos-en-tu-sistema-de-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/referidos-bsale-como-acceder-a-descuentos-en-tu-sistema-de-ventas",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/referidos-bsale-como-acceder-a-descuentos-en-tu-sistema-de-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/estado-de-flujo-de-efectivo-evita-la-falta-de-liquidez-y-cuida-las-finanzas-de-tu-negocio",
+   "detail": "Title de 105 caracteres: \"Estado de flujo de efectivo: evita la falta de liquidez y cuida las finanzas de tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/estado-de-flujo-de-efectivo-evita-la-falta-de-liquidez-y-cuida-las-finanzas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/estado-de-flujo-de-efectivo-evita-la-falta-de-liquidez-y-cuida-las-finanzas-de-tu-negocio",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/estado-de-flujo-de-efectivo-evita-la-falta-de-liquidez-y-cuida-las-finanzas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/expo-antad-una-mirada-al-futuro-del-sector-retail",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/expo-antad-una-mirada-al-futuro-del-sector-retail"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/victoria-fest-un-festival-para-impulsar-el-emprendimiento-femenino",
+   "detail": "Title de 82 caracteres: \"Victoria Fest, un festival para impulsar el emprendimiento femenino | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/victoria-fest-un-festival-para-impulsar-el-emprendimiento-femenino"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/victoria-fest-un-festival-para-impulsar-el-emprendimiento-femenino",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/victoria-fest-un-festival-para-impulsar-el-emprendimiento-femenino"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/quieres-generar-ingresos-extras-conviertete-en-embajador-de-bsale",
+   "detail": "Title de 82 caracteres: \"¿Quieres generar ingresos extras? Conviértete en embajador de Bsale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/quieres-generar-ingresos-extras-conviertete-en-embajador-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/quieres-generar-ingresos-extras-conviertete-en-embajador-de-bsale",
+   "detail": "1 de 6 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/quieres-generar-ingresos-extras-conviertete-en-embajador-de-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sapica-celebra-50-anos-de-legado-en-la-cuna-del-calzado-mexicano",
+   "detail": "Title de 79 caracteres: \"Sapica celebra 50 años de legado en la cuna del calzado mexicano | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sapica-celebra-50-anos-de-legado-en-la-cuna-del-calzado-mexicano"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sapica-celebra-50-anos-de-legado-en-la-cuna-del-calzado-mexicano",
+   "detail": "6 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sapica-celebra-50-anos-de-legado-en-la-cuna-del-calzado-mexicano"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tendencias-comerciales-en-sapica-2024-impulsando-la-innovacion-en-la-industria-del-calzado-y-la-marroquineria-mexicana",
+   "detail": "Title de 134 caracteres: \"Tendencias Comerciales en Sapica 2024: Impulsando la innovación en la industria del calzado y la marroquinería mexicana | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/tendencias-comerciales-en-sapica-2024-impulsando-la-innovacion-en-la-industria-del-calzado-y-la-marroquineria-mexicana"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tendencias-comerciales-en-sapica-2024-impulsando-la-innovacion-en-la-industria-del-calzado-y-la-marroquineria-mexicana",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tendencias-comerciales-en-sapica-2024-impulsando-la-innovacion-en-la-industria-del-calzado-y-la-marroquineria-mexicana"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/victoria-fest-2024-bsale-compartio-grandes-momentos-con-las-emprendedoras-mexicanas",
+   "detail": "Title de 99 caracteres: \"Victoria Fest 2024: Bsale compartió grandes momentos con las emprendedoras mexicanas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/victoria-fest-2024-bsale-compartio-grandes-momentos-con-las-emprendedoras-mexicanas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/victoria-fest-2024-bsale-compartio-grandes-momentos-con-las-emprendedoras-mexicanas",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/victoria-fest-2024-bsale-compartio-grandes-momentos-con-las-emprendedoras-mexicanas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-brillo-con-su-participacion-en-la-expo-antad-2024",
+   "detail": "Title de 70 caracteres: \"Bsale brilló con su participación en la Expo Antad 2024 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-brillo-con-su-participacion-en-la-expo-antad-2024"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-brillo-con-su-participacion-en-la-expo-antad-2024",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-brillo-con-su-participacion-en-la-expo-antad-2024"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/hot-sale-2024-todo-lo-que-debes-saber-para-aprovechar-al-maximo-esta-campana",
+   "detail": "Title de 92 caracteres: \"Hot Sale 2024: todo lo que debes saber para aprovechar al máximo esta campaña | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/hot-sale-2024-todo-lo-que-debes-saber-para-aprovechar-al-maximo-esta-campana"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/hot-sale-2024-todo-lo-que-debes-saber-para-aprovechar-al-maximo-esta-campana",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/hot-sale-2024-todo-lo-que-debes-saber-para-aprovechar-al-maximo-esta-campana"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/amvo-forward-nos-reunimos-con-expertos-del-mundo-del-e-commerce",
+   "detail": "Title de 79 caracteres: \"AMVO Forward: nos reunimos con expertos del mundo del e-commerce | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/amvo-forward-nos-reunimos-con-expertos-del-mundo-del-e-commerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/amvo-forward-nos-reunimos-con-expertos-del-mundo-del-e-commerce",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/amvo-forward-nos-reunimos-con-expertos-del-mundo-del-e-commerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-hacer-un-pitch-de-ventas-exitoso",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-hacer-un-pitch-de-ventas-exitoso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-fue-la-participacion-de-bsale-en-la-expo-mujer-canaco-2024",
+   "detail": "Title de 77 caracteres: \"Así fue la participación de Bsale en la Expo Mujer CANACO 2024 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/asi-fue-la-participacion-de-bsale-en-la-expo-mujer-canaco-2024"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/asi-fue-la-participacion-de-bsale-en-la-expo-mujer-canaco-2024",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/asi-fue-la-participacion-de-bsale-en-la-expo-mujer-canaco-2024"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/co-fundadora-de-bsale-estuvo-presente-en-el-podcast-de-victoria147",
+   "detail": "Title de 81 caracteres: \"Co-fundadora de Bsale estuvo presente en el podcast de Victoria147 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/co-fundadora-de-bsale-estuvo-presente-en-el-podcast-de-victoria147"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/co-fundadora-de-bsale-estuvo-presente-en-el-podcast-de-victoria147",
+   "detail": "1 de 6 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/co-fundadora-de-bsale-estuvo-presente-en-el-podcast-de-victoria147"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/control-de-inventario-que-es-como-hacerlo-y-por-que-es-importante",
+   "detail": "Title de 84 caracteres: \"Control de inventario: ¿qué es, cómo hacerlo y por qué es importante? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/control-de-inventario-que-es-como-hacerlo-y-por-que-es-importante"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-81-un-encuentro-con-la-sostenibilidad-la-inclusion-y-la-moda-mexicana",
+   "detail": "Title de 96 caracteres: \"Intermoda 81: Un encuentro con la sostenibilidad, la inclusión y la moda mexicana | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/intermoda-81-un-encuentro-con-la-sostenibilidad-la-inclusion-y-la-moda-mexicana"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-81-un-encuentro-con-la-sostenibilidad-la-inclusion-y-la-moda-mexicana",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/intermoda-81-un-encuentro-con-la-sostenibilidad-la-inclusion-y-la-moda-mexicana"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-bsale-participo-en-la-segunda-edicion-del-ano",
+   "detail": "Title de 71 caracteres: \"Intermoda: Bsale participó en la segunda edición del año | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/intermoda-bsale-participo-en-la-segunda-edicion-del-ano"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-bsale-participo-en-la-segunda-edicion-del-ano",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/intermoda-bsale-participo-en-la-segunda-edicion-del-ano"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/puntos-clave-de-un-inventario-organizado-para-marcas-de-moda",
+   "detail": "Title de 75 caracteres: \"Puntos clave de un inventario organizado para marcas de moda | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/puntos-clave-de-un-inventario-organizado-para-marcas-de-moda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/puntos-clave-de-un-inventario-organizado-para-marcas-de-moda",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/puntos-clave-de-un-inventario-organizado-para-marcas-de-moda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sapica-bsale-participo-en-una-de-las-principales-ferias-de-moda-y-calzado-de-mexico",
+   "detail": "Title de 99 caracteres: \"SAPICA: Bsale participó en una de las principales ferias de moda y calzado de México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sapica-bsale-participo-en-una-de-las-principales-ferias-de-moda-y-calzado-de-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sapica-bsale-participo-en-una-de-las-principales-ferias-de-moda-y-calzado-de-mexico",
+   "detail": "2 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sapica-bsale-participo-en-una-de-las-principales-ferias-de-moda-y-calzado-de-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sapica-91-tejiendo-el-futuro-del-calzado-mexicano",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/sapica-91-tejiendo-el-futuro-del-calzado-mexicano"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-debe-de-llevar-un-inventario-de-una-marca-de-moda",
+   "detail": "Title de 70 caracteres: \"¿Qué debe de llevar un inventario de una marca de moda? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/que-debe-de-llevar-un-inventario-de-una-marca-de-moda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-debe-de-llevar-un-inventario-de-una-marca-de-moda",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/que-debe-de-llevar-un-inventario-de-una-marca-de-moda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/xtrong-2024-bsale-participo-en-el-evento-para-emprendedores-de-titto-galvez",
+   "detail": "Title de 91 caracteres: \"Xtrong 2024: Bsale participó en el evento para emprendedores de Titto Galvez | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/xtrong-2024-bsale-participo-en-el-evento-para-emprendedores-de-titto-galvez"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/xtrong-2024-bsale-participo-en-el-evento-para-emprendedores-de-titto-galvez",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/xtrong-2024-bsale-participo-en-el-evento-para-emprendedores-de-titto-galvez"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/convierte-tu-celular-en-un-punto-de-venta-movil-con-la-app-de-bsale",
+   "detail": "Title de 82 caracteres: \"Convierte tu celular en un punto de venta móvil con la app de Bsale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/convierte-tu-celular-en-un-punto-de-venta-movil-con-la-app-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/convierte-tu-celular-en-un-punto-de-venta-movil-con-la-app-de-bsale",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/convierte-tu-celular-en-un-punto-de-venta-movil-con-la-app-de-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/impulsa-tus-ventas-con-bsale-y-la-fabrica-de-negocios-de-gs1",
+   "detail": "Title de 75 caracteres: \"Impulsa tus ventas con Bsale y la Fábrica de Negocios de GS1 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/impulsa-tus-ventas-con-bsale-y-la-fabrica-de-negocios-de-gs1"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/impulsa-tus-ventas-con-bsale-y-la-fabrica-de-negocios-de-gs1",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/impulsa-tus-ventas-con-bsale-y-la-fabrica-de-negocios-de-gs1"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/el-tuzo-plomero-conoce-como-esta-emprendedora-freno-el-robo-hormiga-en-su-negocio",
+   "detail": "Title de 97 caracteres: \"El Tuzo Plomero: conoce cómo esta emprendedora frenó el robo hormiga en su negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/el-tuzo-plomero-conoce-como-esta-emprendedora-freno-el-robo-hormiga-en-su-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/el-tuzo-plomero-conoce-como-esta-emprendedora-freno-el-robo-hormiga-en-su-negocio",
+   "detail": "1 de 6 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/el-tuzo-plomero-conoce-como-esta-emprendedora-freno-el-robo-hormiga-en-su-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-potenciar-tus-ventas-durante-las-campanas-de-fin-de-ano",
+   "detail": "Title de 77 caracteres: \"¿Cómo potenciar tus ventas durante las campañas de fin de año? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-potenciar-tus-ventas-durante-las-campanas-de-fin-de-ano"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-potenciar-tus-ventas-durante-las-campanas-de-fin-de-ano",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-potenciar-tus-ventas-durante-las-campanas-de-fin-de-ano"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gustavo-montero-fue-galardonado-por-endeavor-mexico",
+   "detail": "Title de 66 caracteres: \"Gustavo Montero fue galardonado por Endeavor México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/gustavo-montero-fue-galardonado-por-endeavor-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gustavo-montero-fue-galardonado-por-endeavor-mexico",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/gustavo-montero-fue-galardonado-por-endeavor-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/mi-moda-es-mexico-360-conoce-el-impacto-de-la-tecnologia-en-este-sector",
+   "detail": "Title de 87 caracteres: \"Mi Moda es México 360: conoce el impacto de la tecnología en este sector | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/mi-moda-es-mexico-360-conoce-el-impacto-de-la-tecnologia-en-este-sector"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/mi-moda-es-mexico-360-conoce-el-impacto-de-la-tecnologia-en-este-sector",
+   "detail": "2 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/mi-moda-es-mexico-360-conoce-el-impacto-de-la-tecnologia-en-este-sector"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gs1-mexico-asi-fue-el-evento-de-aliados-en-el-que-participo-bsale",
+   "detail": "Title de 81 caracteres: \"GS1 México: así fue el evento de aliados en el que participó Bsale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/gs1-mexico-asi-fue-el-evento-de-aliados-en-el-que-participo-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gs1-mexico-asi-fue-el-evento-de-aliados-en-el-que-participo-bsale",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/gs1-mexico-asi-fue-el-evento-de-aliados-en-el-que-participo-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-lograr-que-tu-emprendimiento-de-moda-sea-sostenible",
+   "detail": "Title de 73 caracteres: \"¿Cómo lograr que tu emprendimiento de moda sea sostenible? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-lograr-que-tu-emprendimiento-de-moda-sea-sostenible"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-lograr-que-tu-emprendimiento-de-moda-sea-sostenible",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-lograr-que-tu-emprendimiento-de-moda-sea-sostenible"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-y-victoria-147-se-unen-para-ayudar-a-las-emprendedoras-a-impulsar-sus-negocios",
+   "detail": "Title de 99 caracteres: \"Bsale y Victoria 147 se unen para ayudar a las emprendedoras a impulsar sus negocios | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-y-victoria-147-se-unen-para-ayudar-a-las-emprendedoras-a-impulsar-sus-negocios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-y-victoria-147-se-unen-para-ayudar-a-las-emprendedoras-a-impulsar-sus-negocios",
+   "detail": "1 de 6 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-y-victoria-147-se-unen-para-ayudar-a-las-emprendedoras-a-impulsar-sus-negocios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-gestionar-el-inventario-de-una-floreria",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-gestionar-el-inventario-de-una-floreria"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-reinventar-tu-negocio-con-exito",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-reinventar-tu-negocio-con-exito"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/empezo-con-un-e-commerce-y-ahora-tiene-200-distribuidores-como-lo-logro",
+   "detail": "Title de 89 caracteres: \"Empezó con un e-commerce y ahora tiene 200 distribuidores: ¿cómo lo logró? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/empezo-con-un-e-commerce-y-ahora-tiene-200-distribuidores-como-lo-logro"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/empezo-con-un-e-commerce-y-ahora-tiene-200-distribuidores-como-lo-logro",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/empezo-con-un-e-commerce-y-ahora-tiene-200-distribuidores-como-lo-logro"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/5-tendencias-del-sector-retail-que-debes-conocer-para-no-quedarte-atras",
+   "detail": "Title de 86 caracteres: \"5 tendencias del sector retail que debes conocer para no quedarte atrás | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/5-tendencias-del-sector-retail-que-debes-conocer-para-no-quedarte-atras"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/5-tendencias-del-sector-retail-que-debes-conocer-para-no-quedarte-atras",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/5-tendencias-del-sector-retail-que-debes-conocer-para-no-quedarte-atras"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tu-inventario-te-esta-frenando-claves-para-escalar-en-la-omnicanalidad",
+   "detail": "Title de 87 caracteres: \"¿Tu inventario te está frenando? Claves para escalar en la omnicanalidad | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/tu-inventario-te-esta-frenando-claves-para-escalar-en-la-omnicanalidad"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/tu-inventario-te-esta-frenando-claves-para-escalar-en-la-omnicanalidad",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/tu-inventario-te-esta-frenando-claves-para-escalar-en-la-omnicanalidad"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/fabrica-de-negocios-miles-de-emprendedores-se-reunieron-con-gigantes-del-retail",
+   "detail": "Title de 95 caracteres: \"Fábrica de Negocios: miles de emprendedores se reunieron con gigantes del retail | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/fabrica-de-negocios-miles-de-emprendedores-se-reunieron-con-gigantes-del-retail"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/fabrica-de-negocios-miles-de-emprendedores-se-reunieron-con-gigantes-del-retail",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/fabrica-de-negocios-miles-de-emprendedores-se-reunieron-con-gigantes-del-retail"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gustavo-montero-compartio-consejos-a-emprendedores-en-el-peru-business-fest",
+   "detail": "Title de 90 caracteres: \"Gustavo Montero compartió consejos a emprendedores en el Perú Business Fest | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/gustavo-montero-compartio-consejos-a-emprendedores-en-el-peru-business-fest"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/gustavo-montero-compartio-consejos-a-emprendedores-en-el-peru-business-fest",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/gustavo-montero-compartio-consejos-a-emprendedores-en-el-peru-business-fest"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-2025-bsale-participo-en-la-feria-de-moda-mas-grande-de-mexico",
+   "detail": "Title de 87 caracteres: \"Intermoda 2025: Bsale participó en la feria de moda más grande de México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/intermoda-2025-bsale-participo-en-la-feria-de-moda-mas-grande-de-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/intermoda-2025-bsale-participo-en-la-feria-de-moda-mas-grande-de-mexico",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/intermoda-2025-bsale-participo-en-la-feria-de-moda-mas-grande-de-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-impulsar-tu-negocio-de-moda-con-tecnologia",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/como-impulsar-tu-negocio-de-moda-con-tecnologia"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-en-retailers-magazine-como-ayudamos-a-potenciar-los-emprendimientos-en-mexico",
+   "detail": "Title de 101 caracteres: \"Bsale en Retailers Magazine: ¿cómo ayudamos a potenciar los emprendimientos en México? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-en-retailers-magazine-como-ayudamos-a-potenciar-los-emprendimientos-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-en-retailers-magazine-como-ayudamos-a-potenciar-los-emprendimientos-en-mexico",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-en-retailers-magazine-como-ayudamos-a-potenciar-los-emprendimientos-en-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-optimizar-la-gestion-de-una-tienda-de-abarrotes-con-tecnologia",
+   "detail": "Title de 84 caracteres: \"¿Cómo optimizar la gestión de una tienda de abarrotes con tecnología? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-optimizar-la-gestion-de-una-tienda-de-abarrotes-con-tecnologia"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/10-tips-para-convertirte-en-un-experto-en-ventas",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/10-tips-para-convertirte-en-un-experto-en-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-en-xtrong-asi-fue-nuestra-experiencia-en-el-gran-evento-emprendedor-de-guadalajara",
+   "detail": "Title de 104 caracteres: \"Bsale en Xtrong: así fue nuestra experiencia en el gran evento emprendedor de Guadalajara | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-en-xtrong-asi-fue-nuestra-experiencia-en-el-gran-evento-emprendedor-de-guadalajara"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-en-xtrong-asi-fue-nuestra-experiencia-en-el-gran-evento-emprendedor-de-guadalajara",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/bsale-en-xtrong-asi-fue-nuestra-experiencia-en-el-gran-evento-emprendedor-de-guadalajara"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/rentar-un-sistema-de-ventas-o-comprarlo-que-te-conviene",
+   "detail": "Title de 73 caracteres: \"Rentar un sistema de ventas o comprarlo: ¿qué te conviene? | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/rentar-un-sistema-de-ventas-o-comprarlo-que-te-conviene"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/rentar-un-sistema-de-ventas-o-comprarlo-que-te-conviene",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/rentar-un-sistema-de-ventas-o-comprarlo-que-te-conviene"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/campamento-nacional-posible-bsale-potencia-el-crecimiento-de-emprendedores-con-mentorias",
+   "detail": "Title de 104 caracteres: \"Campamento Nacional Posible: Bsale potencia el crecimiento de emprendedores con mentorías | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/campamento-nacional-posible-bsale-potencia-el-crecimiento-de-emprendedores-con-mentorias"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/campamento-nacional-posible-bsale-potencia-el-crecimiento-de-emprendedores-con-mentorias",
+   "detail": "1 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/campamento-nacional-posible-bsale-potencia-el-crecimiento-de-emprendedores-con-mentorias"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/caja-registradora-o-punto-de-venta-cual-necesita-tu-negocio",
+   "detail": "Title de 75 caracteres: \"Caja registradora o punto de venta: cuál necesita tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/caja-registradora-o-punto-de-venta-cual-necesita-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cfdi-4-0-pymes-errores-comunes-al-facturar-en-2026",
+   "detail": "Title de 66 caracteres: \"CFDI 4.0 pymes: errores comunes al facturar en 2026 | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/cfdi-4-0-pymes-errores-comunes-al-facturar-en-2026"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/nota-de-venta-vs-factura-vs-nota-de-credito-diferencias-clave",
+   "detail": "Title de 77 caracteres: \"Nota de venta vs factura vs nota de crédito: diferencias clave | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/nota-de-venta-vs-factura-vs-nota-de-credito-diferencias-clave"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/cierre-de-caja-y-top-ticket-como-ordenar-las-ventas-del-dia",
+   "detail": "Title de 75 caracteres: \"Cierre de caja y top ticket: cómo ordenar las ventas del día | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/cierre-de-caja-y-top-ticket-como-ordenar-las-ventas-del-dia"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/que-revisar-en-tu-sistema-de-facturacion-antes-de-hot-sale",
+   "detail": "Title de 73 caracteres: \"Qué revisar en tu sistema de facturación antes de Hot Sale | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/que-revisar-en-tu-sistema-de-facturacion-antes-de-hot-sale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/venta-en-ruta-e-inventario-guia-para-controlar-stock-y-entregas",
+   "detail": "Title de 79 caracteres: \"Venta en ruta e inventario: guía para controlar stock y entregas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/venta-en-ruta-e-inventario-guia-para-controlar-stock-y-entregas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/bsale-en-expo-antad-2026-inventario-y-punto-de-venta",
+   "detail": "Title de 68 caracteres: \"Bsale en Expo ANTAD 2026: inventario y punto de venta | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/bsale-en-expo-antad-2026-inventario-y-punto-de-venta"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/software-de-inventario-vs-excel-que-le-conviene-a-tu-negocio",
+   "detail": "Title de 76 caracteres: \"Software de inventario vs Excel: qué le conviene a tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/software-de-inventario-vs-excel-que-le-conviene-a-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/emprendimiento-en-mexico-como-bsale-impulsa-la-capacitacion",
+   "detail": "Title de 75 caracteres: \"Emprendimiento en México: cómo Bsale impulsa la capacitación | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/emprendimiento-en-mexico-como-bsale-impulsa-la-capacitacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/sistema-para-zapateria-controla-tallas-modelos-y-stock",
+   "detail": "Title de 71 caracteres: \"Sistema para zapatería: controla tallas, modelos y stock | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/sistema-para-zapateria-controla-tallas-modelos-y-stock"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-abrir-una-licoreria-en-mexico-requisitos-y-pasos",
+   "detail": "Title de 69 caracteres: \"Cómo abrir una licorería en México: requisitos y pasos | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-abrir-una-licoreria-en-mexico-requisitos-y-pasos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/diferencias-de-inventario-por-que-ocurren-y-como-evitarlas",
+   "detail": "Title de 74 caracteres: \"Diferencias de inventario: por qué ocurren y cómo evitarlas | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/diferencias-de-inventario-por-que-ocurren-y-como-evitarlas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/7-prompts-de-inteligencia-artificial-para-vender-mas-en-tu-negocio",
+   "detail": "Title de 81 caracteres: \"7 prompts de inteligencia artificial para vender más en tu negocio | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/7-prompts-de-inteligencia-artificial-para-vender-mas-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-administrar-un-salon-de-belleza-8-consejos-practicos",
+   "detail": "Title de 73 caracteres: \"Cómo administrar un salón de belleza: 8 consejos prácticos | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-administrar-un-salon-de-belleza-8-consejos-practicos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/software-de-facturacion-en-mexico-como-elegir-el-mejor",
+   "detail": "Title de 70 caracteres: \"Software de facturación en México: cómo elegir el mejor | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/software-de-facturacion-en-mexico-como-elegir-el-mejor"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-importar-productos-a-mexico-para-vender-guia-paso-a-paso",
+   "detail": "Title de 77 caracteres: \"Cómo importar productos a México para vender: guía paso a paso | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-importar-productos-a-mexico-para-vender-guia-paso-a-paso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/12-negocios-para-emprender-los-fines-de-semana-en-mexico",
+   "detail": "Title de 71 caracteres: \"12 negocios para emprender los fines de semana en México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/12-negocios-para-emprender-los-fines-de-semana-en-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/ventas-en-tiktok-taller-de-bsale-en-el-tec-de-puebla",
+   "detail": "Title de 68 caracteres: \"Ventas en TikTok: taller de Bsale en el Tec de Puebla | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/ventas-en-tiktok-taller-de-bsale-en-el-tec-de-puebla"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-poner-un-negocio-de-celulares-y-accesorios-en-mexico",
+   "detail": "Title de 72 caracteres: \"Cómo poner un negocio de celulares y accesorios en México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-poner-un-negocio-de-celulares-y-accesorios-en-mexico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-utilizar-los-datos-de-tu-negocio-para-vender-mas",
+   "detail": "Title de 68 caracteres: \"Cómo utilizar los datos de tu negocio para vender más | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-utilizar-los-datos-de-tu-negocio-para-vender-mas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-elegir-la-ubicacion-de-un-negocio-7-factores-clave",
+   "detail": "Title de 71 caracteres: \"Cómo elegir la ubicación de un negocio: 7 factores clave | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-elegir-la-ubicacion-de-un-negocio-7-factores-clave"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-conseguir-financiamiento-para-tu-negocio-en-mexico",
+   "detail": "Title de 70 caracteres: \"Cómo conseguir financiamiento para tu negocio en México | Bsale Mexico\"",
+   "id": "title_length|https://www.bsale.com.mx/article/como-conseguir-financiamiento-para-tu-negocio-en-mexico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/5-000-sku-adicionales",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/5-000-sku-adicionales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-ecommerce",
+   "detail": "1 de 7 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/integracion-mercado-libre",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/integracion-mercado-libre"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/product/activacion-modulo-pos",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.com.mx/product/activacion-modulo-pos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-modulo-pos",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-modulo-pos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/capacitacion-adicional",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/capacitacion-adicional"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-1-000-cfdi",
+   "detail": "Title de 23 caracteres: \"Pack 1.000 CFDI | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/product/pack-1-000-cfdi"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-1-000-cfdi",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/pack-1-000-cfdi"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-integracion-con-facebook-e-instagram",
+   "detail": "2 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-integracion-con-facebook-e-instagram"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/product/cambio-de-plantilla-ecommerce",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.com.mx/product/cambio-de-plantilla-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/cambio-de-plantilla-ecommerce",
+   "detail": "2 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/cambio-de-plantilla-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-almacen-adicional",
+   "detail": "2 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-almacen-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/reactivacion-bsale",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/reactivacion-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-sucursal-adicional",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-sucursal-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-temporal-bsale",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/activacion-temporal-bsale"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/test-certificacion-no-comprar",
+   "detail": "Solo 168 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/test-certificacion-no-comprar"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/test-certificacion-no-comprar",
+   "detail": "1 de 1 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/test-certificacion-no-comprar"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-basico",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-basico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-estandar",
+   "detail": "3 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-estandar"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-ecommerce",
+   "detail": "2 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-full",
+   "detail": "Title de 23 caracteres: \"Bsale Plan Full | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/product/bsale-plan-full"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-full",
+   "detail": "3 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-full"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/cambio-de-rfc",
+   "detail": "Title de 21 caracteres: \"Cambio de RFC | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/product/cambio-de-rfc"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/cambio-de-rfc",
+   "detail": "Solo 241 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/cambio-de-rfc"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/cambio-de-rfc",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/cambio-de-rfc"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/almacen-adicional",
+   "detail": "Solo 187 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/almacen-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/almacen-adicional",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/almacen-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/sucursal-adicional",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/sucursal-adicional"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-80mmx70mm",
+   "detail": "Solo 232 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-80mmx70mm"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-80mmx70mm",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-80mmx70mm"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/implementacion-inventario",
+   "detail": "Solo 228 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/implementacion-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/implementacion-inventario",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/implementacion-inventario"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-57mm-x-40mm",
+   "detail": "Solo 236 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-57mm-x-40mm"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-57mm-x-40mm",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/pack-de-10-rollos-termicos-de-57mm-x-40mm"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bolsa-de-3-000-mensajes-de-cobranza-por-whatsapp",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bolsa-de-3-000-mensajes-de-cobranza-por-whatsapp"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bolsa-de-1000-mensajes-de-cobranza-por-sms",
+   "detail": "Solo 188 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.com.mx/product/bolsa-de-1000-mensajes-de-cobranza-por-sms"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bolsa-de-1000-mensajes-de-cobranza-por-sms",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bolsa-de-1000-mensajes-de-cobranza-por-sms"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/integracion-shopify",
+   "detail": "1 de 3 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/integracion-shopify"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/catalogo-digital",
+   "detail": "Title de 24 caracteres: \"Catálogo digital | Bsale\"",
+   "id": "title_length|https://www.bsale.com.mx/product/catalogo-digital"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/catalogo-digital",
+   "detail": "1 de 2 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/catalogo-digital"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-basico-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-basico-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-estandar-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-estandar-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-plan-full-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-plan-full-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-almacen-adicional-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-almacen-adicional-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-sucursal-adicional-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-sucursal-adicional-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-5-000-sku-adicionales-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-5-000-sku-adicionales-anual"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/bsale-1-000-cfdi-adicionales-anual",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/product/bsale-1-000-cfdi-adicionales-anual"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/precios",
+   "detail": "Title repetido en 14 URLs (\"Precios y planes de Bsale México | Desde $860 MXN al mes\"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…",
+   "id": "title_duplicate|https://www.bsale.com.mx/sheet/precios"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "Title repetido en 2 URLs (\"Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale\"): https://www.bsale.com.mx/sheet/ecommerce-bsale",
+   "id": "title_duplicate|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/precios",
+   "detail": "Description repetido en 14 URLs (\"Compara los planes Básico, Estándar y Full de Bsale: desde $860 MXN al\"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…",
+   "id": "description_duplicate|https://www.bsale.com.mx/sheet/precios"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "Description repetido en 2 URLs (\"Vende online con boleta electrónica y control de stock. Todo lo que ne\"): https://www.bsale.com.mx/sheet/ecommerce-bsale",
+   "id": "description_duplicate|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/sheet/controldeinventario-b",
+   "detail": "Description repetido en 2 URLs (\"Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con \"): https://www.bsale.com.mx/sheet/puntodeventa-b",
+   "id": "description_duplicate|https://www.bsale.com.mx/sheet/controldeinventario-b"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados",
+   "detail": "Description repetido en 2 URLs (\"El robo hormiga El robo hormiga, ejecutado por los empleados es una me\"): https://www.bsale.com.mx/article/prueba-danae",
+   "id": "description_duplicate|https://www.bsale.com.mx/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.com.mx/product/activacion-sucursal-adicional",
+   "detail": "Description repetido en 2 URLs (\"Este servicio te permite vender en una nueva sucursal de Bsale. Si tie\"): https://www.bsale.com.mx/product/sucursal-adicional",
+   "id": "description_duplicate|https://www.bsale.com.mx/product/activacion-sucursal-adicional"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "https://www.bsale.cl/sheet/plan-punto-venta (es-cl) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
+   "detail": "https://www.bsale.com.pe/sheet/plan-punto-venta (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/plan-punto-venta"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "https://www.bsale.cl/sheet/facturaelectronica (es-cl) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
+   "detail": "https://www.bsale.com.pe/sheet/facturaelectronica (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/facturaelectronica"
+  },
+  {
+   "code": "hreflang_target_error",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "hreflang es-cl → https://www.bsale.cl/sheet/softwaredeventa responde 404",
+   "id": "hreflang_target_error|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
+   "detail": "https://www.bsale.com.pe/sheet/softwaredeventa (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/softwaredeventa"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "https://www.bsale.cl/sheet/sistemadeinventario (es-cl) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
+   "detail": "https://www.bsale.com.pe/sheet/sistemadeinventario (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/sistemadeinventario"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "https://www.bsale.cl/sheet/tiendaonline-b (es-cl) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
+   "detail": "https://www.bsale.com.pe/sheet/tiendaonline-b (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.com.mx/sheet/tiendaonline-b"
+  }
+ ]
+}
