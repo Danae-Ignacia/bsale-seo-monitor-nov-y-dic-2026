@@ -2,11 +2,14 @@
 const MAX_BODY = 3 * 1024 * 1024;
 
 export async function fetchPage(url, opts = {}) {
-  // Un reintento ante timeout o error de red para evitar falsos positivos.
-  const first = await fetchOnce(url, opts);
-  if (first.status !== 0) return first;
-  await new Promise((r) => setTimeout(r, 3000));
-  return fetchOnce(url, opts);
+  // Hasta 2 reintentos ante timeout, error de red o 5xx (caídas momentáneas del servidor),
+  // para no reportar falsos positivos.
+  let res = await fetchOnce(url, opts);
+  for (let attempt = 1; attempt <= 2 && (res.status === 0 || res.status >= 500); attempt++) {
+    await new Promise((r) => setTimeout(r, 4000 * attempt));
+    res = await fetchOnce(url, opts);
+  }
+  return res;
 }
 
 async function fetchOnce(url, { userAgent, timeoutMs = 20000, maxRedirects = 5, method = 'GET', readBody = true } = {}) {
