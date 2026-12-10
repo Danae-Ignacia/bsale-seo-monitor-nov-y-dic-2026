@@ -2,6 +2,7 @@
 // Requiere el secret GSC_SERVICE_ACCOUNT_JSON (contenido completo del JSON de la cuenta de servicio)
 // y que esa cuenta esté agregada como usuario en cada propiedad de Search Console.
 import { createSign } from 'node:crypto';
+import { isBrand } from '../lib/brand.mjs';
 
 const API = 'https://www.googleapis.com/webmasters/v3';
 const SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly';
@@ -155,6 +156,9 @@ export async function checkGsc(site, session) {
       totals: {
         clicks: t.clicks, impressions: t.impressions, ctr: round(t.ctr * 100, 2), position: round(t.position),
         clicksPrev: tp.clicks, impressionsPrev: tp.impressions, ctrPrev: round(tp.ctr * 100, 2), positionPrev: round(tp.position),
+        // Clics de búsquedas de marca sobre las 1.000 consultas principales del período.
+        brandClicks: qCur.filter((q) => isBrand(q.key)).reduce((a, q) => a + q.clicks, 0),
+        brandClicksPrev: qPrev.filter((q) => isBrand(q.key)).reduce((a, q) => a + q.clicks, 0),
       },
       topQueries: queries.sort((a, b) => b.clicks - a.clicks).slice(0, 15),
       topPages: pages.sort((a, b) => b.clicks - a.clicks).slice(0, 15),

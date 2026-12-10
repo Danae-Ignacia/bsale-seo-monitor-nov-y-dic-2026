@@ -1,6 +1,6 @@
 // Genera el informe semanal en Markdown, con comparación contra la ejecución anterior.
 
-const LABELS = {
+export const LABELS = {
   robots_unavailable: 'robots.txt no disponible',
   robots_bot_blocked: 'Bot de buscador/IA bloqueado en robots.txt',
   robots_no_sitemap: 'robots.txt sin Sitemap',

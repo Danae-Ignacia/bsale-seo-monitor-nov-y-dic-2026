@@ -54,6 +54,10 @@ Sin la key, el monitoreo funciona igual y solo omite Core Web Vitals.
 
 El monitor detecta solo si la propiedad es de dominio (`sc-domain:bsale.cl`) o de prefijo de URL. Un país sin acceso aparece como "no disponible" y el resto sigue funcionando.
 
+## Dashboard
+
+`node src/dashboard-data.mjs` genera `reports/dashboard/*.json` (resumen, problemas, rendimiento, consultas, páginas, rastreo e historial). El workflow los actualiza en cada ejecución y el dashboard de Claude los lee.
+
 ## Análisis con Claude
 
 `prompts/analisis-semanal.md` contiene las instrucciones para que Claude lea el informe, compare semanas y entregue un top 5 de acciones priorizadas, separando datos medidos de hipótesis.
