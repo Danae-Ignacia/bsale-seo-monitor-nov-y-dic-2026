@@ -1,0 +1,3318 @@
+{
+ "site": {
+  "id": "cl",
+  "name": "Bsale Chile",
+  "origin": "https://www.bsale.cl"
+ },
+ "date": "2026-12-11",
+ "summary": {
+  "sitemapUrls": 271,
+  "audited": 272,
+  "ok200": 270,
+  "errors4xx5xx": 2,
+  "redirects": 0,
+  "withJsonLd": 57,
+  "avgResponseMs": 300,
+  "issuesBySeverity": {
+   "alta": 5,
+   "media": 24,
+   "baja": 295
+  }
+ },
+ "robots": {
+  "bots": {
+   "GPTBot": {
+    "group": "gptbot",
+    "blockedPaths": []
+   },
+   "OAI-SearchBot": {
+    "group": "oai-searchbot",
+    "blockedPaths": []
+   },
+   "ChatGPT-User": {
+    "group": "chatgpt-user",
+    "blockedPaths": []
+   },
+   "ClaudeBot": {
+    "group": "claudebot",
+    "blockedPaths": []
+   },
+   "Claude-SearchBot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Claude-User": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "PerplexityBot": {
+    "group": "perplexitybot",
+    "blockedPaths": []
+   },
+   "Google-Extended": {
+    "group": "google-extended",
+    "blockedPaths": []
+   },
+   "Applebot-Extended": {
+    "group": "applebot-extended",
+    "blockedPaths": []
+   },
+   "CCBot": {
+    "group": "ccbot",
+    "blockedPaths": []
+   },
+   "Bingbot": {
+    "group": "*",
+    "blockedPaths": []
+   },
+   "Googlebot": {
+    "group": "*",
+    "blockedPaths": []
+   }
+  },
+  "sitemaps": [
+   "https://www.bsale.cl/sitemap.xml"
+  ]
+ },
+ "llms": {
+  "status": 200,
+  "bytes": 3415,
+  "sections": [
+   "Planes y precios",
+   "Servicios adicionales",
+   "Producto",
+   "API para desarrolladores",
+   "Comunidad",
+   "Bsale en otros países",
+   "Optional"
+  ],
+  "links": 17
+ },
+ "psi": [
+  {
+   "url": "https://www.bsale.cl/",
+   "strategy": "mobile",
+   "score": 90,
+   "lab": {
+    "LCP": 3606.5509399019143,
+    "CLS": 0.002565932630264276,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "AVERAGE",
+    "LCP": {
+     "p75": 1908,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 167,
+     "category": "FAST"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/precios",
+   "strategy": "mobile",
+   "score": 100,
+   "lab": {
+    "LCP": 927.0039007396117,
+    "CLS": 0.003831730342729574,
+    "TBT": 0
+   },
+   "fieldPage": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2434,
+     "category": "FAST"
+    },
+    "INP": {
+     "p75": 205,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "strategy": "mobile",
+   "score": 60,
+   "lab": {
+    "LCP": 5863.204175035837,
+    "CLS": 0.26889899247194005,
+    "TBT": 176
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "strategy": "mobile",
+   "score": 93,
+   "lab": {
+    "LCP": 2934.0387279629867,
+    "CLS": 0.04448433663699621,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "strategy": "mobile",
+   "score": 90,
+   "lab": {
+    "LCP": 3082.421955086853,
+    "CLS": 0.08966488713369522,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "strategy": "mobile",
+   "score": 73,
+   "lab": {
+    "LCP": 6158.107060674243,
+    "CLS": 0.10348344002907936,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "strategy": "mobile",
+   "score": 90,
+   "lab": {
+    "LCP": 3239.2016905546093,
+    "CLS": 0.07773179651247769,
+    "TBT": 0
+   },
+   "fieldPage": null,
+   "fieldOrigin": {
+    "category": "SLOW",
+    "LCP": {
+     "p75": 2706,
+     "category": "AVERAGE"
+    },
+    "INP": {
+     "p75": 206,
+     "category": "AVERAGE"
+    },
+    "CLS": {
+     "p75": 0,
+     "category": "FAST"
+    }
+   },
+   "lcpElement": null
+  }
+ ],
+ "gsc": {
+  "property": "https://www.bsale.cl/",
+  "period": {
+   "startDate": "2026-11-11",
+   "endDate": "2026-12-08"
+  },
+  "previousPeriod": {
+   "startDate": "2026-10-14",
+   "endDate": "2026-11-10"
+  },
+  "totals": {
+   "clicks": 33104,
+   "impressions": 297959,
+   "ctr": 11.11,
+   "position": 5.7,
+   "clicksPrev": 36758,
+   "impressionsPrev": 319734,
+   "ctrPrev": 11.5,
+   "positionPrev": 5.4,
+   "brandClicks": 28368,
+   "brandClicksPrev": 31698
+  },
+  "topQueries": [
+   {
+    "key": "bsale",
+    "clicks": 24607,
+    "impressions": 44986,
+    "ctr": 54.7,
+    "position": 1.2,
+    "clicksPrev": 26960,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "bsale chile",
+    "clicks": 1682,
+    "impressions": 3372,
+    "ctr": 49.88,
+    "position": 1.3,
+    "clicksPrev": 2149,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "besale",
+    "clicks": 280,
+    "impressions": 497,
+    "ctr": 56.34,
+    "position": 1.3,
+    "clicksPrev": 358,
+    "positionPrev": 1.5
+   },
+   {
+    "key": "b sale",
+    "clicks": 278,
+    "impressions": 515,
+    "ctr": 53.98,
+    "position": 1.3,
+    "clicksPrev": 329,
+    "positionPrev": 1.4
+   },
+   {
+    "key": "basale",
+    "clicks": 178,
+    "impressions": 377,
+    "ctr": 47.21,
+    "position": 2.5,
+    "clicksPrev": 158,
+    "positionPrev": 2.1
+   },
+   {
+    "key": "bsale.cl",
+    "clicks": 169,
+    "impressions": 269,
+    "ctr": 62.83,
+    "position": 1,
+    "clicksPrev": 181,
+    "positionPrev": 1
+   },
+   {
+    "key": "bsale login",
+    "clicks": 137,
+    "impressions": 28782,
+    "ctr": 0.48,
+    "position": 2.3,
+    "clicksPrev": 260,
+    "positionPrev": 2.2
+   },
+   {
+    "key": "bsal",
+    "clicks": 97,
+    "impressions": 233,
+    "ctr": 41.63,
+    "position": 1.1,
+    "clicksPrev": 101,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "bsale app",
+    "clicks": 97,
+    "impressions": 294,
+    "ctr": 32.99,
+    "position": 1.5,
+    "clicksPrev": 230,
+    "positionPrev": 1.6
+   },
+   {
+    "key": "bsales",
+    "clicks": 81,
+    "impressions": 139,
+    "ctr": 58.27,
+    "position": 1.5,
+    "clicksPrev": 94,
+    "positionPrev": 1
+   },
+   {
+    "key": "bsle",
+    "clicks": 80,
+    "impressions": 184,
+    "ctr": 43.48,
+    "position": 1.2,
+    "clicksPrev": 99,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "bs",
+    "clicks": 76,
+    "impressions": 1210,
+    "ctr": 6.28,
+    "position": 4.5,
+    "clicksPrev": 74,
+    "positionPrev": 4.1
+   },
+   {
+    "key": "bssle",
+    "clicks": 57,
+    "impressions": 89,
+    "ctr": 64.04,
+    "position": 1.2,
+    "clicksPrev": 52,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "bsake",
+    "clicks": 53,
+    "impressions": 78,
+    "ctr": 67.95,
+    "position": 1,
+    "clicksPrev": 38,
+    "positionPrev": 1
+   },
+   {
+    "key": "bisale",
+    "clicks": 48,
+    "impressions": 93,
+    "ctr": 51.61,
+    "position": 2.1,
+    "clicksPrev": 42,
+    "positionPrev": 1.3
+   }
+  ],
+  "topPages": [
+   {
+    "key": "https://www.bsale.cl/",
+    "clicks": 28998,
+    "impressions": 110027,
+    "ctr": 26.36,
+    "position": 3.6,
+    "clicksPrev": 32229,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.cl/article/10-negocios-rentables-para-emprender-en-chile",
+    "clicks": 1813,
+    "impressions": 52123,
+    "ctr": 3.48,
+    "position": 4,
+    "clicksPrev": 2064,
+    "positionPrev": 4
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/precios",
+    "clicks": 285,
+    "impressions": 51286,
+    "ctr": 0.56,
+    "position": 1.2,
+    "clicksPrev": 294,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/centro-ayuda",
+    "clicks": 179,
+    "impressions": 46436,
+    "ctr": 0.39,
+    "position": 1.1,
+    "clicksPrev": 204,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "https://www.bsale.cl/article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra",
+    "clicks": 118,
+    "impressions": 4381,
+    "ctr": 2.69,
+    "position": 5.2,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/videos-tutoriales",
+    "clicks": 99,
+    "impressions": 11088,
+    "ctr": 0.89,
+    "position": 3.2,
+    "clicksPrev": 97,
+    "positionPrev": 3.1
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/app-bsale",
+    "clicks": 79,
+    "impressions": 65794,
+    "ctr": 0.12,
+    "position": 2.9,
+    "clicksPrev": 112,
+    "positionPrev": 2.7
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/login-full?request_cookie_policy=1",
+    "clicks": 57,
+    "impressions": 33215,
+    "ctr": 0.17,
+    "position": 3.2,
+    "clicksPrev": 135,
+    "positionPrev": 2.9
+   },
+   {
+    "key": "https://www.bsale.cl/article/tipos-de-pago-online",
+    "clicks": 50,
+    "impressions": 628,
+    "ctr": 7.96,
+    "position": 9.8,
+    "clicksPrev": 71,
+    "positionPrev": 8.5
+   },
+   {
+    "key": "https://www.bsale.cl/article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento",
+    "clicks": 43,
+    "impressions": 7958,
+    "ctr": 0.54,
+    "position": 5.8,
+    "clicksPrev": 41,
+    "positionPrev": 5.8
+   },
+   {
+    "key": "https://www.bsale.cl/article/aprende-la-diferencia-entre-boleta-y-factura",
+    "clicks": 41,
+    "impressions": 5911,
+    "ctr": 0.69,
+    "position": 4.4,
+    "clicksPrev": 48,
+    "positionPrev": 4
+   },
+   {
+    "key": "https://www.bsale.cl/article/como-abrir-un-pet-shop-en-chile",
+    "clicks": 35,
+    "impressions": 1929,
+    "ctr": 1.81,
+    "position": 7.5,
+    "clicksPrev": 46,
+    "positionPrev": 6.1
+   },
+   {
+    "key": "https://www.bsale.cl/article/orden-de-compra-que-es-y-como-usarla",
+    "clicks": 34,
+    "impressions": 6088,
+    "ctr": 0.56,
+    "position": 6.8,
+    "clicksPrev": 62,
+    "positionPrev": 6.3
+   },
+   {
+    "key": "https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito",
+    "clicks": 33,
+    "impressions": 9119,
+    "ctr": 0.36,
+    "position": 8.8,
+    "clicksPrev": 53,
+    "positionPrev": 8.6
+   },
+   {
+    "key": "https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla",
+    "clicks": 31,
+    "impressions": 2939,
+    "ctr": 1.05,
+    "position": 6.5,
+    "clicksPrev": 37,
+    "positionPrev": 6.5
+   }
+  ],
+  "opportunities": [
+   {
+    "key": "mercado libre",
+    "clicks": 1,
+    "impressions": 3820,
+    "ctr": 0.03,
+    "position": 7.4,
+    "clicksPrev": 1,
+    "positionPrev": 6.8
+   },
+   {
+    "key": "orden de compra",
+    "clicks": 2,
+    "impressions": 2590,
+    "ctr": 0.08,
+    "position": 7.6,
+    "clicksPrev": 9,
+    "positionPrev": 6.8
+   },
+   {
+    "key": "pos",
+    "clicks": 1,
+    "impressions": 1879,
+    "ctr": 0.05,
+    "position": 5.8,
+    "clicksPrev": 2,
+    "positionPrev": 7.8
+   },
+   {
+    "key": "bs",
+    "clicks": 76,
+    "impressions": 1210,
+    "ctr": 6.28,
+    "position": 4.5,
+    "clicksPrev": 74,
+    "positionPrev": 4.1
+   },
+   {
+    "key": "bisel",
+    "clicks": 24,
+    "impressions": 1123,
+    "ctr": 2.14,
+    "position": 4.7,
+    "clicksPrev": 21,
+    "positionPrev": 4.5
+   },
+   {
+    "key": "punto de venta",
+    "clicks": 9,
+    "impressions": 782,
+    "ctr": 1.15,
+    "position": 12.6,
+    "clicksPrev": 15,
+    "positionPrev": 11.3
+   },
+   {
+    "key": "chipax",
+    "clicks": 1,
+    "impressions": 702,
+    "ctr": 0.14,
+    "position": 8.2,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "sistema pos",
+    "clicks": 2,
+    "impressions": 694,
+    "ctr": 0.29,
+    "position": 7.5,
+    "clicksPrev": 2,
+    "positionPrev": 8
+   },
+   {
+    "key": "punto de venta para negocio",
+    "clicks": 19,
+    "impressions": 513,
+    "ctr": 3.7,
+    "position": 7.5,
+    "clicksPrev": 13,
+    "positionPrev": 6.7
+   },
+   {
+    "key": "software punto de venta",
+    "clicks": 8,
+    "impressions": 441,
+    "ctr": 1.81,
+    "position": 14.2,
+    "clicksPrev": 5,
+    "positionPrev": 14.1
+   }
+  ],
+  "losers": [
+   {
+    "key": "bsale",
+    "clicks": 24607,
+    "impressions": 44986,
+    "ctr": 54.7,
+    "position": 1.2,
+    "clicksPrev": 26960,
+    "positionPrev": 1.2,
+    "delta": -2353
+   },
+   {
+    "key": "bsale chile",
+    "clicks": 1682,
+    "impressions": 3372,
+    "ctr": 49.88,
+    "position": 1.3,
+    "clicksPrev": 2149,
+    "positionPrev": 1.1,
+    "delta": -467
+   },
+   {
+    "key": "bsale app",
+    "clicks": 97,
+    "impressions": 294,
+    "ctr": 32.99,
+    "position": 1.5,
+    "clicksPrev": 230,
+    "positionPrev": 1.6,
+    "delta": -133
+   },
+   {
+    "key": "bsale login",
+    "clicks": 137,
+    "impressions": 28782,
+    "ctr": 0.48,
+    "position": 2.3,
+    "clicksPrev": 260,
+    "positionPrev": 2.2,
+    "delta": -123
+   },
+   {
+    "key": "besale",
+    "clicks": 280,
+    "impressions": 497,
+    "ctr": 56.34,
+    "position": 1.3,
+    "clicksPrev": 358,
+    "positionPrev": 1.5,
+    "delta": -78
+   },
+   {
+    "key": "b sale",
+    "clicks": 278,
+    "impressions": 515,
+    "ctr": 53.98,
+    "position": 1.3,
+    "clicksPrev": 329,
+    "positionPrev": 1.4,
+    "delta": -51
+   },
+   {
+    "key": "negocio",
+    "clicks": 22,
+    "impressions": 2834,
+    "ctr": 0.78,
+    "position": 3.3,
+    "clicksPrev": 61,
+    "positionPrev": 3.5,
+    "delta": -39
+   },
+   {
+    "key": "app.bsale",
+    "clicks": 14,
+    "impressions": 102,
+    "ctr": 13.73,
+    "position": 1.3,
+    "clicksPrev": 40,
+    "positionPrev": 1.3,
+    "delta": -26
+   },
+   {
+    "key": "negocios rentables",
+    "clicks": 19,
+    "impressions": 263,
+    "ctr": 7.22,
+    "position": 2.5,
+    "clicksPrev": 40,
+    "positionPrev": 1.8,
+    "delta": -21
+   },
+   {
+    "key": "que negocio es rentable en chile",
+    "clicks": 32,
+    "impressions": 299,
+    "ctr": 10.7,
+    "position": 1.6,
+    "clicksPrev": 52,
+    "positionPrev": 1.3,
+    "delta": -20
+   }
+  ],
+  "pageLosers": [
+   {
+    "key": "https://www.bsale.cl/",
+    "clicks": 28998,
+    "impressions": 110027,
+    "ctr": 26.36,
+    "position": 3.6,
+    "clicksPrev": 32229,
+    "positionPrev": 2.9,
+    "delta": -3231
+   },
+   {
+    "key": "https://www.bsale.cl/article/10-negocios-rentables-para-emprender-en-chile",
+    "clicks": 1813,
+    "impressions": 52123,
+    "ctr": 3.48,
+    "position": 4,
+    "clicksPrev": 2064,
+    "positionPrev": 4,
+    "delta": -251
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/login-full?request_cookie_policy=1",
+    "clicks": 57,
+    "impressions": 33215,
+    "ctr": 0.17,
+    "position": 3.2,
+    "clicksPrev": 135,
+    "positionPrev": 2.9,
+    "delta": -78
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/integraciones",
+    "clicks": 23,
+    "impressions": 778,
+    "ctr": 2.96,
+    "position": 10.8,
+    "clicksPrev": 63,
+    "positionPrev": 6.6,
+    "delta": -40
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/plantillas-ecommerce",
+    "clicks": 26,
+    "impressions": 177,
+    "ctr": 14.69,
+    "position": 7.8,
+    "clicksPrev": 61,
+    "positionPrev": 6.5,
+    "delta": -35
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/app-bsale",
+    "clicks": 79,
+    "impressions": 65794,
+    "ctr": 0.12,
+    "position": 2.9,
+    "clicksPrev": 112,
+    "positionPrev": 2.7,
+    "delta": -33
+   },
+   {
+    "key": "https://www.bsale.cl/article/orden-de-compra-que-es-y-como-usarla",
+    "clicks": 34,
+    "impressions": 6088,
+    "ctr": 0.56,
+    "position": 6.8,
+    "clicksPrev": 62,
+    "positionPrev": 6.3,
+    "delta": -28
+   },
+   {
+    "key": "https://www.bsale.cl/sheet/centro-ayuda",
+    "clicks": 179,
+    "impressions": 46436,
+    "ctr": 0.39,
+    "position": 1.1,
+    "clicksPrev": 204,
+    "positionPrev": 1.1,
+    "delta": -25
+   },
+   {
+    "key": "https://www.bsale.cl/article/tipos-de-pago-online",
+    "clicks": 50,
+    "impressions": 628,
+    "ctr": 7.96,
+    "position": 9.8,
+    "clicksPrev": 71,
+    "positionPrev": 8.5,
+    "delta": -21
+   },
+   {
+    "key": "https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito",
+    "clicks": 33,
+    "impressions": 9119,
+    "ctr": 0.36,
+    "position": 8.8,
+    "clicksPrev": 53,
+    "positionPrev": 8.6,
+    "delta": -20
+   }
+  ]
+ },
+ "keyPages": [
+  {
+   "url": "https://www.bsale.cl/",
+   "title": "Sistema de punto de venta para pymes | Bsale Chile",
+   "description": "Sistema de punto de venta para pymes en Chile: controla tu inventario y emite boleta y factura electrónica desde un solo lugar. Prueba Bsale 30 días gratis.",
+   "h1": [
+    "Controla tu inventario con un sistema de ventas para pymes en Chile"
+   ],
+   "wordCount": 812,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-cl",
+    "es-pe",
+    "es-mx",
+    "x-default"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/precios",
+   "title": "Precios y planes Bsale | Desde 1,3 UF + IVA al mes",
+   "description": "Compara los planes de Bsale: facturación electrónica, inventario, punto de venta, tienda en línea y canales digitales desde 1,3 UF + IVA al mes.",
+   "h1": [
+    "Precios y planes de Bsale"
+   ],
+   "wordCount": 1286,
+   "jsonLdTypes": [
+    "Organization",
+    "ContactPoint",
+    "WebSite",
+    "SoftwareApplication",
+    "Offer",
+    "UnitPriceSpecification",
+    "QuantitativeValue",
+    "Country",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "hreflang": [
+    "es-cl",
+    "es-pe",
+    "es-mx",
+    "x-default"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "title": "Plan Estándar Venta Directa | Bsale",
+   "description": "Conoce las distintas características del punto de venta - POS. Podrás hacer ventas rápidas desde los terminales TPV, usando distintas formas de pago.",
+   "h1": [],
+   "wordCount": 866,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "title": "Emite Factura Electrónica - Sistema autorizado por SII | Bsale",
+   "description": "Sistema de venta con reportes y factura electrónica. Incluye informes de venta en línea y un excelente servicio post venta. ¡Pruébalo gratis!",
+   "h1": [
+    "Emite Factura Electrónica",
+    "Haz crecer tu negocio con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Testimonio de clientes"
+   ],
+   "wordCount": 645,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "title": "Emite Boleta Electrónica - Sistema autorizado por SII | Bsale",
+   "description": "Sistema de venta con reportes y factura electrónica. Incluye informes de venta en línea y un excelente servicio post venta. ¡Pruébalo gratis!",
+   "h1": [
+    "Emite Boleta Electrónica",
+    "Haz crecer tu negocio con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Ellos ya están en buenas manos",
+    "Testimonio de clientes"
+   ],
+   "wordCount": 660,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "title": "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale",
+   "description": "Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con Bsale. ¡Pruébalo hoy! Sistema con reportes en tiempo real de ventas.",
+   "h1": [
+    "Sistema de Control de Inventario",
+    "Aumenta tus ventas con Bsale",
+    "Conoce nuestros planes",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Ellos ya están en buenas manos",
+    "Testimonio de clientes"
+   ],
+   "wordCount": 648,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  },
+  {
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "title": "Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale",
+   "description": "Vende online con boleta electrónica y control de stock. Todo lo que necesitas para partir vendiendo en línea sin complicaciones técnicas. ¡Llama hoy!",
+   "h1": [
+    "Abre tu tienda en línea en segundos.",
+    "Llega a más clientes",
+    "Conoce nuestro plan",
+    "Tabla Comparativa",
+    "Tenemos lo que tu negocio necesita",
+    "Testimonio de clientes"
+   ],
+   "wordCount": 556,
+   "jsonLdTypes": [],
+   "hreflang": [
+    "es-cl",
+    "es-pe"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "sitemap_test_url",
+   "severity": "media",
+   "url": "https://www.bsale.cl/article/pruebaart",
+   "detail": "URL con apariencia de prueba/interna publicada en el sitemap",
+   "id": "sitemap_test_url|https://www.bsale.cl/article/pruebaart"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.cl/sheet/plan-punto-venta"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.cl/sheet/plan-punto-venta"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/plan-punto-venta",
+   "detail": "17 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.cl/sheet/plan-punto-venta"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "detail": "6 H1: \"Emite Factura Electrónica\", \"Haz crecer tu negocio con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/facturaelectronica"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.cl/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "detail": "10 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/facturaelectronica"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "detail": "14 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.cl/sheet/facturaelectronica"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "detail": "7 H1: \"Emite Boleta Electrónica\", \"Haz crecer tu negocio con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/boletaelectronica"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.cl/sheet/boletaelectronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "detail": "10 de 22 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/boletaelectronica"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "detail": "22 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.cl/sheet/boletaelectronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "Title de 67 caracteres: \"Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "7 H1: \"Sistema de Control de Inventario\", \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "6 de 22 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "22 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "detail": "6 H1: \"Abre tu tienda en línea en segundos.\", \"Llega a más clientes\", \"Conoce nuestro plan\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/tiendaonline-b"
+  },
+  {
+   "code": "jsonld_missing_key",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "detail": "Página clave sin datos estructurados",
+   "id": "jsonld_missing_key|https://www.bsale.cl/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "detail": "11 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/tiendaonline-b"
+  },
+  {
+   "code": "img_no_dimensions",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "detail": "12 imágenes sin width/height (riesgo de CLS)",
+   "id": "img_no_dimensions|https://www.bsale.cl/sheet/tiendaonline-b"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.cl/brand/principales",
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/brand/principales"
+  },
+  {
+   "code": "http_error",
+   "severity": "alta",
+   "url": "https://www.bsale.cl/brand/bsale",
+   "detail": "Responde 404 y está en el sitemap",
+   "id": "http_error|https://www.bsale.cl/brand/bsale"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/articulos",
+   "detail": "Solo 117 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/sheet/articulos"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/canales-venta",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.cl/sheet/canales-venta"
+  },
+  {
+   "code": "noindex_in_sitemap",
+   "severity": "alta",
+   "url": "https://www.bsale.cl/sheet/controldeinventario-b",
+   "detail": "Página con noindex publicada en el sitemap",
+   "id": "noindex_in_sitemap|https://www.bsale.cl/sheet/controldeinventario-b"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/controldeinventario-b",
+   "detail": "Title de 67 caracteres: \"Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/sheet/controldeinventario-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/controldeinventario-b",
+   "detail": "6 H1: \"¡Tu inventario bajo control!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/controldeinventario-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/controldeinventario-b",
+   "detail": "6 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/controldeinventario-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/lectordecodigo",
+   "detail": "5 H1: \"Sistema con Código de Barra\", \"Aumenta tus ventas con Bsale\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/lectordecodigo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/lectordecodigo",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/lectordecodigo"
+  },
+  {
+   "code": "noindex_in_sitemap",
+   "severity": "alta",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "Página con noindex publicada en el sitemap",
+   "id": "noindex_in_sitemap|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "canonical_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "Sin <link rel=\"canonical\">",
+   "id": "canonical_missing|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "Title de 23 caracteres: \"Acceso Clientes | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/login-pruebas",
+   "detail": "Solo 15 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/sheet/login-pruebas"
+  },
+  {
+   "code": "noindex_in_sitemap",
+   "severity": "alta",
+   "url": "https://www.bsale.cl/sheet/sistemadeventa-b",
+   "detail": "Página con noindex publicada en el sitemap",
+   "id": "noindex_in_sitemap|https://www.bsale.cl/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeventa-b",
+   "detail": "6 H1: \"¡Controla tus ventas desde un mismo lugar!\", \"Toma el control de tu negocio\", \"Conoce nuestros planes\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeventa-b",
+   "detail": "7 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/sistemadeventa-b"
+  },
+  {
+   "code": "h1_multiple",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/vendeporinternet",
+   "detail": "7 H1: \"Crea tu Ecommerce en Simples Pasos\", \"VENDE POR INTERNET\", \"Así de fácil es tener tu ecommerce con Bsale\"",
+   "id": "h1_multiple|https://www.bsale.cl/sheet/vendeporinternet"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/vendeporinternet",
+   "detail": "7 de 32 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/sheet/vendeporinternet"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/hasta-cuando-puedo-aceptar-una-factura-para-usar-el-credito-fiscal",
+   "detail": "Title de 82 caracteres: \"¿Hasta cuándo puedo aceptar una factura para usar el crédito fiscal? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/hasta-cuando-puedo-aceptar-una-factura-para-usar-el-credito-fiscal"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-computador-impresora-y-lector-de-codigo-de-barras-necesito-en-mi-pos",
+   "detail": "Title de 89 caracteres: \"¿Qué computador, impresora y lector de código de barras necesito en mi POS? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/que-computador-impresora-y-lector-de-codigo-de-barras-necesito-en-mi-pos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-computador-impresora-y-lector-de-codigo-de-barras-necesito-en-mi-pos",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-computador-impresora-y-lector-de-codigo-de-barras-necesito-en-mi-pos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-consejos-para-controlar-tu-inventario",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/5-consejos-para-controlar-tu-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/las-5-mejores-plataformas-de-ecommerce-en-chile",
+   "detail": "6 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/las-5-mejores-plataformas-de-ecommerce-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/opciones-para-vender-por-internet-en-chile",
+   "detail": "9 de 20 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/opciones-para-vender-por-internet-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/10-consejos-para-enamorar-a-tus-clientes",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/10-consejos-para-enamorar-a-tus-clientes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular",
+   "detail": "Title de 80 caracteres: \"Cómo Sacar Fotos de Productos para Tu Tienda Online con tu Celular | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular",
+   "detail": "18 de 27 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/trucos-para-fotografiar-tus-productos-desde-casa",
+   "detail": "8 de 21 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/trucos-para-fotografiar-tus-productos-desde-casa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-productos-consumimos-mas-durante-la-cuarentena",
+   "detail": "Title de 66 caracteres: \"¿Qué productos consumimos más durante la cuarentena? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/que-productos-consumimos-mas-durante-la-cuarentena"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-productos-consumimos-mas-durante-la-cuarentena",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-productos-consumimos-mas-durante-la-cuarentena"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/compartiendo-experiencias-bsale-participo-en-programa-web-retail-stories",
+   "detail": "Title de 87 caracteres: \"Compartiendo experiencias: Bsale participó en programa web Retail Stories | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/compartiendo-experiencias-bsale-participo-en-programa-web-retail-stories"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/compartiendo-experiencias-bsale-participo-en-programa-web-retail-stories",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/compartiendo-experiencias-bsale-participo-en-programa-web-retail-stories"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/6-pasos-para-aplicar-una-correcta-logistica-en-tu-ecommerce",
+   "detail": "Title de 73 caracteres: \"6 pasos para aplicar una correcta logística en tu Ecommerce | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/6-pasos-para-aplicar-una-correcta-logistica-en-tu-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/6-pasos-para-aplicar-una-correcta-logistica-en-tu-ecommerce",
+   "detail": "1 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/6-pasos-para-aplicar-una-correcta-logistica-en-tu-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-hugo-moraga-dueno-de-la-pica-de-la-abeja-la-unica-posibilidad-que-tenemos-hoy-es-el-ecommerce-y-hay-que-especializarse",
+   "detail": "Title de 149 caracteres: \"Entrevista a Hugo Moraga, dueño de La Picá de la Abeja: “La única posibilidad que tenemos hoy es el Ecommerce y hay que especializarse” | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/entrevista-a-hugo-moraga-dueno-de-la-pica-de-la-abeja-la-unica-posibilidad-que-tenemos-hoy-es-el-ecommerce-y-hay-que-especializarse"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-hugo-moraga-dueno-de-la-pica-de-la-abeja-la-unica-posibilidad-que-tenemos-hoy-es-el-ecommerce-y-hay-que-especializarse",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/entrevista-a-hugo-moraga-dueno-de-la-pica-de-la-abeja-la-unica-posibilidad-que-tenemos-hoy-es-el-ecommerce-y-hay-que-especializarse"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-proveedores-de-boleta-electronica",
+   "detail": "Title de 73 caracteres: \"¿Cuáles son los mejores proveedores de Boleta Electrónica ? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-los-mejores-proveedores-de-boleta-electronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-proveedores-de-boleta-electronica",
+   "detail": "2 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-los-mejores-proveedores-de-boleta-electronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/omnicanalidad-aplicada-al-ecommerce-estrategias-experiencias-y-desafios",
+   "detail": "Title de 87 caracteres: \"Omnicanalidad aplicada al Ecommerce: Estrategias, Experiencias y Desafíos | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/omnicanalidad-aplicada-al-ecommerce-estrategias-experiencias-y-desafios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/omnicanalidad-aplicada-al-ecommerce-estrategias-experiencias-y-desafios",
+   "detail": "1 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/omnicanalidad-aplicada-al-ecommerce-estrategias-experiencias-y-desafios"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-equipos-necesito-en-mi-tienda-fisica-para-vender-con-boleta-electronica",
+   "detail": "Title de 91 caracteres: \"¿Qué equipos necesito en mi tienda física para vender con Boleta Electrónica? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/que-equipos-necesito-en-mi-tienda-fisica-para-vender-con-boleta-electronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-equipos-necesito-en-mi-tienda-fisica-para-vender-con-boleta-electronica",
+   "detail": "1 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-equipos-necesito-en-mi-tienda-fisica-para-vender-con-boleta-electronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui",
+   "detail": "Title de 145 caracteres: \"Entrevista a Juan Tocornal, dueño de Las Mellizas: “Nuestras ventas online se triplicaron; el Ecommerce de Bsale paró la olla aquí” | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale",
+   "detail": "Title de 84 caracteres: \"Obligatoriedad de la Boleta Electrónica: ¿Por qué emitirlas con Bsale? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-es-el-reporte-consumo-de-folios-rcof",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-es-el-reporte-consumo-de-folios-rcof"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-las-ventajas-de-emitir-boletas-electronicas-en-mi-negocio",
+   "detail": "Title de 84 caracteres: \"¿Cuáles son las Ventajas de Emitir Boletas Electrónicas en mi Negocio? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-las-ventajas-de-emitir-boletas-electronicas-en-mi-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-las-ventajas-de-emitir-boletas-electronicas-en-mi-negocio",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-las-ventajas-de-emitir-boletas-electronicas-en-mi-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/se-va-el-2020-el-cierre-de-un-ano-historico",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/se-va-el-2020-el-cierre-de-un-ano-historico"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-emprender-un-negocio-en-pandemia",
+   "detail": "4 de 18 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-emprender-un-negocio-en-pandemia"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-las-diferencias-entre-emitir-las-boletas-electronicas-con-bsale-y-un-sistema-gratuito",
+   "detail": "Title de 112 caracteres: \"¿Cuáles son las diferencias entre emitir las boletas electrónicas con Bsale y un sistema gratuito? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-las-diferencias-entre-emitir-las-boletas-electronicas-con-bsale-y-un-sistema-gratuito"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-las-diferencias-entre-emitir-las-boletas-electronicas-con-bsale-y-un-sistema-gratuito",
+   "detail": "4 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-las-diferencias-entre-emitir-las-boletas-electronicas-con-bsale-y-un-sistema-gratuito"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/nuestro-rol-es-acompanar-al-emprendedor-en-instancias-relevantes-de-su-negocio",
+   "detail": "Title de 94 caracteres: \"\"Nuestro rol es acompañar al emprendedor en instancias relevantes de su negocio\" | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/nuestro-rol-es-acompanar-al-emprendedor-en-instancias-relevantes-de-su-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/nuestro-rol-es-acompanar-al-emprendedor-en-instancias-relevantes-de-su-negocio",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/nuestro-rol-es-acompanar-al-emprendedor-en-instancias-relevantes-de-su-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-lograr-el-exito-en-mi-emprendimiento",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-lograr-el-exito-en-mi-emprendimiento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-implemento-las-boletas-electronicas-en-mi-pyme",
+   "detail": "Title de 67 caracteres: \"¿Cómo implemento las boletas electrónicas en mi Pyme? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-implemento-las-boletas-electronicas-en-mi-pyme"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-implemento-las-boletas-electronicas-en-mi-pyme",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-implemento-las-boletas-electronicas-en-mi-pyme"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-consejos-para-incrementar-las-ventas-de-tu-negocio",
+   "detail": "Title de 66 caracteres: \"5 Consejos para incrementar las ventas de tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/5-consejos-para-incrementar-las-ventas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-consejos-para-incrementar-las-ventas-de-tu-negocio",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/5-consejos-para-incrementar-las-ventas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-vender-por-facebook",
+   "detail": "1 de 21 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-vender-por-facebook"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-herramientas-gratuitas-de-contenido-que-todo-emprendedor-tiene-que-conocer",
+   "detail": "Title de 92 caracteres: \"¡5 herramientas gratuitas de contenido que todo emprendedor tiene que conocer! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/5-herramientas-gratuitas-de-contenido-que-todo-emprendedor-tiene-que-conocer"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-herramientas-gratuitas-de-contenido-que-todo-emprendedor-tiene-que-conocer",
+   "detail": "1 de 28 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/5-herramientas-gratuitas-de-contenido-que-todo-emprendedor-tiene-que-conocer"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-sistemas-de-inventario-en-chile",
+   "detail": "Title de 70 caracteres: \"¿Cuáles son los mejores sistemas de inventario en Chile? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-los-mejores-sistemas-de-inventario-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-sistemas-de-inventario-en-chile",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-los-mejores-sistemas-de-inventario-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days",
+   "detail": "Title de 74 caracteres: \"7 consejos para que tu ecommerce venda más en los cyber days | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-vender-por-instagram",
+   "detail": "1 de 26 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-vender-por-instagram"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea",
+   "detail": "Title de 75 caracteres: \"¿Qué es el Ecommerce? Beneficios de tener una Tienda en Línea | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea",
+   "detail": "1 de 17 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house",
+   "detail": "Title de 69 caracteres: \"¡Conoce el caso de éxito del emprendimiento Duck House! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/en-que-consiste-la-devolucion-y-garantia-legal-del-sernac",
+   "detail": "Title de 73 caracteres: \"¿En qué consiste la devolución y garantía legal del Sernac? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/en-que-consiste-la-devolucion-y-garantia-legal-del-sernac"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/en-que-consiste-la-devolucion-y-garantia-legal-del-sernac",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/en-que-consiste-la-devolucion-y-garantia-legal-del-sernac"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ventajas-de-usar-boleta-electronica-en-tu-negocio",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/ventajas-de-usar-boleta-electronica-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-software-de-ventas-en-chile",
+   "detail": "Title de 66 caracteres: \"¿Cuáles son los mejores software de ventas en Chile? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-los-mejores-software-de-ventas-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-software-de-ventas-en-chile",
+   "detail": "2 de 18 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-los-mejores-software-de-ventas-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cookies",
+   "detail": "Title de 21 caracteres: \"Cookies | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cookies"
+  },
+  {
+   "code": "description_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cookies",
+   "detail": "Description de 66 caracteres",
+   "id": "description_length|https://www.bsale.cl/article/cookies"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cookies",
+   "detail": "Solo 153 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/article/cookies"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-que-tus-clientes-te-paguen-a-tiempo",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-hacer-que-tus-clientes-te-paguen-a-tiempo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-realizar-el-inventario-de-mi-emprendimiento",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-realizar-el-inventario-de-mi-emprendimiento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/pruebaart",
+   "detail": "Title de 23 caracteres: \"pruebaart | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/pruebaart"
+  },
+  {
+   "code": "description_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/pruebaart",
+   "detail": "Description de 15 caracteres",
+   "id": "description_length|https://www.bsale.cl/article/pruebaart"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/article/pruebaart",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.cl/article/pruebaart"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/pruebaart",
+   "detail": "Solo 145 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/article/pruebaart"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-la-historia-detras-de-bsale-16-anos-ayudando-a-los-emprendedores",
+   "detail": "Title de 87 caracteres: \"Conoce la historia detrás de Bsale; 16 años ayudando a los emprendedores. | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-la-historia-detras-de-bsale-16-anos-ayudando-a-los-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-la-historia-detras-de-bsale-16-anos-ayudando-a-los-emprendedores",
+   "detail": "2 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-la-historia-detras-de-bsale-16-anos-ayudando-a-los-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-seleccionar-la-musica-para-mi-tienda-fisica",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-seleccionar-la-musica-para-mi-tienda-fisica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-reporte-de-ventas-conoce-los-tipos-y-beneficios",
+   "detail": "Title de 74 caracteres: \"¿Cómo crear reporte de ventas? Conoce los tipos y beneficios | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-crear-reporte-de-ventas-conoce-los-tipos-y-beneficios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-reporte-de-ventas-conoce-los-tipos-y-beneficios",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-crear-reporte-de-ventas-conoce-los-tipos-y-beneficios"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-diferentes-tipos-de-clientes",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-los-diferentes-tipos-de-clientes"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-una-empresa-en-chile-conoce-las-dos-formas-de-hacerlo",
+   "detail": "Title de 80 caracteres: \"¿Cómo crear una empresa en Chile? Conoce las dos formas de hacerlo | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-crear-una-empresa-en-chile-conoce-las-dos-formas-de-hacerlo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-una-empresa-en-chile-conoce-las-dos-formas-de-hacerlo",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-crear-una-empresa-en-chile-conoce-las-dos-formas-de-hacerlo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-mejorar-la-experiencia-de-compra-en-el-2023",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-mejorar-la-experiencia-de-compra-en-el-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/facturacion-electronica-todo-lo-que-necesitas-saber",
+   "detail": "Title de 66 caracteres: \"Facturación electrónica: todo lo que necesitas saber | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/facturacion-electronica-todo-lo-que-necesitas-saber"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/facturacion-electronica-todo-lo-que-necesitas-saber",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/facturacion-electronica-todo-lo-que-necesitas-saber"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/san-valentin-mejora-tus-ventas-con-estas-estrategias-de-marketing",
+   "detail": "Title de 80 caracteres: \"San Valentín: Mejora tus ventas con estas estrategias de marketing | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/san-valentin-mejora-tus-ventas-con-estas-estrategias-de-marketing"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/san-valentin-mejora-tus-ventas-con-estas-estrategias-de-marketing",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/san-valentin-mejora-tus-ventas-con-estas-estrategias-de-marketing"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/historias-de-emprendimientos-que-nos-impulsan",
+   "detail": "11 de 19 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/historias-de-emprendimientos-que-nos-impulsan"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-automatizar-tus-reportes-de-ventas-para-ahorrar-tiempo-y-esfuerzo",
+   "detail": "Title de 86 caracteres: \"¿Cómo automatizar tus reportes de ventas para ahorrar tiempo y esfuerzo? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-automatizar-tus-reportes-de-ventas-para-ahorrar-tiempo-y-esfuerzo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-automatizar-tus-reportes-de-ventas-para-ahorrar-tiempo-y-esfuerzo",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-automatizar-tus-reportes-de-ventas-para-ahorrar-tiempo-y-esfuerzo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito",
+   "detail": "Title de 86 caracteres: \"Sistema de punto de venta (POS): ¿qué es y cómo implementarlo con éxito? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-obtener-liquidez-para-mi-negocio-con-una-cesion-de-facturas",
+   "detail": "Title de 80 caracteres: \"¿Cómo obtener liquidez para mi negocio con una cesión de facturas? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-obtener-liquidez-para-mi-negocio-con-una-cesion-de-facturas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-obtener-liquidez-para-mi-negocio-con-una-cesion-de-facturas",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-obtener-liquidez-para-mi-negocio-con-una-cesion-de-facturas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/3-consejos-para-potenciar-tu-e-commerce-en-fechas-especiales",
+   "detail": "Title de 74 caracteres: \"3 consejos para potenciar tu e-commerce en fechas especiales | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/3-consejos-para-potenciar-tu-e-commerce-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/3-consejos-para-potenciar-tu-e-commerce-en-fechas-especiales",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/3-consejos-para-potenciar-tu-e-commerce-en-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/por-que-te-conviene-abrir-una-tienda-online",
+   "detail": "4 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/por-que-te-conviene-abrir-una-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/6-consejos-para-que-tu-ecommerce-venda-mas-en-este-black-friday",
+   "detail": "Title de 77 caracteres: \"6 Consejos para que tu Ecommerce venda más en este Black Friday | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/6-consejos-para-que-tu-ecommerce-venda-mas-en-este-black-friday"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/6-consejos-para-que-tu-ecommerce-venda-mas-en-este-black-friday",
+   "detail": "1 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/6-consejos-para-que-tu-ecommerce-venda-mas-en-este-black-friday"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tipos-de-pago-online",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/tipos-de-pago-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/guia-de-despacho-electronica-obligatoria",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/guia-de-despacho-electronica-obligatoria"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/atrevete-digital-la-transformacion-parte-en-las-personas",
+   "detail": "Title de 71 caracteres: \"Atrévete Digital: La transformación parte en las personas | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/atrevete-digital-la-transformacion-parte-en-las-personas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-chipax-el-complemento-perfecto-para-tomar-el-control-de-tu-negocio",
+   "detail": "Title de 89 caracteres: \"Bsale + Chipax: El complemento perfecto para tomar el control de tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-chipax-el-complemento-perfecto-para-tomar-el-control-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-chipax-el-complemento-perfecto-para-tomar-el-control-de-tu-negocio",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-chipax-el-complemento-perfecto-para-tomar-el-control-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-prepara-tu-negocio-para-esta-navidad-ebook",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-prepara-tu-negocio-para-esta-navidad-ebook"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/modo-coronavirus-5-utiles-consejos-para-aplicar-en-tu-negocio",
+   "detail": "Title de 76 caracteres: \"Modo Coronavirus: 5 útiles consejos para aplicar en tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/modo-coronavirus-5-utiles-consejos-para-aplicar-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/modo-coronavirus-5-utiles-consejos-para-aplicar-en-tu-negocio",
+   "detail": "1 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/modo-coronavirus-5-utiles-consejos-para-aplicar-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/3-consejos-para-definir-tu-buyer-persona-y-no-fallar-en-el-intento",
+   "detail": "Title de 82 caracteres: \"¡3 consejos para definir tu buyer persona y no fallar en el intento! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/3-consejos-para-definir-tu-buyer-persona-y-no-fallar-en-el-intento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/3-consejos-para-definir-tu-buyer-persona-y-no-fallar-en-el-intento",
+   "detail": "1 de 15 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/3-consejos-para-definir-tu-buyer-persona-y-no-fallar-en-el-intento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/por-que-el-ecommerce-de-bsale-es-la-mejor-opcion-para-tu-negocio",
+   "detail": "Title de 80 caracteres: \"¿Por qué el Ecommerce de Bsale es la mejor opción para tu negocio? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/por-que-el-ecommerce-de-bsale-es-la-mejor-opcion-para-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/por-que-el-ecommerce-de-bsale-es-la-mejor-opcion-para-tu-negocio",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/por-que-el-ecommerce-de-bsale-es-la-mejor-opcion-para-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/integracion-bsale-shipit-la-logistica-que-tu-ecommerce-necesitas",
+   "detail": "Title de 81 caracteres: \"Integración Bsale + Shipit: La logística que tu Ecommerce necesitas | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/integracion-bsale-shipit-la-logistica-que-tu-ecommerce-necesitas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/integracion-bsale-shipit-la-logistica-que-tu-ecommerce-necesitas",
+   "detail": "3 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/integracion-bsale-shipit-la-logistica-que-tu-ecommerce-necesitas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/pago-facil-se-integra-a-las-pasarelas-de-pago-de-bsale",
+   "detail": "Title de 68 caracteres: \"Pago Fácil se integra a las pasarelas de pago de Bsale | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/pago-facil-se-integra-a-las-pasarelas-de-pago-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/pago-facil-se-integra-a-las-pasarelas-de-pago-de-bsale",
+   "detail": "2 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/pago-facil-se-integra-a-las-pasarelas-de-pago-de-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-crecer-tu-negocio-y-seguir-aprendiendo-ebook",
+   "detail": "Title de 73 caracteres: \"¿Cómo hacer crecer tu negocio y seguir aprendiendo? [Ebook] | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-hacer-crecer-tu-negocio-y-seguir-aprendiendo-ebook"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-crecer-tu-negocio-y-seguir-aprendiendo-ebook",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-hacer-crecer-tu-negocio-y-seguir-aprendiendo-ebook"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-aaron-bravo-dueno-de-nutrafit-el-80-de-las-ventas-actuales-son-por-nuestro-ecommerce",
+   "detail": "Title de 116 caracteres: \"Entrevista a Aarón Bravo, dueño de Nutrafit: “El 80% de las ventas actuales son por nuestro Ecommerce” | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/entrevista-a-aaron-bravo-dueno-de-nutrafit-el-80-de-las-ventas-actuales-son-por-nuestro-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/entrevista-a-aaron-bravo-dueno-de-nutrafit-el-80-de-las-ventas-actuales-son-por-nuestro-ecommerce",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/entrevista-a-aaron-bravo-dueno-de-nutrafit-el-80-de-las-ventas-actuales-son-por-nuestro-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tu-ruta-como-embajador-de-bsale-comienza-ahora",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/tu-ruta-como-embajador-de-bsale-comienza-ahora"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-asistio-a-la-feria-taconeras-total-look",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-asistio-a-la-feria-taconeras-total-look"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/primer-late-de-bsale-debuto-para-celebrar-su-aniversario-numero-14",
+   "detail": "Title de 80 caracteres: \"Primer Late de Bsale debutó para celebrar su Aniversario número 14 | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/primer-late-de-bsale-debuto-para-celebrar-su-aniversario-numero-14"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/desde-cuando-es-obligatorio-emitir-boletas-electronicas-en-chile",
+   "detail": "Title de 80 caracteres: \"¿Desde cuándo es obligatorio emitir Boletas Electrónicas en Chile? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/desde-cuando-es-obligatorio-emitir-boletas-electronicas-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/desde-cuando-es-obligatorio-emitir-boletas-electronicas-en-chile",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/desde-cuando-es-obligatorio-emitir-boletas-electronicas-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru",
+   "detail": "Title de 94 caracteres: \"1ra edición de la Feria Digital de Bsale conectó a emprendedores de Chile y Perú | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru"
+  },
+  {
+   "code": "h1_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru",
+   "detail": "Sin H1",
+   "id": "h1_missing|https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru",
+   "detail": "7 de 18 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/1ra-edicion-de-la-feria-digital-de-bsale-conecto-a-emprendedores-de-chile-y-peru"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-empresa-supletech",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-empresa-supletech"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-exito-de-nuestro-cliente-poeme-calzados",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-exito-de-nuestro-cliente-poeme-calzados"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-puedo-sacar-mejores-fotografias-de-mis-productos",
+   "detail": "Title de 69 caracteres: \"¿Cómo puedo sacar mejores fotografías de mis productos? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-puedo-sacar-mejores-fotografias-de-mis-productos"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-puedo-sacar-mejores-fotografias-de-mis-productos",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-puedo-sacar-mejores-fotografias-de-mis-productos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-los-emprendedores-detras-de-pan-mostacho",
+   "detail": "Title de 83 caracteres: \"¡Conoce el caso de éxito de los emprendedores detrás de Pan Mostacho! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-los-emprendedores-detras-de-pan-mostacho"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-los-emprendedores-detras-de-pan-mostacho",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-los-emprendedores-detras-de-pan-mostacho"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-fundadora-del-emprendimiento-carli-cosas",
+   "detail": "Title de 86 caracteres: \"¡Conoce el caso de éxito de la fundadora del emprendimiento Carli Cosas! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-fundadora-del-emprendimiento-carli-cosas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-fundadora-del-emprendimiento-carli-cosas",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-fundadora-del-emprendimiento-carli-cosas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-emprendedora-detras-de-pupilina-tienda",
+   "detail": "Title de 84 caracteres: \"¡Conoce el caso de éxito de la emprendedora detrás de Pupilina Tienda! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-emprendedora-detras-de-pupilina-tienda"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-emprendedora-detras-de-pupilina-tienda",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-caso-de-exito-de-la-emprendedora-detras-de-pupilina-tienda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-la-historia-de-exito-del-emprendimiento-goodmeal",
+   "detail": "Title de 71 caracteres: \"¡Conoce la historia de éxito del emprendimiento GoodMeal! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/conoce-la-historia-de-exito-del-emprendimiento-goodmeal"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-la-historia-de-exito-del-emprendimiento-goodmeal",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-la-historia-de-exito-del-emprendimiento-goodmeal"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-servicios-profesionales-estan-afectos-al-iva-conoce-mas-sobre-la-nueva-norma",
+   "detail": "Title de 96 caracteres: \"¿Qué servicios profesionales están afectos al IVA? Conoce más sobre la nueva norma | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/que-servicios-profesionales-estan-afectos-al-iva-conoce-mas-sobre-la-nueva-norma"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/historias-que-inspiran-arquicroquis-papeleria-creativa",
+   "detail": "Title de 70 caracteres: \"Historias que inspiran: Arquicroquis, papelería creativa | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/historias-que-inspiran-arquicroquis-papeleria-creativa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/historias-que-inspiran-arquicroquis-papeleria-creativa",
+   "detail": "3 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/historias-que-inspiran-arquicroquis-papeleria-creativa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/descubre-como-bsale-te-ayuda-a-ahorrar-en-tu-negocio",
+   "detail": "Title de 66 caracteres: \"Descubre cómo Bsale te ayuda a ahorrar en tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/descubre-como-bsale-te-ayuda-a-ahorrar-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/descubre-como-bsale-te-ayuda-a-ahorrar-en-tu-negocio",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/descubre-como-bsale-te-ayuda-a-ahorrar-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-una-cotizacion",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-hacer-una-cotizacion"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-o-shopify-donde-crear-mi-tienda-online",
+   "detail": "4 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-o-shopify-donde-crear-mi-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-software-para-cotizaciones-de-venta",
+   "detail": "Title de 74 caracteres: \"¿Cuáles son los mejores software para cotizaciones de venta? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/cuales-son-los-mejores-software-para-cotizaciones-de-venta"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cuales-son-los-mejores-software-para-cotizaciones-de-venta",
+   "detail": "7 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cuales-son-los-mejores-software-para-cotizaciones-de-venta"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-aprovechar-las-resenas-de-clientes-para-impulsar-tu-tienda-online",
+   "detail": "Title de 86 caracteres: \"¿Cómo aprovechar las reseñas de clientes para impulsar tu tienda online? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-aprovechar-las-resenas-de-clientes-para-impulsar-tu-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-aprovechar-las-resenas-de-clientes-para-impulsar-tu-tienda-online",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-aprovechar-las-resenas-de-clientes-para-impulsar-tu-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/cyberday-5-consejos-para-aumentar-tus-ventas",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/cyberday-5-consejos-para-aumentar-tus-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/estuvimos-presentes-en-la-expo-mascotas-y-animales-2023",
+   "detail": "Title de 69 caracteres: \"Estuvimos presentes en la Expo Mascotas y Animales 2023 | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/estuvimos-presentes-en-la-expo-mascotas-y-animales-2023"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/estuvimos-presentes-en-la-expo-mascotas-y-animales-2023",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/estuvimos-presentes-en-la-expo-mascotas-y-animales-2023"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-recuperar-los-carritos-abandonados-de-tu-tienda-en-linea",
+   "detail": "Title de 77 caracteres: \"¿Cómo recuperar los carritos abandonados de tu tienda en línea? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-recuperar-los-carritos-abandonados-de-tu-tienda-en-linea"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-recuperar-los-carritos-abandonados-de-tu-tienda-en-linea",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-recuperar-los-carritos-abandonados-de-tu-tienda-en-linea"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tips-para-mejorar-la-experiencia-de-usuario-en-tu-tienda-online",
+   "detail": "Title de 77 caracteres: \"Tips para mejorar la experiencia de usuario en tu tienda online | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/tips-para-mejorar-la-experiencia-de-usuario-en-tu-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tips-para-mejorar-la-experiencia-de-usuario-en-tu-tienda-online",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/tips-para-mejorar-la-experiencia-de-usuario-en-tu-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-usar-google-maps-para-atraer-clientes-a-tu-negocio",
+   "detail": "Title de 71 caracteres: \"¿Cómo usar Google Maps para atraer clientes a tu negocio? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-usar-google-maps-para-atraer-clientes-a-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-usar-google-maps-para-atraer-clientes-a-tu-negocio",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-usar-google-maps-para-atraer-clientes-a-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-un-buen-cierre-de-caja-para-evitar-perdidas-en-tu-empresa",
+   "detail": "Title de 84 caracteres: \"¿Cómo hacer un buen cierre de caja para evitar pérdidas en tu empresa? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-hacer-un-buen-cierre-de-caja-para-evitar-perdidas-en-tu-empresa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile",
+   "detail": "Title de 70 caracteres: \"Participamos en el 8º encuentro de MDA partners en Chile | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/participamos-en-el-8-encuentro-de-mda-partners-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/inventario-de-farmacias-todo-lo-que-necesitas-saber",
+   "detail": "Title de 66 caracteres: \"Inventario de farmacias: todo lo que necesitas saber | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/inventario-de-farmacias-todo-lo-que-necesitas-saber"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/inventario-de-farmacias-todo-lo-que-necesitas-saber",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/inventario-de-farmacias-todo-lo-que-necesitas-saber"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/rotacion-de-inventarios-que-es-y-como-afecta-a-tu-negocio",
+   "detail": "Title de 74 caracteres: \"Rotación de inventarios: ¿qué es y cómo afecta a tu negocio? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/rotacion-de-inventarios-que-es-y-como-afecta-a-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/rotacion-de-inventarios-que-es-y-como-afecta-a-tu-negocio",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/rotacion-de-inventarios-que-es-y-como-afecta-a-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/participa-por-un-ano-gratis-de-bsale",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/participa-por-un-ano-gratis-de-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/que-medios-de-pago-puedo-usar-en-mi-negocio",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/que-medios-de-pago-puedo-usar-en-mi-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-claves-para-potenciar-el-marketing-de-tu-emprendimiento",
+   "detail": "Title de 71 caracteres: \"5 claves para potenciar el marketing de tu emprendimiento | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/5-claves-para-potenciar-el-marketing-de-tu-emprendimiento"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-claves-para-potenciar-el-marketing-de-tu-emprendimiento",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/5-claves-para-potenciar-el-marketing-de-tu-emprendimiento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/claves-para-evitar-el-sobrestock-y-reducir-costos-en-tu-empresa",
+   "detail": "Title de 77 caracteres: \"Claves para evitar el sobrestock y reducir costos en tu empresa | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/claves-para-evitar-el-sobrestock-y-reducir-costos-en-tu-empresa"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/claves-para-evitar-el-sobrestock-y-reducir-costos-en-tu-empresa",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/claves-para-evitar-el-sobrestock-y-reducir-costos-en-tu-empresa"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/co-fundadora-de-bsale-participo-en-programa-para-emprendedores-en-standford",
+   "detail": "Title de 89 caracteres: \"Co-fundadora de Bsale participó en programa para emprendedores en Standford | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/co-fundadora-de-bsale-participo-en-programa-para-emprendedores-en-standford"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/co-fundadora-de-bsale-participo-en-programa-para-emprendedores-en-standford",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/co-fundadora-de-bsale-participo-en-programa-para-emprendedores-en-standford"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tips-para-potenciar-la-productividad-de-tu-equipo-de-ventas",
+   "detail": "Title de 73 caracteres: \"Tips para potenciar la productividad de tu equipo de ventas | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/tips-para-potenciar-la-productividad-de-tu-equipo-de-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/tips-para-potenciar-la-productividad-de-tu-equipo-de-ventas",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/tips-para-potenciar-la-productividad-de-tu-equipo-de-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-estrategias-para-aumentar-tus-ventas-en-fiestas-patrias",
+   "detail": "Title de 71 caracteres: \"5 estrategias para aumentar tus ventas en Fiestas Patrias | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/5-estrategias-para-aumentar-tus-ventas-en-fiestas-patrias"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/guia-de-despacho-que-es-y-como-crearla"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-compartio-con-expertos-de-e-commerce-en-el-11-encuentro-de-mda-partners",
+   "detail": "Title de 91 caracteres: \"Bsale compartió con expertos de e-commerce en el 11°encuentro de MDA partners | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-compartio-con-expertos-de-e-commerce-en-el-11-encuentro-de-mda-partners"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-compartio-con-expertos-de-e-commerce-en-el-11-encuentro-de-mda-partners",
+   "detail": "2 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-compartio-con-expertos-de-e-commerce-en-el-11-encuentro-de-mda-partners"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-enseno-a-emprendedores-a-crear-su-propia-tienda-online",
+   "detail": "Title de 74 caracteres: \"Bsale enseñó a emprendedores a crear su propia tienda online | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-enseno-a-emprendedores-a-crear-su-propia-tienda-online"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-enseno-a-emprendedores-a-crear-su-propia-tienda-online",
+   "detail": "2 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-enseno-a-emprendedores-a-crear-su-propia-tienda-online"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-premio-y-asesoro-a-los-emprendedores-en-el-etm-day",
+   "detail": "Title de 70 caracteres: \"Bsale premió y asesoró a los emprendedores en el ETM Day | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-premio-y-asesoro-a-los-emprendedores-en-el-etm-day"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-premio-y-asesoro-a-los-emprendedores-en-el-etm-day",
+   "detail": "1 de 13 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-premio-y-asesoro-a-los-emprendedores-en-el-etm-day"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-conoce-como-gestionar-las-finanzas-de-tu-negocio",
+   "detail": "Title de 71 caracteres: \"Webinar: conoce cómo gestionar las finanzas de tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/webinar-conoce-como-gestionar-las-finanzas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-conoce-como-gestionar-las-finanzas-de-tu-negocio",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/webinar-conoce-como-gestionar-las-finanzas-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-prepara-tu-negocio-para-fechas-especiales",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/webinar-prepara-tu-negocio-para-fechas-especiales"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-una-tienda-en-linea-desde-cero",
+   "detail": "2 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-crear-una-tienda-en-linea-desde-cero"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/estado-de-flujo-de-efectivo-como-te-ayuda-a-evitar-la-falta-de-liquidez-en-tu-negocio",
+   "detail": "Title de 102 caracteres: \"Estado de flujo de efectivo: ¿cómo te ayuda a evitar la falta de liquidez en tu negocio? | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/estado-de-flujo-de-efectivo-como-te-ayuda-a-evitar-la-falta-de-liquidez-en-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/estado-de-flujo-de-efectivo-como-te-ayuda-a-evitar-la-falta-de-liquidez-en-tu-negocio",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/estado-de-flujo-de-efectivo-como-te-ayuda-a-evitar-la-falta-de-liquidez-en-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-y-bci-pagos-se-unen-para-ayudar-a-los-emprendedores-a-potenciar-sus-ventas",
+   "detail": "Title de 94 caracteres: \"Bsale y BCI Pagos se unen para ayudar a los emprendedores a potenciar sus ventas | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-y-bci-pagos-se-unen-para-ayudar-a-los-emprendedores-a-potenciar-sus-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-y-bci-pagos-se-unen-para-ayudar-a-los-emprendedores-a-potenciar-sus-ventas",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-y-bci-pagos-se-unen-para-ayudar-a-los-emprendedores-a-potenciar-sus-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/conoce-el-programa-de-referidos-de-bsale",
+   "detail": "2 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/conoce-el-programa-de-referidos-de-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/quieres-generar-ingresos-extras-conoce-el-programa-de-embajadores-bsale",
+   "detail": "Title de 87 caracteres: \"¿Quieres generar ingresos extras? Conoce el programa de embajadores Bsale | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/quieres-generar-ingresos-extras-conoce-el-programa-de-embajadores-bsale"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/quieres-generar-ingresos-extras-conoce-el-programa-de-embajadores-bsale",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/quieres-generar-ingresos-extras-conoce-el-programa-de-embajadores-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/de-emprender-en-casa-a-abrir-tiendas-en-dos-ciudades-conoce-la-historia-de-mi-placard",
+   "detail": "Title de 100 caracteres: \"De emprender en casa a abrir tiendas en dos ciudades: conoce la historia de Mi Placard | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/de-emprender-en-casa-a-abrir-tiendas-en-dos-ciudades-conoce-la-historia-de-mi-placard"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/de-emprender-en-casa-a-abrir-tiendas-en-dos-ciudades-conoce-la-historia-de-mi-placard",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/de-emprender-en-casa-a-abrir-tiendas-en-dos-ciudades-conoce-la-historia-de-mi-placard"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-frases-memorables-de-la-entrevista-de-elvira-montero-con-javier-yranzo",
+   "detail": "Title de 86 caracteres: \"5 frases memorables de la entrevista de Elvira Montero con Javier Yranzo | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/5-frases-memorables-de-la-entrevista-de-elvira-montero-con-javier-yranzo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/5-frases-memorables-de-la-entrevista-de-elvira-montero-con-javier-yranzo",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/5-frases-memorables-de-la-entrevista-de-elvira-montero-con-javier-yranzo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-aumenta-tus-ventas-en-el-cyber-sin-perder-el-control-de-tu-inventario",
+   "detail": "Title de 93 caracteres: \"[Webinar] Aumenta tus ventas en el Cyber sin perder el control de tu inventario | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/webinar-aumenta-tus-ventas-en-el-cyber-sin-perder-el-control-de-tu-inventario"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-aumenta-tus-ventas-en-el-cyber-sin-perder-el-control-de-tu-inventario",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/webinar-aumenta-tus-ventas-en-el-cyber-sin-perder-el-control-de-tu-inventario"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-te-ayuda-a-impulsar-las-ventas-de-tu-e-commerce",
+   "detail": "Title de 67 caracteres: \"Bsale te ayuda a impulsar las ventas de tu e-commerce | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-te-ayuda-a-impulsar-las-ventas-de-tu-e-commerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-te-ayuda-a-impulsar-las-ventas-de-tu-e-commerce",
+   "detail": "4 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-te-ayuda-a-impulsar-las-ventas-de-tu-e-commerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio",
+   "detail": "Title de 69 caracteres: \"[Webinar] Conoce cómo agilizar los cobros de tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/webinar-conoce-como-agilizar-los-cobros-de-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/transbank-elimino-las-boletas-electronicas-para-compras-con-efectivo",
+   "detail": "Title de 82 caracteres: \"Transbank eliminó las boletas electrónicas para compras con efectivo | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/transbank-elimino-las-boletas-electronicas-para-compras-con-efectivo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/transbank-elimino-las-boletas-electronicas-para-compras-con-efectivo",
+   "detail": "2 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/transbank-elimino-las-boletas-electronicas-para-compras-con-efectivo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/4-lecciones-de-marketing-para-emprendedores-de-javier-yranzo",
+   "detail": "Title de 74 caracteres: \"4 lecciones de marketing para emprendedores de Javier Yranzo | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/4-lecciones-de-marketing-para-emprendedores-de-javier-yranzo"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/4-lecciones-de-marketing-para-emprendedores-de-javier-yranzo",
+   "detail": "1 de 9 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/4-lecciones-de-marketing-para-emprendedores-de-javier-yranzo"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ya-es-oficial-desde-ahora-puedes-vender-con-bsale-desde-tu-celular-con-boleta-electronica",
+   "detail": "Title de 106 caracteres: \"Ya es oficial: ¡Desde ahora puedes vender con Bsale desde tu celular con boleta electrónica! | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/ya-es-oficial-desde-ahora-puedes-vender-con-bsale-desde-tu-celular-con-boleta-electronica"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ya-es-oficial-desde-ahora-puedes-vender-con-bsale-desde-tu-celular-con-boleta-electronica",
+   "detail": "2 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/ya-es-oficial-desde-ahora-puedes-vender-con-bsale-desde-tu-celular-con-boleta-electronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ei-summit-2024-consejos-y-estrategias-de-fidelizacion-de-clientes-en-el-e-commerce",
+   "detail": "Title de 97 caracteres: \"EI Summit 2024: consejos y estrategias de fidelización de clientes en el e-commerce | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/ei-summit-2024-consejos-y-estrategias-de-fidelizacion-de-clientes-en-el-e-commerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ei-summit-2024-consejos-y-estrategias-de-fidelizacion-de-clientes-en-el-e-commerce",
+   "detail": "2 de 14 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/ei-summit-2024-consejos-y-estrategias-de-fidelizacion-de-clientes-en-el-e-commerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/vendes-en-redes-sociales-conoce-la-nueva-normativa-sii-que-podria-afectar-tu-negocio",
+   "detail": "Title de 100 caracteres: \"¿Vendes en redes sociales? Conoce la nueva normativa SII que podría afectar tu negocio | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/vendes-en-redes-sociales-conoce-la-nueva-normativa-sii-que-podria-afectar-tu-negocio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ferias-en-chile-2025-fechas-de-expos-y-eventos-para-emprendedores",
+   "detail": "Title de 80 caracteres: \"Ferias en Chile 2025: fechas de expos y eventos para emprendedores | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/ferias-en-chile-2025-fechas-de-expos-y-eventos-para-emprendedores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/ferias-en-chile-2025-fechas-de-expos-y-eventos-para-emprendedores",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/ferias-en-chile-2025-fechas-de-expos-y-eventos-para-emprendedores"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-una-lista-de-correo-electronico-estrategias-para-2025",
+   "detail": "Title de 79 caracteres: \"Cómo crear una lista de correo electrónico: Estrategias para 2025 | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-crear-una-lista-de-correo-electronico-estrategias-para-2025"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-crear-una-lista-de-correo-electronico-estrategias-para-2025",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-crear-una-lista-de-correo-electronico-estrategias-para-2025"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/consejos-para-gestionar-el-inventario-de-una-chocolateria",
+   "detail": "Title de 71 caracteres: \"Consejos para gestionar el inventario de una chocolatería | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/consejos-para-gestionar-el-inventario-de-una-chocolateria"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/consejos-para-gestionar-el-inventario-de-una-chocolateria",
+   "detail": "1 de 12 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/consejos-para-gestionar-el-inventario-de-una-chocolateria"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/expo-mascotas-2025-conoce-las-oportunidades-de-crecer-en-este-rubro",
+   "detail": "Title de 82 caracteres: \"Expo Mascotas 2025: conoce las oportunidades de crecer en este rubro | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/expo-mascotas-2025-conoce-las-oportunidades-de-crecer-en-este-rubro"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/expo-mascotas-2025-conoce-las-oportunidades-de-crecer-en-este-rubro",
+   "detail": "1 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/expo-mascotas-2025-conoce-las-oportunidades-de-crecer-en-este-rubro"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/gustavo-montero-estuvo-presente-en-el-peru-business-fest",
+   "detail": "Title de 70 caracteres: \"Gustavo Montero estuvo presente en el Perú Business Fest | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/gustavo-montero-estuvo-presente-en-el-peru-business-fest"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/gustavo-montero-estuvo-presente-en-el-peru-business-fest",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/gustavo-montero-estuvo-presente-en-el-peru-business-fest"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-conecto-con-mas-de-400-marcas-en-el-seller-day-de-falabella",
+   "detail": "Title de 79 caracteres: \"Bsale conectó con más de 400 marcas en el Seller Day de Falabella | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-conecto-con-mas-de-400-marcas-en-el-seller-day-de-falabella"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-conecto-con-mas-de-400-marcas-en-el-seller-day-de-falabella",
+   "detail": "1 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/bsale-conecto-con-mas-de-400-marcas-en-el-seller-day-de-falabella"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/aprende-a-vender-como-un-experto-e-impulsa-tu-exito",
+   "detail": "2 de 11 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/aprende-a-vender-como-un-experto-e-impulsa-tu-exito"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/operacion-renta-2026-como-ordenar-una-pyme-comercial",
+   "detail": "Title de 67 caracteres: \"Operación Renta 2026: cómo ordenar una pyme comercial | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/operacion-renta-2026-como-ordenar-una-pyme-comercial"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-en-ecommerce-day-chile-2026-ventas-logistica-e-integracion",
+   "detail": "Title de 80 caracteres: \"Bsale en eCommerce Day Chile 2026: ventas, logística e integración | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-en-ecommerce-day-chile-2026-ventas-logistica-e-integracion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-llevar-tu-inventario-sin-excel-y-sin-perder-ventas",
+   "detail": "Title de 69 caracteres: \"Cómo llevar tu inventario sin Excel y sin perder ventas | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-llevar-tu-inventario-sin-excel-y-sin-perder-ventas"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-llevar-tu-inventario-sin-excel-y-sin-perder-ventas",
+   "detail": "4 de 16 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/article/como-llevar-tu-inventario-sin-excel-y-sin-perder-ventas"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento",
+   "detail": "Title de 74 caracteres: \"Nota de crédito y nota de débito: cuándo usar cada documento | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/inventario-para-campanas-cyber-y-promociones-de-invierno",
+   "detail": "Title de 70 caracteres: \"Inventario para campañas cyber y promociones de invierno | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/inventario-para-campanas-cyber-y-promociones-de-invierno"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/punto-de-venta-e-inventario-el-reto-del-sector-pet-en-chile",
+   "detail": "Title de 74 caracteres: \"Punto de venta e inventario: el reto del sector pet en Chile | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/punto-de-venta-e-inventario-el-reto-del-sector-pet-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/lector-de-codigo-de-barras-como-usarlo-en-tu-tienda",
+   "detail": "Title de 66 caracteres: \"Lector de código de barras: cómo usarlo en tu tienda | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/lector-de-codigo-de-barras-como-usarlo-en-tu-tienda"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-abrir-una-botilleria-en-chile-requisitos-y-pasos",
+   "detail": "Title de 68 caracteres: \"Cómo abrir una botillería en Chile: requisitos y pasos | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-abrir-una-botilleria-en-chile-requisitos-y-pasos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/espacio-food-service-2026-tecnologia-para-negocios-de-alimentos",
+   "detail": "Title de 80 caracteres: \"Espacio Food & Service 2026: tecnología para negocios de alimentos | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/espacio-food-service-2026-tecnologia-para-negocios-de-alimentos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-y-ficvaldivia-2026-alianza-con-el-comercio-local",
+   "detail": "Title de 69 caracteres: \"Bsale y FICValdivia 2026: alianza con el comercio local | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-y-ficvaldivia-2026-alianza-con-el-comercio-local"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-administrar-una-peluqueria-8-consejos-practicos",
+   "detail": "Title de 67 caracteres: \"Cómo administrar una peluquería: 8 consejos prácticos | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-administrar-una-peluqueria-8-consejos-practicos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/bsale-update-2026-nuevas-funcionalidades-y-mejoras-de-bsale",
+   "detail": "Title de 74 caracteres: \"Bsale Update 2026: nuevas funcionalidades y mejoras de Bsale | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/bsale-update-2026-nuevas-funcionalidades-y-mejoras-de-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-importar-productos-a-chile-para-vender-guia-paso-a-paso",
+   "detail": "Title de 75 caracteres: \"Cómo importar productos a Chile para vender: guía paso a paso | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-importar-productos-a-chile-para-vender-guia-paso-a-paso"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-hacer-crecer-un-emprendimiento-7-consejos-clave",
+   "detail": "Title de 67 caracteres: \"Cómo hacer crecer un emprendimiento: 7 consejos clave | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-hacer-crecer-un-emprendimiento-7-consejos-clave"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra",
+   "detail": "Title de 73 caracteres: \"12 emprendimientos de fin de semana para ganar dinero extra | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-iniciar-un-negocio-de-celulares-y-accesorios-en-chile",
+   "detail": "Title de 72 caracteres: \"Cómo iniciar un negocio de celulares y accesorios en Chile | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-iniciar-un-negocio-de-celulares-y-accesorios-en-chile"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/inventario-de-ferreteria-como-organizar-miles-de-productos",
+   "detail": "Title de 73 caracteres: \"Inventario de ferretería: cómo organizar miles de productos | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/inventario-de-ferreteria-como-organizar-miles-de-productos"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-elegir-la-ubicacion-de-un-negocio-7-factores-clave",
+   "detail": "Title de 70 caracteres: \"Cómo elegir la ubicación de un negocio: 7 factores clave | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/como-elegir-la-ubicacion-de-un-negocio-7-factores-clave"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/inventario-multisucursal-5-casos-para-vender-sin-errores",
+   "detail": "Title de 71 caracteres: \"Inventario multisucursal: 5 casos para vender sin errores | Bsale Chile\"",
+   "id": "title_length|https://www.bsale.cl/article/inventario-multisucursal-5-casos-para-vender-sin-errores"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/capacitacion-adicional",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/product/capacitacion-adicional"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/certificado-digital",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/product/certificado-digital"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/bodega-adicional",
+   "detail": "Title de 24 caracteres: \"Bodega Adicional | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/bodega-adicional"
+  },
+  {
+   "code": "description_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/enrolamiento-factura-de-exportacion",
+   "detail": "Description de 43 caracteres",
+   "id": "description_length|https://www.bsale.cl/product/enrolamiento-factura-de-exportacion"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/plan-basico",
+   "detail": "Title de 19 caracteres: \"Plan Básico | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/plan-basico"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/plan-estandar",
+   "detail": "Title de 21 caracteres: \"Plan Estándar | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/plan-estandar"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/plan-ecommerce",
+   "detail": "Title de 22 caracteres: \"Plan Ecommerce | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/plan-ecommerce"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/cambio-plantilla-ecommerce",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/product/cambio-plantilla-ecommerce"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/modulo-ecommerce",
+   "detail": "Title de 24 caracteres: \"Módulo ecommerce | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/modulo-ecommerce"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/product/activacion-plan-concentrador-bolsa-dte",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/product/activacion-plan-concentrador-bolsa-dte"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/plan-full",
+   "detail": "Title de 17 caracteres: \"Plan Full | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/plan-full"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/product/plan-api-concentrador-por-rut",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/product/plan-api-concentrador-por-rut"
+  },
+  {
+   "code": "description_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/enrolamiento-factura-electronica",
+   "detail": "Description de 68 caracteres",
+   "id": "description_length|https://www.bsale.cl/product/enrolamiento-factura-electronica"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/dns-adicional",
+   "detail": "Title de 21 caracteres: \"DNS Adicional | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/dns-adicional"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/product/dns-adicional",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/product/dns-adicional"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/product/bcase-professional",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/product/bcase-professional"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/imagestion-basic",
+   "detail": "Title de 24 caracteres: \"Imagestion Basic | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/imagestion-basic"
+  },
+  {
+   "code": "description_missing",
+   "severity": "media",
+   "url": "https://www.bsale.cl/product/imagestion-unlimited",
+   "detail": "Sin meta description",
+   "id": "description_missing|https://www.bsale.cl/product/imagestion-unlimited"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/dominio",
+   "detail": "Title de 15 caracteres: \"Dominio | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/dominio"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/cambio-de-rut",
+   "detail": "Title de 21 caracteres: \"Cambio de RUT | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/cambio-de-rut"
+  },
+  {
+   "code": "img_no_alt",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/integracion-bci-pagos",
+   "detail": "1 de 4 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.cl/product/integracion-bci-pagos"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/pack-de-10-rollos-termicos-de-80x80",
+   "detail": "Solo 236 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/pack-de-10-rollos-termicos-de-80x80"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/integracion-falabella-by-pivot",
+   "detail": "Solo 217 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/integracion-falabella-by-pivot"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/integracion-paris",
+   "detail": "Solo 213 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/integracion-paris"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/integracion-ripley",
+   "detail": "Solo 210 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/integracion-ripley"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/integracion-walmart",
+   "detail": "Solo 213 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/integracion-walmart"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/implementacion-inventario",
+   "detail": "Solo 232 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/implementacion-inventario"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/bolsa-de-3-000-mensajes-de-cobranza-por-whatsapp",
+   "detail": "Solo 201 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/bolsa-de-3-000-mensajes-de-cobranza-por-whatsapp"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/bolsa-de-1000-mensajes-de-cobranza-por-sms",
+   "detail": "Solo 190 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/bolsa-de-1000-mensajes-de-cobranza-por-sms"
+  },
+  {
+   "code": "thin_content",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/caja-bienvenida-bsale",
+   "detail": "Solo 203 palabras en el HTML inicial",
+   "id": "thin_content|https://www.bsale.cl/product/caja-bienvenida-bsale"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/plan-digital",
+   "detail": "Title de 20 caracteres: \"Plan Digital | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/plan-digital"
+  },
+  {
+   "code": "title_length",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/product/catalogo-digital",
+   "detail": "Title de 24 caracteres: \"Catálogo digital | Bsale\"",
+   "id": "title_length|https://www.bsale.cl/product/catalogo-digital"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "Title repetido en 2 URLs (\"Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale\"): https://www.bsale.cl/sheet/controldeinventario-b",
+   "id": "title_duplicate|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "title_duplicate",
+   "severity": "media",
+   "url": "https://www.bsale.cl/collection/servicios-adicionales-canales",
+   "detail": "Title repetido en 26 URLs (\"Precios - Pagos mensuales o anuales | Bsale\"): https://www.bsale.cl/collection/servicios-adicionales, https://www.bsale.cl/collection/servicios-relacionados, https://www.bsale.cl/collection/planes-bsale…",
+   "id": "title_duplicate|https://www.bsale.cl/collection/servicios-adicionales-canales"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/facturaelectronica",
+   "detail": "Description repetido en 2 URLs (\"Sistema de venta con reportes y factura electrónica. Incluye informes \"): https://www.bsale.cl/sheet/boletaelectronica",
+   "id": "description_duplicate|https://www.bsale.cl/sheet/facturaelectronica"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/sheet/sistemadeinventario",
+   "detail": "Description repetido en 2 URLs (\"Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con \"): https://www.bsale.cl/sheet/controldeinventario-b",
+   "id": "description_duplicate|https://www.bsale.cl/sheet/sistemadeinventario"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/collection/servicios-adicionales-canales",
+   "detail": "Description repetido en 26 URLs (\"Elige el plan que mejor se acomode a las necesidades de tu negocio. Co\"): https://www.bsale.cl/collection/servicios-adicionales, https://www.bsale.cl/collection/servicios-relacionados, https://www.bsale.cl/collection/planes-bsale…",
+   "id": "description_duplicate|https://www.bsale.cl/collection/servicios-adicionales-canales"
+  },
+  {
+   "code": "description_duplicate",
+   "severity": "baja",
+   "url": "https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular",
+   "detail": "Description repetido en 2 URLs (\"En una tienda online, la imagen juega un papel fundamental para motiva\"): https://www.bsale.cl/article/trucos-para-fotografiar-tus-productos-desde-casa",
+   "id": "description_duplicate|https://www.bsale.cl/article/como-sacar-fotos-de-productos-para-tu-tienda-online-con-tu-celular"
+  },
+  {
+   "code": "hreflang_target_error",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/boletaelectronica",
+   "detail": "hreflang es-pe → https://www.bsale.com.pe/sheet/boletaelectronica responde 404",
+   "id": "hreflang_target_error|https://www.bsale.cl/sheet/boletaelectronica"
+  },
+  {
+   "code": "hreflang_not_reciprocal",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/tiendaonline-b",
+   "detail": "https://www.bsale.com.pe/sheet/tiendaonline-b (es-pe) no enlaza de vuelta con hreflang",
+   "id": "hreflang_not_reciprocal|https://www.bsale.cl/sheet/tiendaonline-b"
+  },
+  {
+   "code": "key_not_in_sitemap",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/precios",
+   "detail": "Página clave no está en el sitemap",
+   "id": "key_not_in_sitemap|https://www.bsale.cl/sheet/precios"
+  },
+  {
+   "code": "cwv_inp",
+   "severity": "media",
+   "url": "https://www.bsale.cl/sheet/precios",
+   "detail": "INP p75 (usuarios reales, mobile) = 205 ms → Necesita mejora",
+   "id": "cwv_inp|https://www.bsale.cl/sheet/precios"
+  }
+ ]
+}
