@@ -4,6 +4,10 @@ on:
   schedule:
     # Lunes 10:17 UTC (≈ 07:17 Chile, 05:17 Perú, 04:17 México)
     - cron: '17 10 * * 1'
+    # Respaldo: GitHub puede atrasar u omitir ejecuciones programadas.
+    # Si ya hay monitoreo de esta semana, estas no hacen nada.
+    - cron: '43 15 * * 1'
+    - cron: '13 12 * * 2'
   workflow_dispatch: {}
 
 permissions:
@@ -20,23 +24,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - name: ¿Ya hay monitoreo de esta semana?
+        id: guard
+        run: |
+          lunes=$(date -u -d "$(date -u +%F) -$(( $(date -u +%u) - 1 )) days" +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && ls data | awk -v m="$lunes" '$0>=m{f=1} END{exit !f}'; then
+            echo "Ya existe un monitoreo desde el lunes $lunes; se omite esta ejecución de respaldo."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.guard.outputs.skip != 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Ejecutar monitoreo
+      - if: steps.guard.outputs.skip != 'true'
+        name: Ejecutar monitoreo
         env:
           PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: node src/run.mjs
 
-      - name: Datos para el dashboard
+      - if: steps.guard.outputs.skip != 'true'
+        name: Datos para el dashboard
         run: node src/dashboard-data.mjs
 
-      - name: Resumen en la ejecución
+      - if: steps.guard.outputs.skip != 'true'
+        name: Resumen en la ejecución
         run: cat reports/latest.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Guardar resultados en el repo
+      - if: steps.guard.outputs.skip != 'true'
+        name: Guardar resultados en el repo
         run: |
           git config user.name "monitoreo-bot"
           git config user.email "monitoreo-bot@users.noreply.github.com"
