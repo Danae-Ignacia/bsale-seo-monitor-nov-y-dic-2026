@@ -1,10 +1,10 @@
-# Monitoreo SEO/GEO Bsale — 2026-12-11
+# Monitoreo SEO/GEO Bsale — 2026-12-15
 
 | Sitio | URLs | 🔴 Alta | 🟠 Media | ⚪ Baja | Nuevos vs anterior |
 |---|---|---|---|---|---|
-| Bsale Chile | 271 | 5 | 24 | 295 | 7 |
-| Bsale Perú | 270 | 5 | 17 | 310 | 36 |
-| Bsale México | 294 | 1 | 51 | 380 | 0 |
+| Bsale Chile | 272 | 5 | 24 | 295 | 0 |
+| Bsale Perú | 270 | 5 | 14 | 310 | 1 |
+| Bsale México | 296 | 1 | 52 | 381 | 2 |
 
 > Datos medidos automáticamente. Las causas y prioridades deben validarse antes de actuar.
 
@@ -12,105 +12,95 @@
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 271 | 272 | 270 | 2 | 0 | 57 | 300 ms | 5 | 24 | 295 |
+| 272 | 273 | 271 | 2 | 0 | 58 | 298 ms | 5 | 24 | 295 |
 
-### Cambios desde 2026-12-07
+### Cambios desde 2026-12-11
 
-- URLs en sitemap: 269 → 271
-- Problemas nuevos: **7** · Resueltos: **0**
-
-**Nuevos**
-
-- 🔴 Página noindex dentro del sitemap: `/sheet/controldeinventario-b` — Página con noindex publicada en el sitemap
-- 🔴 Página noindex dentro del sitemap: `/sheet/login-pruebas` — Página con noindex publicada en el sitemap
-- 🔴 Página noindex dentro del sitemap: `/sheet/sistemadeventa-b` — Página con noindex publicada en el sitemap
-- 🟠 Sin meta description: `/sheet/login-pruebas` — Sin meta description
-- 🟠 hreflang no recíproco: `/sheet/tiendaonline-b` — https://www.bsale.com.pe/sheet/tiendaonline-b (es-pe) no enlaza de vuelta con hreflang
-- 🟠 INP fuera de umbral (usuarios reales): `/sheet/precios` — INP p75 (usuarios reales, mobile) = 205 ms → Necesita mejora
-- ⚪ Title muy corto o muy largo: `/article/inventario-multisucursal-5-casos-para-vender-sin-errores` — Title de 71 caracteres: "Inventario multisucursal: 5 casos para vender sin errores | Bsale Chile"
+- URLs en sitemap: 271 → 272
+- Problemas nuevos: **0** · Resueltos: **0**
 
 ### Search Console — últimos 28 días
 
-Propiedad `https://www.bsale.cl/` · 2026-11-11 a 2026-12-08, comparado con los 28 días anteriores.
+Propiedad `https://www.bsale.cl/` · 2026-11-15 a 2026-12-12, comparado con los 28 días anteriores.
 
 | Clics | Impresiones | CTR | Posición media |
 |---|---|---|---|
-| 33.104 (-10 %) | 297.959 (-7 %) | 11.11 % (antes 11.5 %) | 5.7 (empeoró 0.3) |
+| 33.026 (-9 %) | 298.173 (-8 %) | 11.08 % (antes 11.18 %) | 5.8 (empeoró 0.4) |
 
 **Consultas con más clics**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale | 24.607 | -2.353 | 44.986 | 54.7 % | 1.2 (antes 1.2) |
-| bsale chile | 1.682 | -467 | 3.372 | 49.88 % | 1.3 (antes 1.1) |
-| besale | 280 | -78 | 497 | 56.34 % | 1.3 (antes 1.5) |
-| b sale | 278 | -51 | 515 | 53.98 % | 1.3 (antes 1.4) |
-| basale | 178 | +20 | 377 | 47.21 % | 2.5 (antes 2.1) |
-| bsale.cl | 169 | -12 | 269 | 62.83 % | 1 (antes 1) |
-| bsale login | 137 | -123 | 28.782 | 0.48 % | 2.3 (antes 2.2) |
-| bsal | 97 | -4 | 233 | 41.63 % | 1.1 (antes 1.2) |
-| bsale app | 97 | -133 | 294 | 32.99 % | 1.5 (antes 1.6) |
-| bsales | 81 | -13 | 139 | 58.27 % | 1.5 (antes 1) |
+| bsale | 24.711 | -1.724 | 45.695 | 54.08 % | 1.2 (antes 1.2) |
+| bsale chile | 1.567 | -517 | 3.292 | 47.6 % | 1.3 (antes 1.1) |
+| besale | 284 | -60 | 502 | 56.57 % | 1.6 (antes 1.6) |
+| b sale | 275 | -64 | 510 | 53.92 % | 1.3 (antes 1.4) |
+| basale | 192 | +36 | 417 | 46.04 % | 2.9 (antes 1.9) |
+| bsale.cl | 166 | -16 | 271 | 61.25 % | 1 (antes 1) |
+| bsale login | 141 | -119 | 29.360 | 0.48 % | 2.2 (antes 2.2) |
+| bsal | 92 | -16 | 235 | 39.15 % | 1.1 (antes 1.2) |
+| bsales | 90 | +0 | 153 | 58.82 % | 1.5 (antes 1) |
+| bsle | 81 | -19 | 195 | 41.54 % | 1.1 (antes 1.2) |
 
 **Oportunidades: muchas impresiones en posiciones 4–15**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| mercado libre | 1 | +0 | 3.820 | 0.03 % | 7.4 (antes 6.8) |
-| orden de compra | 2 | -7 | 2.590 | 0.08 % | 7.6 (antes 6.8) |
-| pos | 1 | -1 | 1.879 | 0.05 % | 5.8 (antes 7.8) |
-| bs | 76 | +2 | 1.210 | 6.28 % | 4.5 (antes 4.1) |
-| bisel | 24 | +3 | 1.123 | 2.14 % | 4.7 (antes 4.5) |
-| punto de venta | 9 | -6 | 782 | 1.15 % | 12.6 (antes 11.3) |
-| chipax | 1 | +1 | 702 | 0.14 % | 8.2 |
-| sistema pos | 2 | +0 | 694 | 0.29 % | 7.5 (antes 8) |
-| punto de venta para negocio | 19 | +6 | 513 | 3.7 % | 7.5 (antes 6.7) |
-| software punto de venta | 8 | +3 | 441 | 1.81 % | 14.2 (antes 14.1) |
+| orden de compra | 1 | -9 | 2.185 | 0.05 % | 8 (antes 6.8) |
+| pos | 1 | -1 | 1.900 | 0.05 % | 5.8 (antes 7.4) |
+| kame one | 2 | +2 | 1.883 | 0.11 % | 4.4 |
+| bs | 72 | -6 | 1.180 | 6.1 % | 4.9 (antes 4.2) |
+| bisel | 23 | +0 | 1.072 | 2.15 % | 5.1 (antes 4.2) |
+| punto de venta | 10 | -3 | 741 | 1.35 % | 12 (antes 12.7) |
+| sistema pos | 1 | -2 | 687 | 0.15 % | 7.2 (antes 7.8) |
+| chipax | 1 | +1 | 561 | 0.18 % | 8.3 |
+| punto de venta para negocio | 17 | +3 | 495 | 3.43 % | 7.2 (antes 6.6) |
+| software punto de venta | 7 | +3 | 455 | 1.54 % | 14 (antes 14.5) |
 
 **Consultas que más clics perdieron**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale | 24.607 | -2.353 | 44.986 | 54.7 % | 1.2 (antes 1.2) |
-| bsale chile | 1.682 | -467 | 3.372 | 49.88 % | 1.3 (antes 1.1) |
-| bsale app | 97 | -133 | 294 | 32.99 % | 1.5 (antes 1.6) |
-| bsale login | 137 | -123 | 28.782 | 0.48 % | 2.3 (antes 2.2) |
-| besale | 280 | -78 | 497 | 56.34 % | 1.3 (antes 1.5) |
-| b sale | 278 | -51 | 515 | 53.98 % | 1.3 (antes 1.4) |
-| negocio | 22 | -39 | 2.834 | 0.78 % | 3.3 (antes 3.5) |
-| app.bsale | 14 | -26 | 102 | 13.73 % | 1.3 (antes 1.3) |
-| negocios rentables | 19 | -21 | 263 | 7.22 % | 2.5 (antes 1.8) |
-| que negocio es rentable en chile | 32 | -20 | 299 | 10.7 % | 1.6 (antes 1.3) |
+| bsale | 24.711 | -1.724 | 45.695 | 54.08 % | 1.2 (antes 1.2) |
+| bsale chile | 1.567 | -517 | 3.292 | 47.6 % | 1.3 (antes 1.1) |
+| bsale app | 77 | -129 | 266 | 28.95 % | 1.5 (antes 1.6) |
+| bsale login | 141 | -119 | 29.360 | 0.48 % | 2.2 (antes 2.2) |
+| b sale | 275 | -64 | 510 | 53.92 % | 1.3 (antes 1.4) |
+| besale | 284 | -60 | 502 | 56.57 % | 1.6 (antes 1.6) |
+| negocio | 19 | -39 | 2.688 | 0.71 % | 3.6 (antes 3.3) |
+| app.bsale | 13 | -27 | 109 | 11.93 % | 1.4 (antes 1.3) |
+| bsle | 81 | -19 | 195 | 41.54 % | 1.1 (antes 1.2) |
+| que negocio es rentable en chile | 32 | -18 | 296 | 10.81 % | 1.5 (antes 1.4) |
 
 **Páginas con más clics**
 
 | Página | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| / | 28.998 | -3.231 | 110.027 | 26.36 % | 3.6 (antes 2.9) |
-| /article/10-negocios-rentables-para-emprender-en-chile | 1.813 | -251 | 52.123 | 3.48 % | 4 (antes 4) |
-| /sheet/precios | 285 | -9 | 51.286 | 0.56 % | 1.2 (antes 1.2) |
-| /sheet/centro-ayuda | 179 | -25 | 46.436 | 0.39 % | 1.1 (antes 1.1) |
-| /article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra | 118 | +118 | 4.381 | 2.69 % | 5.2 |
-| /sheet/videos-tutoriales | 99 | +2 | 11.088 | 0.89 % | 3.2 (antes 3.1) |
-| /sheet/app-bsale | 79 | -33 | 65.794 | 0.12 % | 2.9 (antes 2.7) |
-| /sheet/login-full?request_cookie_policy=1 | 57 | -78 | 33.215 | 0.17 % | 3.2 (antes 2.9) |
-| /article/tipos-de-pago-online | 50 | -21 | 628 | 7.96 % | 9.8 (antes 8.5) |
-| /article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento | 43 | +2 | 7.958 | 0.54 % | 5.8 (antes 5.8) |
+| / | 28.981 | -2.639 | 112.339 | 25.8 % | 3.6 (antes 2.9) |
+| /article/10-negocios-rentables-para-emprender-en-chile | 1.757 | -305 | 51.013 | 3.44 % | 4 (antes 4) |
+| /sheet/precios | 265 | -46 | 51.568 | 0.51 % | 1.2 (antes 1.2) |
+| /sheet/centro-ayuda | 178 | -12 | 46.795 | 0.38 % | 1.1 (antes 1.1) |
+| /article/12-emprendimientos-de-fin-de-semana-para-ganar-dinero-extra | 130 | +124 | 4.947 | 2.63 % | 5.3 (antes 5.2) |
+| /sheet/videos-tutoriales | 102 | +10 | 10.765 | 0.95 % | 3.3 (antes 3) |
+| /sheet/app-bsale | 80 | -32 | 65.331 | 0.12 % | 2.8 (antes 2.8) |
+| /sheet/login-full?request_cookie_policy=1 | 58 | -83 | 34.322 | 0.17 % | 3.2 (antes 2.9) |
+| /article/tipos-de-pago-online | 55 | -13 | 601 | 9.15 % | 9.9 (antes 8.8) |
+| /article/nota-de-credito-y-nota-de-debito-cuando-usar-cada-documento | 41 | +1 | 7.481 | 0.55 % | 5.7 (antes 5.8) |
 
 **Páginas que más clics perdieron**
 
 | Página | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| / | 28.998 | -3.231 | 110.027 | 26.36 % | 3.6 (antes 2.9) |
-| /article/10-negocios-rentables-para-emprender-en-chile | 1.813 | -251 | 52.123 | 3.48 % | 4 (antes 4) |
-| /sheet/login-full?request_cookie_policy=1 | 57 | -78 | 33.215 | 0.17 % | 3.2 (antes 2.9) |
-| /sheet/integraciones | 23 | -40 | 778 | 2.96 % | 10.8 (antes 6.6) |
-| /sheet/plantillas-ecommerce | 26 | -35 | 177 | 14.69 % | 7.8 (antes 6.5) |
-| /sheet/app-bsale | 79 | -33 | 65.794 | 0.12 % | 2.9 (antes 2.7) |
-| /article/orden-de-compra-que-es-y-como-usarla | 34 | -28 | 6.088 | 0.56 % | 6.8 (antes 6.3) |
-| /sheet/centro-ayuda | 179 | -25 | 46.436 | 0.39 % | 1.1 (antes 1.1) |
-| /article/tipos-de-pago-online | 50 | -21 | 628 | 7.96 % | 9.8 (antes 8.5) |
-| /article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito | 33 | -20 | 9.119 | 0.36 % | 8.8 (antes 8.6) |
+| / | 28.981 | -2.639 | 112.339 | 25.8 % | 3.6 (antes 2.9) |
+| /article/10-negocios-rentables-para-emprender-en-chile | 1.757 | -305 | 51.013 | 3.44 % | 4 (antes 4) |
+| /sheet/login-full?request_cookie_policy=1 | 58 | -83 | 34.322 | 0.17 % | 3.2 (antes 2.9) |
+| /sheet/precios | 265 | -46 | 51.568 | 0.51 % | 1.2 (antes 1.2) |
+| /sheet/integraciones | 23 | -38 | 782 | 2.94 % | 11.3 (antes 7.5) |
+| /article/orden-de-compra-que-es-y-como-usarla | 28 | -34 | 5.406 | 0.52 % | 7 (antes 6.3) |
+| /sheet/app-bsale | 80 | -32 | 65.331 | 0.12 % | 2.8 (antes 2.8) |
+| /sheet/plantillas-ecommerce | 23 | -26 | 157 | 14.65 % | 7.7 (antes 6.4) |
+| /article/sistema-de-punto-de-venta-pos-que-es-y-como-implementarlo-con-exito | 32 | -20 | 9.385 | 0.34 % | 8.7 (antes 8.7) |
+| /article/como-hacer-una-cotizacion | 9 | -18 | 1.017 | 0.88 % | 6.5 (antes 6) |
 
 ### Rastreo para buscadores e IA
 
@@ -121,15 +111,15 @@ Propiedad `https://www.bsale.cl/` · 2026-11-11 a 2026-12-08, comparado con los 
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 1908 ms | 🟢 167 ms | 🟢 0.00 | 90 | — |
-| `/sheet/precios` | 🟢 2434 ms | 🟠 205 ms | 🟢 0.00 | 100 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 60 | — |
-| `/sheet/facturaelectronica` | — | — | — | 93 | — |
-| `/sheet/boletaelectronica` | — | — | — | 90 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 73 | — |
+| `/` | 🟢 1895 ms | 🟢 170 ms | 🟢 0.00 | 90 | — |
+| `/sheet/precios` | 🟢 2435 ms | 🟠 205 ms | 🟢 0.00 | 100 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 69 | — |
+| `/sheet/facturaelectronica` | — | — | — | 91 | — |
+| `/sheet/boletaelectronica` | — | — | — | 91 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 71 | — |
 | `/sheet/tiendaonline-b` | — | — | — | 90 | — |
 
-Origen completo (usuarios reales): LCP 🟠 2706 ms · INP 🟠 206 ms · CLS 🟢 0.00
+Origen completo (usuarios reales): LCP 🟠 2649 ms · INP 🟠 202 ms · CLS 🟢 0.00
 
 _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
@@ -263,7 +253,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/entrevista-a-juan-tocornal-dueno-de-las-mellizas-nuestras-ventas-online-se-triplicaron-el-ecommerce-de-bsale-paro-la-olla-aqui` — 1 de 12 imágenes sin atributo alt
 - `/article/obligatoriedad-de-la-boleta-electronica-por-que-emitirlas-con-bsale` — 1 de 14 imágenes sin atributo alt
 - `/article/que-es-el-reporte-consumo-de-folios-rcof` — 1 de 11 imágenes sin atributo alt
-- … y 108 más (ver data/2026-12-11/cl.json)
+- … y 108 más (ver data/2026-12-15/cl.json)
 
 </details>
 
@@ -294,7 +284,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/7-consejos-para-que-tu-ecommerce-venda-mas-en-los-cyber-days` — Title de 74 caracteres: "7 consejos para que tu ecommerce venda más en los cyber days | Bsale Chile"
 - `/article/que-es-el-ecommerce-beneficios-de-tener-una-tienda-en-linea` — Title de 75 caracteres: "¿Qué es el Ecommerce? Beneficios de tener una Tienda en Línea | Bsale Chile"
 - `/article/conoce-el-caso-de-exito-del-emprendimiento-duck-house` — Title de 69 caracteres: "¡Conoce el caso de éxito del emprendimiento Duck House! | Bsale Chile"
-- … y 103 más (ver data/2026-12-11/cl.json)
+- … y 103 más (ver data/2026-12-15/cl.json)
 
 </details>
 
@@ -361,133 +351,106 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 270 | 271 | 267 | 4 | 0 | 104 | 269 ms | 5 | 17 | 310 |
+| 270 | 271 | 267 | 4 | 0 | 105 | 266 ms | 5 | 14 | 310 |
 
-### Cambios desde 2026-12-07
+### Cambios desde 2026-12-11
 
-- URLs en sitemap: 240 → 270
-- Problemas nuevos: **36** · Resueltos: **53**
+- URLs en sitemap: 270 → 270
+- Problemas nuevos: **1** · Resueltos: **4**
 
 **Nuevos**
 
-- 🔴 Página noindex dentro del sitemap: `/sheet/tiendaonline-b` — Página con noindex publicada en el sitemap
-- 🟠 Sin H1: `/sheet/plan-basico` — Sin H1
-- 🟠 Sin H1: `/sheet/plan-omnicanal` — Sin H1
-- 🟠 Sin H1: `/sheet/podcast` — Sin H1
-- 🟠 Sin canonical: `/sheet/novedades` — Sin <link rel="canonical">
-- 🟠 Sin canonical: `/sheet/novedades-bsale` — Sin <link rel="canonical">
-- 🟠 Sin H1: `/sheet/novedades-bsale` — Sin H1
-- 🟠 Title duplicado: `/sheet/politica-privacidad` — Title repetido en 3 URLs ("Política de privacidad | Bsale"): https://www.bsale.com.pe/sheet/articulos, https://www.bsale.com.pe/article/los-terminos-y-condiciones
-- 🟠 Página clave fuera del sitemap: `/sheet/tiendaonline-b` — Página clave no está en el sitemap
-- ⚪ Poco texto en el HTML inicial: `/sheet/agenda-reunion` — Solo 129 palabras en el HTML inicial
-- ⚪ Title muy corto o muy largo: `/sheet/ebooks` — Title de 72 caracteres: "Ebooks - Descarga PDF gratuitos sobre emprendimiento y mucho más | Bsale"
-- ⚪ Description muy corta o muy larga: `/sheet/plan-basico` — Description de 185 caracteres
-- ⚪ Title muy corto o muy largo: `/sheet/prensa` — Title de 24 caracteres: "Prensa - Eventos | Bsale"
-- ⚪ Imágenes sin alt: `/sheet/servicios-adicionales` — 4 de 10 imágenes sin atributo alt
-- ⚪ Más de un H1: `/sheet/embajadores` — 3 H1: "Recomienda Bsale y gana ingresos extras", "Cómo Funciona", "Beneficios de ser Embajador"
-- … y 21 más
+- ⚪ Puntaje Lighthouse bajo: `/sheet/sistemadeinventario` — Lighthouse mobile: 49/100 (laboratorio, referencial)
 
 **Resueltos**
 
-- ✅ URL de prueba/interna en sitemap: `/sheet/login-pruebas`
-- ✅ Página clave sin datos estructurados: `/sheet/softwaredeventa`
-- ✅ Sin canonical: `/sheet/login-pruebas`
-- ✅ Sin H1: `/product/activacion-sucursal-adicional`
-- ✅ Sin H1: `/product/activacion-5000-sku-adicionales`
-- ✅ Sin H1: `/product/1000-cpe-adicionales`
-- ✅ Sin H1: `/product/activacion-almacen-adicional`
-- ✅ Sin H1: `/product/capacitacion-adicional`
-- ✅ Sin H1: `/product/activacion-ecommerce`
-- ✅ Sin H1: `/product/activacion-modulo-pos`
-- ✅ Sin H1: `/product/5-000-sku-adicionales`
-- ✅ Sin H1: `/product/almacen-adicional`
-- ✅ Sin H1: `/product/reactivacion-bsale`
-- ✅ Sin H1: `/product/sucursal-adicional`
-- ✅ Sin H1: `/product/activacion-mercado-libre`
-- … y 38 más
+- ✅ Sin canonical: `/sheet/novedades-bsale`
+- ✅ Sin H1: `/sheet/novedades-bsale`
+- ✅ INP fuera de umbral (usuarios reales): `/`
+- ✅ Title muy corto o muy largo: `/sheet/novedades-bsale`
 
 ### Search Console — últimos 28 días
 
-Propiedad `https://www.bsale.com.pe/` · 2026-11-11 a 2026-12-08, comparado con los 28 días anteriores.
+Propiedad `https://www.bsale.com.pe/` · 2026-11-15 a 2026-12-12, comparado con los 28 días anteriores.
 
 | Clics | Impresiones | CTR | Posición media |
 |---|---|---|---|
-| 10.728 (-9 %) | 235.026 (-5 %) | 4.56 % (antes 4.74 %) | 7.8 (empeoró 1.0) |
+| 10.455 (-10 %) | 231.504 (-7 %) | 4.52 % (antes 4.64 %) | 8 (empeoró 1.1) |
 
 **Consultas con más clics**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale | 7.451 | -490 | 16.536 | 45.06 % | 1.3 (antes 1.3) |
-| bsale peru | 565 | -262 | 1.558 | 36.26 % | 1.4 (antes 1.4) |
-| besale | 171 | -32 | 272 | 62.87 % | 1.2 (antes 1.1) |
-| bsale perú | 73 | -5 | 110 | 66.36 % | 4.7 (antes 1.1) |
-| basale | 68 | +10 | 106 | 64.15 % | 1.6 (antes 1.8) |
-| b sale | 61 | -2 | 177 | 34.46 % | 2.2 (antes 3.4) |
-| bsale app | 53 | -2 | 105 | 50.48 % | 1.1 (antes 1) |
-| be sale | 34 | +27 | 96 | 35.42 % | 1.7 (antes 3.8) |
-| betsale | 34 | +0 | 180 | 18.89 % | 1.9 (antes 2.1) |
-| bsale.com | 20 | +15 | 31 | 64.52 % | 2 (antes 3) |
+| bsale | 7.273 | -601 | 16.485 | 44.12 % | 1.3 (antes 1.3) |
+| bsale peru | 552 | -219 | 1.431 | 38.57 % | 1.3 (antes 1.6) |
+| besale | 180 | -1 | 279 | 64.52 % | 1.1 (antes 1.1) |
+| basale | 71 | +16 | 106 | 66.98 % | 1.6 (antes 1.1) |
+| bsale perú | 63 | -21 | 106 | 59.43 % | 4.9 (antes 1.1) |
+| b sale | 54 | -18 | 173 | 31.21 % | 2.3 (antes 3.4) |
+| bsale app | 52 | -4 | 106 | 49.06 % | 2 (antes 1) |
+| be sale | 43 | +36 | 112 | 38.39 % | 1.6 (antes 3.9) |
+| betsale | 32 | -3 | 166 | 19.28 % | 1.8 (antes 2.1) |
+| bsale.com | 20 | +13 | 29 | 68.97 % | 1.9 (antes 2.7) |
 
 **Oportunidades: muchas impresiones en posiciones 4–15**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| factura peruana | 1 | +1 | 11.205 | 0.01 % | 5.8 |
-| regimenes tributarios | 5 | +2 | 1.917 | 0.26 % | 4.6 (antes 5.9) |
-| nota de debito | 1 | -4 | 708 | 0.14 % | 4.9 (antes 3) |
-| bisel | 4 | -5 | 509 | 0.79 % | 6.4 (antes 7.3) |
-| negocios | 1 | +1 | 389 | 0.26 % | 5.1 |
-| sistema de ventas | 14 | +4 | 346 | 4.05 % | 5.3 (antes 6) |
-| boleta electronica | 0 | -1 | 264 | 0 % | 9.5 (antes 10.1) |
-| negocio | 2 | +2 | 203 | 0.99 % | 6.5 |
-| amaru superfoods | 0 | +0 | 201 | 0 % | 6.8 (antes 7.1) |
-| factura de contingencia | 1 | +0 | 164 | 0.61 % | 6.3 (antes 7.5) |
+| regimenes tributarios | 3 | -2 | 1.948 | 0.15 % | 4.6 (antes 5.9) |
+| nota de debito | 2 | -2 | 616 | 0.32 % | 5.3 (antes 3.3) |
+| negocios | 1 | +1 | 487 | 0.21 % | 5.1 |
+| bisel | 4 | -5 | 486 | 0.82 % | 6.5 (antes 7.2) |
+| negocio | 2 | +2 | 347 | 0.58 % | 7 |
+| sistema de ventas | 13 | +2 | 341 | 3.81 % | 4.4 (antes 6.4) |
+| que es una nota de debito | 3 | +0 | 247 | 1.21 % | 4.6 (antes 1.4) |
+| regimen tributario sunat | 1 | +1 | 185 | 0.54 % | 5.6 |
+| amaru superfoods | 0 | +0 | 183 | 0 % | 6.7 (antes 7) |
+| boleta electronica | 0 | -1 | 164 | 0 % | 9.4 (antes 10) |
 
 **Consultas que más clics perdieron**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale | 7.451 | -490 | 16.536 | 45.06 % | 1.3 (antes 1.3) |
-| bsale peru | 565 | -262 | 1.558 | 36.26 % | 1.4 (antes 1.4) |
-| bsale login | 15 | -48 | 9.932 | 0.15 % | 3.3 (antes 3.2) |
-| besale | 171 | -32 | 272 | 62.87 % | 1.2 (antes 1.1) |
-| planes bsale | 10 | -22 | 13 | 76.92 % | 1 (antes 1.3) |
-| basle | 10 | -13 | 31 | 32.26 % | 1.1 (antes 1.4) |
-| bsale sistema de ventas | 3 | -7 | 6 | 50 % | 1 (antes 1) |
+| bsale | 7.273 | -601 | 16.485 | 44.12 % | 1.3 (antes 1.3) |
+| bsale peru | 552 | -219 | 1.431 | 38.57 % | 1.3 (antes 1.6) |
+| bsale login | 17 | -45 | 10.306 | 0.16 % | 3.2 (antes 3.2) |
+| bsale perú | 63 | -21 | 106 | 59.43 % | 4.9 (antes 1.1) |
+| b sale | 54 | -18 | 173 | 31.21 % | 2.3 (antes 3.4) |
+| basle | 10 | -12 | 33 | 30.3 % | 1.1 (antes 1.4) |
+| planes bsale | 9 | -11 | 11 | 81.82 % | 1 (antes 1) |
+| bsale planes | 5 | -8 | 9 | 55.56 % | 1 (antes 1.7) |
+| vsale | 2 | -7 | 5 | 40 % | 1 (antes 1) |
 | bsale facturacion electronica | 0 | -7 | 4 | 0 % | 1.8 (antes 1.9) |
-| bsale planes | 6 | -6 | 11 | 54.55 % | 1 (antes 1.7) |
-| bsale login peru | 2 | -6 | 962 | 0.21 % | 2.3 (antes 2.9) |
 
 **Páginas con más clics**
 
 | Página | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| / | 8.975 | -899 | 40.426 | 22.2 % | 3.1 (antes 2.9) |
-| /article/10-negocios-rentables-para-emprender-en-peru | 655 | +159 | 32.846 | 1.99 % | 4.8 (antes 4.5) |
-| /sheet/precios | 173 | -20 | 19.160 | 0.9 % | 1.4 (antes 1.4) |
-| /article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno | 142 | -21 | 25.640 | 0.55 % | 4.5 (antes 4.5) |
-| /article/como-validar-y-consultar-comprobantes-electronicos | 79 | -14 | 2.221 | 3.56 % | 8.6 (antes 9.2) |
-| /sheet/centro-ayuda | 57 | +18 | 1.214 | 4.7 % | 3.2 (antes 3.2) |
-| /article/como-abrir-una-licoreria-en-peru-requisitos | 51 | -17 | 2.490 | 2.05 % | 3.9 (antes 3.8) |
-| /article/12-negocios-para-emprender-los-fines-de-semana-en-peru | 40 | +40 | 1.375 | 2.91 % | 4.3 |
-| /article/que-productos-vender-en-una-ferreteria | 34 | +5 | 36.499 | 0.09 % | 11.2 (antes 5.8) |
-| /sheet/plantillas-ecommerce | 28 | +28 | 80 | 35 % | 4.1 (antes 5.3) |
+| / | 8.762 | -973 | 40.384 | 21.7 % | 3.1 (antes 2.9) |
+| /article/10-negocios-rentables-para-emprender-en-peru | 633 | +99 | 32.705 | 1.94 % | 4.8 (antes 4.5) |
+| /sheet/precios | 162 | -19 | 18.843 | 0.86 % | 1.4 (antes 1.4) |
+| /article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno | 136 | -21 | 24.612 | 0.55 % | 4.5 (antes 4.5) |
+| /article/como-validar-y-consultar-comprobantes-electronicos | 80 | -6 | 2.405 | 3.33 % | 8.4 (antes 9.2) |
+| /sheet/centro-ayuda | 53 | +12 | 1.171 | 4.53 % | 3 (antes 3.4) |
+| /article/12-negocios-para-emprender-los-fines-de-semana-en-peru | 45 | +43 | 1.575 | 2.86 % | 4.4 (antes 3.8) |
+| /article/como-abrir-una-licoreria-en-peru-requisitos | 45 | -16 | 2.400 | 1.88 % | 4.1 (antes 3.8) |
+| /article/que-productos-vender-en-una-ferreteria | 31 | +2 | 38.330 | 0.08 % | 11.4 (antes 8.3) |
+| /sheet/plantillas-ecommerce | 29 | +27 | 76 | 38.16 % | 4 (antes 5.4) |
 
 **Páginas que más clics perdieron**
 
 | Página | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| / | 8.975 | -899 | 40.426 | 22.2 % | 3.1 (antes 2.9) |
-| /article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio | 0 | -32 | 30 | 0 % | 5.8 (antes 5.2) |
-| /article/que-es-una-nota-de-debito-y-en-que-casos-usarla | 15 | -27 | 3.234 | 0.46 % | 5.2 (antes 3.8) |
-| /article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno | 142 | -21 | 25.640 | 0.55 % | 4.5 (antes 4.5) |
-| /sheet/precios | 173 | -20 | 19.160 | 0.9 % | 1.4 (antes 1.4) |
-| /article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce | 1 | -20 | 545 | 0.18 % | 15.6 (antes 7.8) |
-| /article/como-abrir-una-licoreria-en-peru-requisitos | 51 | -17 | 2.490 | 2.05 % | 3.9 (antes 3.8) |
-| /article/aprende-a-vender-como-un-experto-con-estos-tips | 0 | -17 | 1.164 | 0 % | 10.7 (antes 8.4) |
-| /article/como-abrir-una-licoreria-en-peru-requisitos/ | 10 | -16 | 1.649 | 0.61 % | 4.5 (antes 4.1) |
-| /article/cuales-son-los-mejores-sistemas-de-facturacion-electronica | 4 | -15 | 711 | 0.56 % | 16.2 (antes 9.6) |
+| / | 8.762 | -973 | 40.384 | 21.7 % | 3.1 (antes 2.9) |
+| /article/10-ideas-de-halloween-para-atraer-clientes-a-tu-negocio | 0 | -26 | 30 | 0 % | 10.2 (antes 5.2) |
+| /article/que-es-una-nota-de-debito-y-en-que-casos-usarla | 14 | -23 | 2.881 | 0.49 % | 5.8 (antes 3.9) |
+| /article/ruc-10-vs-ruc-20-que-puede-emitir-cada-uno | 136 | -21 | 24.612 | 0.55 % | 4.5 (antes 4.5) |
+| /sheet/precios | 162 | -19 | 18.843 | 0.86 % | 1.4 (antes 1.4) |
+| /article/como-abrir-una-licoreria-en-peru-requisitos/ | 9 | -18 | 1.599 | 0.56 % | 4.7 (antes 4) |
+| /article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce | 1 | -17 | 541 | 0.18 % | 17.8 (antes 8.1) |
+| /article/aprende-a-vender-como-un-experto-con-estos-tips | 0 | -17 | 1.074 | 0 % | 10.7 (antes 8.7) |
+| /article/como-abrir-una-licoreria-en-peru-requisitos | 45 | -16 | 2.400 | 1.88 % | 4.1 (antes 3.8) |
+| /article/cuales-son-los-mejores-sistemas-de-facturacion-electronica | 2 | -16 | 592 | 0.34 % | 17.7 (antes 9.9) |
 
 ### Rastreo para buscadores e IA
 
@@ -498,15 +461,15 @@ Propiedad `https://www.bsale.com.pe/` · 2026-11-11 a 2026-12-08, comparado con 
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 1854 ms | 🟠 209 ms | 🟢 0.00 | 96 | — |
-| `/sheet/precios` | 🟢 1933 ms | — | 🟢 0.00 | 100 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 66 | — |
-| `/sheet/facturaelectronica` | — | — | — | 55 | — |
+| `/` | 🟢 1856 ms | 🟢 197 ms | 🟢 0.00 | 98 | — |
+| `/sheet/precios` | 🟢 1897 ms | — | 🟢 0.00 | 100 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 64 | — |
+| `/sheet/facturaelectronica` | — | — | — | 53 | — |
 | `/sheet/softwaredeventa` | — | — | — | 100 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 61 | — |
-| `/sheet/tiendaonline-b` | error: PSI 400: {   "error": {     "code": 400,     "message": "Lig | | | | |
+| `/sheet/sistemadeinventario` | — | — | — | 49 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 55 | — |
 
-Origen completo (usuarios reales): LCP 🟢 1961 ms · INP 🟠 205 ms · CLS 🟢 0.00
+Origen completo (usuarios reales): LCP 🟢 1964 ms · INP 🟢 195 ms · CLS 🟢 0.00
 
 _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
@@ -517,7 +480,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 | `/` | Sistema de punto de venta para pymes \| Bsale Perú | 820 | Organization, ContactPoint, WebSite, FAQPage, Question, Answer | es-cl, es-pe, es-mx, x-default |
 | `/sheet/precios` | Precios - Pagos mensuales o anuales \| Bsale | 1544 | Organization, ContactPoint, WebSite, FAQPage, Question, Answer | es-pe, es-cl, es-mx, x-default |
 | `/sheet/plan-punto-venta` | Plan Estándar Venta Directa \| Bsale | 855 | — | es-cl, es-pe |
-| `/sheet/facturaelectronica` | Emite Factura Electrónica - Sistema autorizado por SII \| Bsale | 647 | — | es-cl, es-pe |
+| `/sheet/facturaelectronica` | Emite Factura Electrónica - Sistema autorizado por Sunat \| Bsale | 647 | — | es-cl, es-pe |
 | `/sheet/softwaredeventa` | Sistema de ventas para pymes en Perú \| Bsale | 1337 | Organization, ContactPoint, WebSite, WebPage, SoftwareApplication, Offer, UnitPriceSpecification, BreadcrumbList, ListItem, FAQPage, Question, Answer | — |
 | `/sheet/sistemadeinventario` | Control de Inventario en Línea - Ahorra tiempo, modernízate \| Bsale | 637 | — | es-cl, es-pe |
 | `/sheet/tiendaonline-b` | Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet \| Bsale | 567 | — | — |
@@ -539,14 +502,13 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>🟠 <b>Sin H1</b> — 6</summary>
+<details><summary>🟠 <b>Sin H1</b> — 5</summary>
 
 - `/sheet/plan-punto-venta` — Sin H1
 - `/sheet/canales-venta` — Sin H1
 - `/sheet/plan-basico` — Sin H1
 - `/sheet/plan-omnicanal` — Sin H1
 - `/sheet/podcast` — Sin H1
-- `/sheet/novedades-bsale` — Sin H1
 
 </details>
 
@@ -567,22 +529,15 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>🟠 <b>Sin canonical</b> — 2</summary>
+<details><summary>🟠 <b>Sin canonical</b> — 1</summary>
 
 - `/sheet/novedades` — Sin <link rel="canonical">
-- `/sheet/novedades-bsale` — Sin <link rel="canonical">
 
 </details>
 
 <details><summary>🟠 <b>Página clave fuera del sitemap</b> — 1</summary>
 
 - `/sheet/tiendaonline-b` — Página clave no está en el sitemap
-
-</details>
-
-<details><summary>🟠 <b>INP fuera de umbral (usuarios reales)</b> — 1</summary>
-
-- `/` — INP p75 (usuarios reales, mobile) = 209 ms → Necesita mejora
 
 </details>
 
@@ -613,17 +568,16 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/5-claves-para-crear-tus-primeras-campanas-de-publicidad-en-internet` — 18 de 26 imágenes sin atributo alt
 - `/article/6-razones-por-las-que-vender-en-facebook-potencia-tu-ecommerce` — 10 de 18 imágenes sin atributo alt
 - `/article/entrevista-a-mateo-ruiz-de-somocurcio-cofundador-de-amaru-superfoods-bsale-fue-una-solucion-recontra-buena-y-rapida` — 5 de 13 imágenes sin atributo alt
-- … y 143 más (ver data/2026-12-11/pe.json)
+- … y 143 más (ver data/2026-12-15/pe.json)
 
 </details>
 
-<details><summary>⚪ <b>Title muy corto o muy largo</b> — 112</summary>
+<details><summary>⚪ <b>Title muy corto o muy largo</b> — 111</summary>
 
 - `/sheet/sistemadeinventario` — Title de 67 caracteres: "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale"
 - `/sheet/ebooks` — Title de 72 caracteres: "Ebooks - Descarga PDF gratuitos sobre emprendimiento y mucho más | Bsale"
 - `/sheet/prensa` — Title de 24 caracteres: "Prensa - Eventos | Bsale"
 - `/sheet/app-bsale` — Title de 67 caracteres: "App de Bsale: vende y revisa tu stock desde el celular | Bsale Perú"
-- `/sheet/novedades-bsale` — Title de 22 caracteres: "Novedades 2025 | Bsale"
 - `/article/todo-lo-que-debemos-saber-sobre-regimenes-tributarios-y-libros-contables-sunat` — Title de 93 caracteres: "Todo lo que debemos saber sobre Regímenes Tributarios y libros contables [Sunat] | Bsale Perú"
 - `/article/vitrinas-y-escaparates-5-consejos-para-atraer-mas-clientes` — Title de 72 caracteres: "Vitrinas y Escaparates: 5 Consejos Para Atraer Más Clientes | Bsale Perú"
 - `/article/las-5-mejores-plataformas-de-ecommerce-presentes-en-peru-ecommerce` — Title de 81 caracteres: "Las 5 Mejores Plataformas de Ecommerce Presentes en Perú [Ecommerce] | Bsale Perú"
@@ -644,7 +598,8 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/5-claves-para-empezar-a-vender-mediante-dropshipping-ventas` — Title de 74 caracteres: "5 Claves Para Empezar A Vender Mediante Dropshipping [ventas] | Bsale Perú"
 - `/article/bsale-como-ayuda-a-las-pymes-a-mejorar-la-gestion-de-sus-ventas-ventas` — Title de 88 caracteres: "Bsale: ¿Cómo Ayuda A Las Pymes A Mejorar La Gestión De Sus Ventas? [Ventas] | Bsale Perú"
 - `/article/las-6-redes-sociales-mas-usadas-en-un-negocio-redes-sociales` — Title de 75 caracteres: "Las 6 Redes Sociales Más Usadas En Un Negocio [redes sociales] | Bsale Perú"
-- … y 87 más (ver data/2026-12-11/pe.json)
+- `/article/10-consejos-para-aumentar-las-ventas-en-tu-tienda-online-ecommerce` — Title de 81 caracteres: "10 Consejos Para Aumentar Las Ventas En Tu Tienda Online [Ecommerce] | Bsale Perú"
+- … y 86 más (ver data/2026-12-15/pe.json)
 
 </details>
 
@@ -708,20 +663,27 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
+<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 1</summary>
+
+- `/sheet/sistemadeinventario` — Lighthouse mobile: 49/100 (laboratorio, referencial)
+
+</details>
+
 ## Bsale México — https://www.bsale.com.mx
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 294 | 294 | 294 | 0 | 0 | 119 | 302 ms | 1 | 51 | 380 |
+| 296 | 296 | 296 | 0 | 0 | 120 | 214 ms | 1 | 52 | 381 |
 
-### Cambios desde 2026-12-07
+### Cambios desde 2026-12-11
 
-- URLs en sitemap: 294 → 294
-- Problemas nuevos: **0** · Resueltos: **1**
+- URLs en sitemap: 294 → 296
+- Problemas nuevos: **2** · Resueltos: **0**
 
-**Resueltos**
+**Nuevos**
 
-- ✅ Puntaje Lighthouse bajo: `/sheet/plan-punto-venta`
+- 🟠 Sin H1: `/sheet/plan-basico` — Sin H1
+- ⚪ Description muy corta o muy larga: `/sheet/plan-basico` — Description de 185 caracteres
 
 ### Search Console — últimos 28 días
 
@@ -736,15 +698,15 @@ _No disponible: La cuenta de servicio no tiene acceso a bsale.com.mx en Search C
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 2020 ms | 🟢 150 ms | 🟢 0.03 | 63 | — |
-| `/sheet/precios` | — | — | — | 84 | — |
-| `/sheet/plan-punto-venta` | error: PSI 400: {   "error": {     "code": 400,     "message": "Lig | | | | |
-| `/sheet/facturaelectronica` | — | — | — | 40 | — |
-| `/sheet/softwaredeventa` | — | — | — | 76 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 89 | — |
-| `/sheet/tiendaonline-b` | — | — | — | 48 | — |
+| `/` | 🟢 2020 ms | 🟢 150 ms | 🟢 0.03 | 79 | — |
+| `/sheet/precios` | — | — | — | 89 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 51 | — |
+| `/sheet/facturaelectronica` | — | — | — | 32 | — |
+| `/sheet/softwaredeventa` | — | — | — | 57 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 72 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 32 | — |
 
-Origen completo (usuarios reales): LCP 🟢 2062 ms · INP 🟢 150 ms · CLS 🟢 0.00
+Origen completo (usuarios reales): LCP 🟢 2046 ms · INP 🟢 150 ms · CLS 🟢 0.00
 
 _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
@@ -752,8 +714,8 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | Página | Title | Palabras | Schema | hreflang |
 |---|---|---|---|---|
-| `/` | Sistema de Punto de venta y control de inventario \| Bsale México | 811 | Organization, ContactPoint, WebSite, ReadAction, FAQPage, Question, Answer | es-cl, es-pe, es-mx |
-| `/sheet/precios` | Precios y planes de Bsale México \| Desde $860 MXN al mes | 1461 | Organization, ContactPoint, WebSite, ReadAction, FAQPage, Question, Answer | es-mx, es-pe, es-cl, x-default |
+| `/` | Sistema de Punto de venta y control de inventario \| Bsale México | 810 | Organization, ContactPoint, WebSite, ReadAction, FAQPage, Question, Answer | es-cl, es-pe, es-mx |
+| `/sheet/precios` | Precios y planes de Bsale México \| Desde $397 MXN al mes | 1531 | Organization, ContactPoint, WebSite, ReadAction, FAQPage, Question, Answer | es-mx, es-pe, es-cl, x-default |
 | `/sheet/plan-punto-venta` | Plan Estándar Venta Directa \| Bsale | 1563 | — | es-cl, es-pe |
 | `/sheet/facturaelectronica` | Emite Factura Electrónica - Sistema autorizado por SII \| Bsale | 640 | — | es-cl, es-pe |
 | `/sheet/softwaredeventa` | Software de Venta para Pymes - Ahorra tiempo y modernízate \| Bsale | 652 | — | es-cl, es-pe |
@@ -830,13 +792,14 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>🟠 <b>Sin H1</b> — 7</summary>
+<details><summary>🟠 <b>Sin H1</b> — 8</summary>
 
 - `/sheet/plan-punto-venta` — Sin H1
 - `/sheet/sistemadeinventario` — Sin H1
 - `/sheet/boletaelectronica` — Sin H1
 - `/sheet/canales-venta` — Sin H1
 - `/sheet/lectordecodigo` — Sin H1
+- `/sheet/plan-basico` — Sin H1
 - `/sheet/vendeporinternet` — Sin H1
 - `/sheet/articulos` — Sin H1
 
@@ -869,7 +832,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 <details><summary>🟠 <b>Title duplicado</b> — 2</summary>
 
-- `/sheet/precios` — Title repetido en 14 URLs ("Precios y planes de Bsale México | Desde $860 MXN al mes"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…
+- `/sheet/precios` — Title repetido en 14 URLs ("Precios y planes de Bsale México | Desde $397 MXN al mes"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…
 - `/sheet/tiendaonline-b` — Title repetido en 2 URLs ("Crea Tu Tienda Ecommerce - Aumenta tus Ventas en Internet | Bsale"): https://www.bsale.com.mx/sheet/ecommerce-bsale
 
 </details>
@@ -907,7 +870,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/consejos-para-convertir-tu-negocio-en-un-exito-rotundo` — 3 de 10 imágenes sin atributo alt
 - `/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos` — 6 de 13 imágenes sin atributo alt
 - `/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso` — 4 de 11 imágenes sin atributo alt
-- … y 181 más (ver data/2026-12-11/mx.json)
+- … y 181 más (ver data/2026-12-15/mx.json)
 
 </details>
 
@@ -938,7 +901,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/top-ten-de-podcast-para-emprender-tu-propio-negocio` — Title de 66 caracteres: "Top ten de podcast para emprender tu propio negocio | Bsale Mexico"
 - `/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio` — Title de 71 caracteres: "Las mermas por robo o extravío pueden quebrar tu negocio | Bsale Mexico"
 - `/article/incentivos-para-los-empleados-forma-el-mejor-equipo` — Title de 67 caracteres: "Incentivos para los empleados, forma el mejor equipo | Bsale Mexico"
-- … y 116 más (ver data/2026-12-11/mx.json)
+- … y 116 más (ver data/2026-12-15/mx.json)
 
 </details>
 
@@ -968,7 +931,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 <details><summary>⚪ <b>Description duplicada</b> — 5</summary>
 
-- `/sheet/precios` — Description repetido en 14 URLs ("Compara los planes Básico, Estándar y Full de Bsale: desde $860 MXN al"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…
+- `/sheet/precios` — Description repetido en 14 URLs ("Planes de Bsale desde $397 MXN al mes con IVA incluido: punto de venta"): https://www.bsale.com.mx/collection/servicios-adicionales-canales, https://www.bsale.com.mx/collection/planes-bsale, https://www.bsale.com.mx/collection/servicios-adicionales…
 - `/sheet/tiendaonline-b` — Description repetido en 2 URLs ("Vende online con boleta electrónica y control de stock. Todo lo que ne"): https://www.bsale.com.mx/sheet/ecommerce-bsale
 - `/sheet/controldeinventario-b` — Description repetido en 2 URLs ("Ordena tu negocio y gestiónalo de manera eficiente y hazlo crecer con "): https://www.bsale.com.mx/sheet/puntodeventa-b
 - `/article/como-evitar-el-robo-hormiga-ejecutado-por-los-empleados` — Description repetido en 2 URLs ("El robo hormiga El robo hormiga, ejecutado por los empleados es una me"): https://www.bsale.com.mx/article/prueba-danae
@@ -978,8 +941,14 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 <details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 2</summary>
 
-- `/sheet/facturaelectronica` — Lighthouse mobile: 40/100 (laboratorio, referencial)
-- `/sheet/tiendaonline-b` — Lighthouse mobile: 48/100 (laboratorio, referencial)
+- `/sheet/facturaelectronica` — Lighthouse mobile: 32/100 (laboratorio, referencial)
+- `/sheet/tiendaonline-b` — Lighthouse mobile: 32/100 (laboratorio, referencial)
+
+</details>
+
+<details><summary>⚪ <b>Description muy corta o muy larga</b> — 1</summary>
+
+- `/sheet/plan-basico` — Description de 185 caracteres
 
 </details>
 
