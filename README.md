@@ -34,7 +34,7 @@ Resultados:
 
 ## Automatización (GitHub Actions)
 
-`.github/workflows/monitoreo-semanal.yml` corre los lunes y guarda los resultados en el repo. También se puede ejecutar a mano desde **Actions → Monitoreo SEO/GEO semanal → Run workflow**.
+`.github/workflows/monitoreo-semanal.yml` corre los domingos en la noche (con respaldos el lunes y el martes si GitHub lo atrasa u omite) y guarda los resultados en el repo. También se puede ejecutar a mano desde **Actions → Monitoreo SEO/GEO semanal → Run workflow**.
 
 ### API key de PageSpeed Insights
 

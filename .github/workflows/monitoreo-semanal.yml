@@ -2,12 +2,13 @@ name: Monitoreo SEO/GEO semanal
 
 on:
   schedule:
-    # Lunes 10:17 UTC (≈ 07:17 Chile, 05:17 Perú, 04:17 México)
-    - cron: '17 10 * * 1'
+    # Domingo 23:17 UTC (≈ 20:17 Chile, 18:17 Perú, 17:17 México):
+    # aunque GitHub lo atrase varias horas, queda listo el lunes temprano.
+    - cron: '17 23 * * 0'
     # Respaldo: GitHub puede atrasar u omitir ejecuciones programadas.
-    # Si ya hay monitoreo de esta semana, estas no hacen nada.
-    - cron: '43 15 * * 1'
-    - cron: '13 12 * * 2'
+    # Si ya hay monitoreo de esta semana (desde el domingo), estas no hacen nada.
+    - cron: '43 11 * * 1'
+    - cron: '13 13 * * 2'
   workflow_dispatch: {}
 
 permissions:
@@ -27,9 +28,9 @@ jobs:
       - name: ¿Ya hay monitoreo de esta semana?
         id: guard
         run: |
-          lunes=$(date -u -d "$(date -u +%F) -$(( $(date -u +%u) - 1 )) days" +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && ls data | awk -v m="$lunes" '$0>=m{f=1} END{exit !f}'; then
-            echo "Ya existe un monitoreo desde el lunes $lunes; se omite esta ejecución de respaldo."
+          domingo=$(date -u -d "$(date -u +%F) -$(( $(date -u +%u) % 7 )) days" +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && ls data | awk -v m="$domingo" '$0>=m{f=1} END{exit !f}'; then
+            echo "Ya existe un monitoreo desde el domingo $domingo; se omite esta ejecución de respaldo."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
