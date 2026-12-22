@@ -22,7 +22,7 @@ Un informe en español de máximo una página por sitio, con:
 4. **Mejoras confirmadas**: problemas resueltos.
 5. **Search Console**: cruza los problemas técnicos con el tráfico real. Prioriza las páginas que pierden clics o que tienen oportunidades (posiciones 4–15 con muchas impresiones) y que además tienen problemas técnicos.
 6. **Estacionalidad**: antes de concluir que algo mejoró o empeoró, compara con el mismo período del año anterior (tabla "Comparado con el año anterior" y "Clics por mes"). Si la caída frente a los 28 días anteriores es parecida a la del año pasado en las mismas fechas, es estacional y no un problema del sitio.
-6. **Patrones entre países**: el mismo problema en dos o tres sitios suele venir de un componente o plantilla compartida. Señálalo.
+7. **Patrones entre países**: el mismo problema en dos o tres sitios suele venir de un componente o plantilla compartida. Señálalo.
 
 ## Reglas
 
