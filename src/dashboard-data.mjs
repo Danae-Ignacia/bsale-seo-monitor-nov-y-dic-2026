@@ -57,6 +57,8 @@ const resumen = snaps.map((s) => {
     clics: null, clicsPrev: null, impresiones: null, impresionesPrev: null,
     ctr: null, ctrPrev: null, posicion: null, posicionPrev: null,
     clicsMarca: null, marcaAproximada: null,
+    clicsAA: null, impresionesAA: null, posicionAA: null, clicsMarcaAA: null,
+    clicsSemana: null, clicsSemanaAA: null,
   };
   if (gscOk(g)) {
     const t = g.totals;
@@ -70,6 +72,13 @@ const resumen = snaps.map((s) => {
       clicsMarca: t.brandClicks ?? brandFromTop,
       marcaAproximada: t.brandClicks == null,
     });
+    const y = g.yearAgo;
+    if (y && !y.skipped) {
+      Object.assign(row, {
+        clicsAA: y.clicks, impresionesAA: y.impressions, posicionAA: y.position, clicsMarcaAA: y.brandClicks,
+        clicsSemana: y.week.clicks, clicsSemanaAA: y.weekYearAgo.clicks,
+      });
+    }
   }
   return row;
 });
@@ -153,6 +162,14 @@ for (const d of days) {
   }
 }
 
+// ---------- mensual: clics por mes (16 meses de Search Console) del último monitoreo ----------
+const mensual = snaps.flatMap((s) =>
+  (s.gsc?.yearAgo?.monthly || []).map((m) => ({
+    site: s.site.id, mes: m.mes, anio: +m.mes.slice(0, 4), numMes: +m.mes.slice(5, 7),
+    clics: m.clicks, impresiones: m.impressions, posicion: m.position, completo: m.complete,
+  }))
+);
+
 const meta = (descripcion) => [
   { label: 'Qué es', value: descripcion },
   { label: 'Ejecución', value: latest },
@@ -161,12 +178,13 @@ const meta = (descripcion) => [
 ];
 
 const tables = {
-  resumen: [resumen, 'Una fila por país: auditoría técnica, Core Web Vitals del origen (CrUX) y Search Console de los últimos 28 días frente a los 28 anteriores.'],
+  resumen: [resumen, 'Una fila por país: auditoría técnica, Core Web Vitals del origen (CrUX) y Search Console de los últimos 28 días frente a los 28 anteriores y al mismo período del año anterior.'],
   problemas: [problemas, 'Cada problema detectado por la auditoría técnica, con su severidad.'],
   rendimiento: [rendimiento, 'PageSpeed Insights móvil de las páginas clave: Lighthouse (laboratorio) y usuarios reales (CrUX, si la página tiene tráfico suficiente).'],
   consultas: [consultas, 'Consultas de Search Console: top por clics, oportunidades (posición 4–15 con 100+ impresiones) y las que más clics perdieron.'],
   paginas: [paginas, 'Páginas de Search Console: top por clics y las que más clics perdieron.'],
   rastreo: [rastreo, 'Bots de buscadores e IA revisados en robots.txt, por país.'],
+  mensual: [mensual, 'Clics, impresiones y posición por mes de los últimos 16 meses, para comparar cada mes con el mismo del año anterior.'],
   historial: [historial, 'Resumen de cada ejecución guardada, para ver la tendencia semana a semana.'],
 };
 

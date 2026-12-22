@@ -74,6 +74,44 @@ function cwvCell(m, isCls) {
 const fmt = (n) => Math.round(n).toLocaleString('es-CL');
 const pct = (a, b) => (b ? `${a >= b ? '+' : ''}${Math.round(((a - b) / b) * 100)} %` : '—');
 
+// Comparativo con el año anterior: separa la estacionalidad (fiestas, vacaciones) de los cambios reales.
+function yoySection(y, t) {
+  if (!y) return [];
+  if (y.skipped) return [`_Comparativo con el año anterior no disponible: ${y.skipped}_`, ''];
+  const out = ['**Comparado con el año anterior** (mismos días de la semana, 364 días antes)', '',
+    '| Período | Clics | Clics año anterior | Variación | Impresiones vs año anterior | Posición (año anterior) |', '|---|---|---|---|---|---|',
+    `| 28 días (${y.period.startDate} a ${y.period.endDate} el año pasado) | ${fmt(t.clicks)} | ${fmt(y.clicks)} | ${pct(t.clicks, y.clicks)} | ${pct(t.impressions, y.impressions)} | ${t.position} (${y.position ?? '—'}) |`,
+    `| Última semana | ${fmt(y.week.clicks)} | ${fmt(y.weekYearAgo.clicks)} | ${pct(y.week.clicks, y.weekYearAgo.clicks)} | ${pct(y.week.impressions, y.weekYearAgo.impressions)} | ${y.week.position ?? '—'} (${y.weekYearAgo.position ?? '—'}) |`];
+  if (t.brandClicks != null && y.brandClicks) {
+    out.push(`| 28 días, solo marca (aprox.) | ${fmt(t.brandClicks)} | ${fmt(y.brandClicks)} | ${pct(t.brandClicks, y.brandClicks)} | | |`,
+      `| 28 días, sin marca (aprox.) | ${fmt(t.clicks - t.brandClicks)} | ${fmt(y.clicks - y.brandClicks)} | ${pct(t.clicks - t.brandClicks, y.clicks - y.brandClicks)} | | |`);
+  }
+  out.push('');
+  const months = y.monthly || [];
+  if (months.length) {
+    const byKey = new Map(months.map((m) => [m.mes, m]));
+    const recent = months.slice(-6);
+    out.push('**Clics por mes y mismo mes del año anterior**', '', '| Mes | Clics | Año anterior | Variación | Cambio vs mes previo |', '|---|---|---|---|---|');
+    for (const m of recent) {
+      const [yy, mm] = m.mes.split('-');
+      const ly = byKey.get(`${+yy - 1}-${mm}`);
+      const prevKey = mm === '01' ? `${+yy - 1}-12` : `${yy}-${String(+mm - 1).padStart(2, '0')}`;
+      const pm = byKey.get(prevKey);
+      out.push(`| ${m.mes}${m.complete ? '' : ' (parcial)'} | ${fmt(m.clicks)} | ${ly ? fmt(ly.clicks) : '—'} | ${ly && m.complete ? pct(m.clicks, ly.clicks) : '—'} | ${pm && m.complete ? pct(m.clicks, pm.clicks) : '—'} |`);
+    }
+    // Estacionalidad: cómo cambió el año pasado el mes actual frente al anterior
+    const cur = months[months.length - 1];
+    const [cy, cm] = cur.mes.split('-');
+    const lyCur = byKey.get(`${+cy - 1}-${cm}`);
+    const lyPrev = byKey.get(cm === '01' ? `${+cy - 2}-12` : `${+cy - 1}-${String(+cm - 1).padStart(2, '0')}`);
+    if (lyCur?.complete && lyPrev?.complete) {
+      out.push('', `Estacionalidad: el año pasado, ${lyCur.mes} tuvo ${pct(lyCur.clicks, lyPrev.clicks)} de clics frente a ${lyPrev.mes}.`);
+    }
+    out.push('');
+  }
+  return out;
+}
+
 function gscSection(g) {
   const out = ['### Search Console — últimos 28 días', ''];
   if (!g) return [];
@@ -85,6 +123,7 @@ function gscSection(g) {
     '| Clics | Impresiones | CTR | Posición media |', '|---|---|---|---|',
     `| ${fmt(t.clicks)} (${pct(t.clicks, t.clicksPrev)}) | ${fmt(t.impressions)} (${pct(t.impressions, t.impressionsPrev)}) | ${t.ctr} % (antes ${t.ctrPrev} %) | ${t.position} (${posDelta}) |`, ''
   );
+  out.push(...yoySection(g.yearAgo, t));
   const table = (title, rows, label, extra) => {
     if (!rows.length) return;
     out.push(`**${title}**`, '', `| ${label} | Clics | Δ clics | Impresiones | CTR | Posición |`, '|---|---|---|---|---|---|');

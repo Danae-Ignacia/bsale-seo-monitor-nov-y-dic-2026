@@ -52,7 +52,33 @@ function periods() {
   return {
     current: { startDate: day(start), endDate: day(end) },
     previous: { startDate: day(addDays(start, -28)), endDate: day(addDays(start, -1)) },
+    // Mismo período del año anterior: 364 días atrás, para comparar los mismos días de la semana.
+    yoy: { startDate: day(addDays(start, -364)), endDate: day(addDays(end, -364)) },
+    week: { startDate: day(addDays(end, -6)), endDate: day(end) },
+    weekYoy: { startDate: day(addDays(end, -370)), endDate: day(addDays(end, -364)) },
+    // Serie mensual: Search Console guarda unos 16 meses; se parte del primer mes completo disponible.
+    monthly: { startDate: day(new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth() - 15, 1))), endDate: day(end) },
   };
+}
+
+// Suma filas diarias por mes. La posición se pondera por impresiones.
+function byMonth(rows, endDate) {
+  const m = new Map();
+  for (const r of rows) {
+    const k = r.key.slice(0, 7);
+    const a = m.get(k) || { mes: k, clicks: 0, impressions: 0, posW: 0, days: 0 };
+    a.clicks += r.clicks; a.impressions += r.impressions; a.posW += r.position * r.impressions; a.days += 1;
+    m.set(k, a);
+  }
+  return [...m.values()].sort((a, b) => (a.mes < b.mes ? -1 : 1)).map((a) => {
+    const [y, mo] = a.mes.split('-').map(Number);
+    const daysInMonth = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+    return {
+      mes: a.mes, clicks: a.clicks, impressions: a.impressions,
+      position: a.impressions ? round(a.posW / a.impressions) : null,
+      days: a.days, complete: a.days >= daysInMonth && endDate >= `${a.mes}-${String(daysInMonth).padStart(2, '0')}`,
+    };
+  });
 }
 
 async function query(token, property, range, dimensions, rowLimit = 1000) {
@@ -119,7 +145,7 @@ export async function checkGsc(site, session) {
     return { skipped: `La cuenta de servicio no tiene acceso a ${bare} en Search Console (agrega ${session.email} como usuario de la propiedad)` };
   }
   try {
-    const { current, previous } = periods();
+    const { current, previous, yoy, week, weekYoy, monthly } = periods();
     const [totCur, totPrev, qCur, qPrev, pCur, pPrev] = await Promise.all([
       query(session.token, property, current, []),
       query(session.token, property, previous, []),
@@ -128,6 +154,29 @@ export async function checkGsc(site, session) {
       query(session.token, property, current, ['page']),
       query(session.token, property, previous, ['page']),
     ]);
+    // Comparativo con el año anterior (aparte: si falla, no bloquea el resto)
+    let yearAgo = null;
+    try {
+      const [tY, qY, wC, wY, daily] = await Promise.all([
+        query(session.token, property, yoy, []),
+        query(session.token, property, yoy, ['query']),
+        query(session.token, property, week, []),
+        query(session.token, property, weekYoy, []),
+        query(session.token, property, monthly, ['date'], 25000),
+      ]);
+      const ty = tY[0];
+      yearAgo = {
+        period: yoy,
+        clicks: ty?.clicks ?? 0, impressions: ty?.impressions ?? 0,
+        ctr: ty ? round(ty.ctr * 100, 2) : null, position: ty ? round(ty.position) : null,
+        brandClicks: qY.filter((q) => isBrand(q.key)).reduce((a, q) => a + q.clicks, 0),
+        week: { period: week, clicks: wC[0]?.clicks ?? 0, impressions: wC[0]?.impressions ?? 0, position: wC[0] ? round(wC[0].position) : null },
+        weekYearAgo: { period: weekYoy, clicks: wY[0]?.clicks ?? 0, impressions: wY[0]?.impressions ?? 0, position: wY[0] ? round(wY[0].position) : null },
+        monthly: byMonth(daily, current.endDate),
+      };
+    } catch (err) {
+      yearAgo = { skipped: err.message };
+    }
     const t = totCur[0] || { clicks: 0, impressions: 0, ctr: 0, position: 0 };
     const tp = totPrev[0] || { clicks: 0, impressions: 0, ctr: 0, position: 0 };
     const queries = withDelta(qCur, qPrev);
@@ -160,6 +209,7 @@ export async function checkGsc(site, session) {
         brandClicks: qCur.filter((q) => isBrand(q.key)).reduce((a, q) => a + q.clicks, 0),
         brandClicksPrev: qPrev.filter((q) => isBrand(q.key)).reduce((a, q) => a + q.clicks, 0),
       },
+      yearAgo,
       topQueries: queries.sort((a, b) => b.clicks - a.clicks).slice(0, 15),
       topPages: pages.sort((a, b) => b.clicks - a.clicks).slice(0, 15),
       opportunities,
