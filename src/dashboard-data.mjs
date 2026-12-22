@@ -134,6 +134,7 @@ const rastreo = snaps.flatMap((s) =>
 );
 
 // ---------- historial: una fila por ejecución y país ----------
+const avg = (xs) => { const v = xs.filter((x) => typeof x === 'number'); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
 const historial = [];
 for (const d of days) {
   for (const s of await load(d)) {
@@ -142,6 +143,12 @@ for (const d of days) {
       fecha: d, site: s.site.id,
       alta: s.summary.issuesBySeverity.alta, media: s.summary.issuesBySeverity.media, baja: s.summary.issuesBySeverity.baja,
       clics: t?.clicks ?? null, impresiones: t?.impressions ?? null, posicion: t?.position ?? null,
+      clicsMarca: t?.brandClicks ?? null,
+      clicsSinMarca: t && t.brandClicks != null ? t.clicks - t.brandClicks : null,
+      conJsonLd: s.summary.withJsonLd ?? null,
+      lighthouseProm: avg((s.psi || []).map((x) => x.score)),
+      lcpOrigenMs: (s.psi || []).find((x) => x.fieldOrigin?.LCP)?.fieldOrigin.LCP.p75 ?? null,
+      inpOrigenMs: (s.psi || []).find((x) => x.fieldOrigin?.INP)?.fieldOrigin.INP.p75 ?? null,
     });
   }
 }
