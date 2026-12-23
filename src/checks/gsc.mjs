@@ -81,12 +81,13 @@ function byMonth(rows, endDate) {
   });
 }
 
-async function query(token, property, range, dimensions, rowLimit = 1000) {
+async function query(token, property, range, dimensions, rowLimit = 1000, filter = null) {
   const data = await api(token, `/sites/${encodeURIComponent(property)}/searchAnalytics/query`, {
     ...range,
     dimensions,
     rowLimit,
     dataState: 'final',
+    ...(filter ? { dimensionFilterGroups: [{ filters: [filter] }] } : {}),
   });
   return (data.rows || []).map((r) => ({
     key: r.keys?.[0] ?? 'total',
@@ -146,23 +147,29 @@ export async function checkGsc(site, session) {
   }
   try {
     const { current, previous, yoy, week, weekYoy, monthly } = periods();
+    // Una propiedad de dominio incluye subdominios (login, ayuda, autofacturador...).
+    // Se filtra al sitio público para que los números sean comparables con las propiedades de prefijo.
+    const filter = property.startsWith('sc-domain:')
+      ? { dimension: 'page', operator: 'includingRegex', expression: '^' + site.origin.replace(/[.]/g, '\\.') + '/' }
+      : null;
+    const q = (range, dims, limit = 1000) => query(session.token, property, range, dims, limit, filter);
     const [totCur, totPrev, qCur, qPrev, pCur, pPrev] = await Promise.all([
-      query(session.token, property, current, []),
-      query(session.token, property, previous, []),
-      query(session.token, property, current, ['query']),
-      query(session.token, property, previous, ['query']),
-      query(session.token, property, current, ['page']),
-      query(session.token, property, previous, ['page']),
+      q(current, []),
+      q(previous, []),
+      q(current, ['query']),
+      q(previous, ['query']),
+      q(current, ['page']),
+      q(previous, ['page']),
     ]);
     // Comparativo con el año anterior (aparte: si falla, no bloquea el resto)
     let yearAgo = null;
     try {
       const [tY, qY, wC, wY, daily] = await Promise.all([
-        query(session.token, property, yoy, []),
-        query(session.token, property, yoy, ['query']),
-        query(session.token, property, week, []),
-        query(session.token, property, weekYoy, []),
-        query(session.token, property, monthly, ['date'], 25000),
+        q(yoy, []),
+        q(yoy, ['query']),
+        q(week, []),
+        q(weekYoy, []),
+        q(monthly, ['date'], 25000),
       ]);
       const ty = tY[0];
       yearAgo = {
@@ -200,6 +207,7 @@ export async function checkGsc(site, session) {
 
     return {
       property,
+      filteredTo: filter ? site.origin : null,
       period: current,
       previousPeriod: previous,
       totals: {

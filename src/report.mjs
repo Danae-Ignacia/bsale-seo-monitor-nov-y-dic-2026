@@ -119,7 +119,7 @@ function gscSection(g) {
   const t = g.totals;
   const posDelta = t.positionPrev ? (t.position <= t.positionPrev ? `mejoró ${Math.abs(t.position - t.positionPrev).toFixed(1)}` : `empeoró ${(t.position - t.positionPrev).toFixed(1)}`) : '—';
   out.push(
-    `Propiedad \`${g.property}\` · ${g.period.startDate} a ${g.period.endDate}, comparado con los 28 días anteriores.`, '',
+    `Propiedad \`${g.property}\`${g.filteredTo ? ` (solo páginas de ${g.filteredTo}; sin login, ayuda ni otros subdominios)` : ''} · ${g.period.startDate} a ${g.period.endDate}, comparado con los 28 días anteriores.`, '',
     '| Clics | Impresiones | CTR | Posición media |', '|---|---|---|---|',
     `| ${fmt(t.clicks)} (${pct(t.clicks, t.clicksPrev)}) | ${fmt(t.impressions)} (${pct(t.impressions, t.impressionsPrev)}) | ${t.ctr} % (antes ${t.ctrPrev} %) | ${t.position} (${posDelta}) |`, ''
   );
