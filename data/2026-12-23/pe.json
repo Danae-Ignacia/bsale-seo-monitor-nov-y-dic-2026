@@ -12,7 +12,7 @@
   "errors4xx5xx": 4,
   "redirects": 0,
   "withJsonLd": 106,
-  "avgResponseMs": 313,
+  "avgResponseMs": 258,
   "issuesBySeverity": {
    "alta": 5,
    "media": 14,
@@ -89,9 +89,9 @@
   {
    "url": "https://www.bsale.com.pe/",
    "strategy": "mobile",
-   "score": 96,
+   "score": 98,
    "lab": {
-    "LCP": 2790.505030157361,
+    "LCP": 2404.0038360632616,
     "CLS": 0.002883513593306616,
     "TBT": 0
    },
@@ -130,11 +130,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/precios",
    "strategy": "mobile",
-   "score": 99,
+   "score": 100,
    "lab": {
-    "LCP": 1004.0052012260057,
-    "CLS": 0.0009356067616077412,
-    "TBT": 98
+    "LCP": 944.5052016658361,
+    "CLS": 0.002413649720381543,
+    "TBT": 12.999999999999943
    },
    "fieldPage": {
     "category": "AVERAGE",
@@ -167,11 +167,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 68,
+   "score": 82,
    "lab": {
-    "LCP": 4058.8281828547388,
-    "CLS": 0.318950380775898,
-    "TBT": 100
+    "LCP": 4235.495439160859,
+    "CLS": 0.06019276058778681,
+    "TBT": 76
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -194,11 +194,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 53,
+   "score": 66,
    "lab": {
-    "LCP": 10958.69240573508,
-    "CLS": 0.04545468553543275,
-    "TBT": 451
+    "LCP": 4581.254662692911,
+    "CLS": 0.05852729526566853,
+    "TBT": 234
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -223,7 +223,7 @@
    "strategy": "mobile",
    "score": 100,
    "lab": {
-    "LCP": 933.0043979400547,
+    "LCP": 925.0029215511295,
     "CLS": 0.06031412334975902,
     "TBT": 0
    },
@@ -248,11 +248,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 58,
+   "score": 70,
    "lab": {
-    "LCP": 12074.288301733272,
-    "CLS": 0.10734710598398878,
-    "TBT": 150.5
+    "LCP": 4507.042256578325,
+    "CLS": 0.04346524858916492,
+    "TBT": 149.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -275,11 +275,11 @@
   {
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 40,
+   "score": 39,
    "lab": {
-    "LCP": 11325.449479159464,
-    "CLS": 0.3356269465469069,
-    "TBT": 264.5
+    "LCP": 11478.368249164609,
+    "CLS": 0.073084272321691,
+    "TBT": 930
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -302,6 +302,7 @@
  ],
  "gsc": {
   "property": "https://www.bsale.com.pe/",
+  "filteredTo": null,
   "period": {
    "startDate": "2026-11-23",
    "endDate": "2026-12-20"
@@ -3491,7 +3492,7 @@
    "code": "lab_score_low",
    "severity": "baja",
    "url": "https://www.bsale.com.pe/sheet/tiendaonline-b",
-   "detail": "Lighthouse mobile: 40/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 39/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.pe/sheet/tiendaonline-b"
   }
  ]

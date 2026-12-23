@@ -10,13 +10,13 @@
   "audited": 297,
   "ok200": 297,
   "errors4xx5xx": 0,
-  "redirects": 2,
+  "redirects": 0,
   "withJsonLd": 123,
-  "avgResponseMs": 343,
+  "avgResponseMs": 297,
   "issuesBySeverity": {
    "alta": 1,
-   "media": 57,
-   "baja": 356
+   "media": 51,
+   "baja": 352
   }
  },
  "robots": {
@@ -89,9 +89,9 @@
   {
    "url": "https://www.bsale.com.mx/",
    "strategy": "mobile",
-   "score": 91,
+   "score": 90,
    "lab": {
-    "LCP": 3457.5437170219375,
+    "LCP": 3605.531105797161,
     "CLS": 0.001998082502448545,
     "TBT": 0
    },
@@ -130,11 +130,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/precios",
    "strategy": "mobile",
-   "score": 91,
+   "score": 92,
    "lab": {
-    "LCP": 949.0033424087682,
+    "LCP": 947.004000543594,
     "CLS": 0.003296615387623289,
-    "TBT": 366.0000000000001
+    "TBT": 360.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -157,11 +157,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 55,
+   "score": 66,
    "lab": {
-    "LCP": 8102.689241906204,
-    "CLS": 0.1366346668597055,
-    "TBT": 486
+    "LCP": 4803.213440940915,
+    "CLS": 0.04733601361133145,
+    "TBT": 396.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -184,11 +184,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 40,
+   "score": 56,
    "lab": {
-    "LCP": 4282.860661266348,
-    "CLS": 0.1303323701810769,
-    "TBT": 2576.5000000000055
+    "LCP": 5108.66717191675,
+    "CLS": 0.06621701289181477,
+    "TBT": 542.5
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -211,11 +211,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/softwaredeventa",
    "strategy": "mobile",
-   "score": 67,
+   "score": 58,
    "lab": {
-    "LCP": 2261.8746353195393,
+    "LCP": 2259.176943749853,
     "CLS": 0.07321576307433852,
-    "TBT": 728.5
+    "TBT": 1766.5000000000018
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -238,11 +238,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 75,
+   "score": 87,
    "lab": {
-    "LCP": 3722.9275947369924,
-    "CLS": 0.1019285819240272,
-    "TBT": 376.0000000000009
+    "LCP": 2559.900478182841,
+    "CLS": 0,
+    "TBT": 331.4999999999991
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -265,11 +265,11 @@
   {
    "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
    "strategy": "mobile",
-   "score": 33,
+   "score": 43,
    "lab": {
-    "LCP": 6503.015513965422,
-    "CLS": 0.09719663130823963,
-    "TBT": 2977
+    "LCP": 5558.014426469446,
+    "CLS": 0.05102394847998535,
+    "TBT": 1455
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -292,6 +292,7 @@
  ],
  "gsc": {
   "property": "sc-domain:bsale.com.mx",
+  "filteredTo": "https://www.bsale.com.mx",
   "period": {
    "startDate": "2026-11-23",
    "endDate": "2026-12-20"
@@ -301,171 +302,171 @@
    "endDate": "2026-11-22"
   },
   "totals": {
-   "clicks": 4640,
-   "impressions": 257109,
-   "ctr": 1.8,
-   "position": 8.4,
-   "clicksPrev": 5288,
-   "impressionsPrev": 319742,
-   "ctrPrev": 1.65,
-   "positionPrev": 7.6,
-   "brandClicks": 2574,
-   "brandClicksPrev": 2450
+   "clicks": 2450,
+   "impressions": 153015,
+   "ctr": 1.6,
+   "position": 9.7,
+   "clicksPrev": 3277,
+   "impressionsPrev": 230600,
+   "ctrPrev": 1.42,
+   "positionPrev": 8,
+   "brandClicks": 1131,
+   "brandClicksPrev": 1159
   },
   "yearAgo": {
    "period": {
     "startDate": "2025-11-24",
     "endDate": "2025-12-21"
    },
-   "clicks": 5591,
-   "impressions": 299105,
-   "ctr": 1.87,
-   "position": 7.4,
-   "brandClicks": 1899,
+   "clicks": 1598,
+   "impressions": 163381,
+   "ctr": 0.98,
+   "position": 7.9,
+   "brandClicks": 797,
    "week": {
     "period": {
      "startDate": "2026-12-14",
      "endDate": "2026-12-20"
     },
-    "clicks": 1053,
-    "impressions": 57329,
-    "position": 8.4
+    "clicks": 541,
+    "impressions": 32971,
+    "position": 9.8
    },
    "weekYearAgo": {
     "period": {
      "startDate": "2025-12-15",
      "endDate": "2025-12-21"
     },
-    "clicks": 1323,
-    "impressions": 73770,
-    "position": 7.6
+    "clicks": 371,
+    "impressions": 38189,
+    "position": 8.3
    },
    "monthly": [
     {
      "mes": "2025-09",
-     "clicks": 7469,
-     "impressions": 336005,
-     "position": 10.6,
+     "clicks": 2813,
+     "impressions": 197810,
+     "position": 13.9,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2025-10",
-     "clicks": 7762,
-     "impressions": 331389,
-     "position": 6.8,
+     "clicks": 2885,
+     "impressions": 179654,
+     "position": 7.1,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2025-11",
-     "clicks": 6055,
-     "impressions": 289293,
-     "position": 7,
+     "clicks": 1992,
+     "impressions": 162121,
+     "position": 7.3,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2025-12",
-     "clicks": 5673,
-     "impressions": 316885,
-     "position": 7.5,
+     "clicks": 1559,
+     "impressions": 170647,
+     "position": 8.2,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-01",
-     "clicks": 3289,
-     "impressions": 286357,
-     "position": 8.5,
+     "clicks": 1843,
+     "impressions": 212788,
+     "position": 8,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-02",
-     "clicks": 3716,
-     "impressions": 276824,
-     "position": 7.3,
+     "clicks": 2239,
+     "impressions": 218859,
+     "position": 6.9,
      "days": 28,
      "complete": true
     },
     {
      "mes": "2026-03",
-     "clicks": 4222,
-     "impressions": 279400,
-     "position": 7,
+     "clicks": 2136,
+     "impressions": 192196,
+     "position": 6.6,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-04",
-     "clicks": 4801,
-     "impressions": 286690,
-     "position": 6.9,
+     "clicks": 1975,
+     "impressions": 163988,
+     "position": 7.1,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2026-05",
-     "clicks": 4689,
-     "impressions": 278058,
-     "position": 7.6,
+     "clicks": 2012,
+     "impressions": 149045,
+     "position": 8.5,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-06",
-     "clicks": 4648,
-     "impressions": 267270,
-     "position": 7.7,
+     "clicks": 1794,
+     "impressions": 128657,
+     "position": 9,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2026-07",
-     "clicks": 4707,
-     "impressions": 250855,
-     "position": 8.4,
+     "clicks": 1824,
+     "impressions": 121119,
+     "position": 10.2,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-08",
-     "clicks": 4680,
-     "impressions": 289764,
-     "position": 8.4,
+     "clicks": 2311,
+     "impressions": 165940,
+     "position": 9.6,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-09",
-     "clicks": 5837,
-     "impressions": 291020,
-     "position": 7.7,
+     "clicks": 3766,
+     "impressions": 177751,
+     "position": 8.2,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2026-10",
-     "clicks": 5918,
-     "impressions": 348184,
-     "position": 7.6,
+     "clicks": 3796,
+     "impressions": 241703,
+     "position": 7.9,
      "days": 31,
      "complete": true
     },
     {
      "mes": "2026-11",
-     "clicks": 5413,
-     "impressions": 303195,
-     "position": 7.8,
+     "clicks": 3254,
+     "impressions": 204085,
+     "position": 8.4,
      "days": 30,
      "complete": true
     },
     {
      "mes": "2026-12",
-     "clicks": 3175,
-     "impressions": 171607,
-     "position": 8.6,
+     "clicks": 1662,
+     "impressions": 104282,
+     "position": 10,
      "days": 20,
      "complete": false
     }
@@ -473,31 +474,22 @@
   },
   "topQueries": [
    {
-    "key": "bsale login",
-    "clicks": 1142,
-    "impressions": 16922,
-    "ctr": 6.75,
-    "position": 6.4,
-    "clicksPrev": 986,
-    "positionPrev": 6.6
-   },
-   {
     "key": "bsale",
-    "clicks": 995,
-    "impressions": 2414,
-    "ctr": 41.22,
-    "position": 3.5,
-    "clicksPrev": 940,
-    "positionPrev": 3.9
+    "clicks": 822,
+    "impressions": 8116,
+    "ctr": 10.13,
+    "position": 1.6,
+    "clicksPrev": 791,
+    "positionPrev": 1.6
    },
    {
     "key": "bsale mexico",
-    "clicks": 165,
-    "impressions": 205,
-    "ctr": 80.49,
+    "clicks": 162,
+    "impressions": 1078,
+    "ctr": 15.03,
     "position": 1,
-    "clicksPrev": 176,
-    "positionPrev": 1
+    "clicksPrev": 164,
+    "positionPrev": 1.1
    },
    {
     "key": "negocios rentables 2026",
@@ -509,31 +501,13 @@
     "positionPrev": 1.2
    },
    {
-    "key": "autofacturador.bsale.com.mx",
-    "clicks": 44,
-    "impressions": 59,
-    "ctr": 74.58,
-    "position": 1,
-    "clicksPrev": 37,
-    "positionPrev": 1
-   },
-   {
-    "key": "bsale iniciar sesion",
-    "clicks": 31,
-    "impressions": 86,
-    "ctr": 36.05,
-    "position": 5.9,
-    "clicksPrev": 37,
-    "positionPrev": 5.9
-   },
-   {
     "key": "bsale punto de venta",
-    "clicks": 31,
-    "impressions": 38,
-    "ctr": 81.58,
-    "position": 1.2,
+    "clicks": 32,
+    "impressions": 246,
+    "ctr": 13.01,
+    "position": 1,
     "clicksPrev": 69,
-    "positionPrev": 1.2
+    "positionPrev": 1.1
    },
    {
     "key": "negocios rentables 2026 con poco dinero",
@@ -546,78 +520,96 @@
    },
    {
     "key": "b sale",
-    "clicks": 27,
-    "impressions": 40,
-    "ctr": 67.5,
-    "position": 7.2,
-    "clicksPrev": 24,
-    "positionPrev": 3.5
-   },
-   {
-    "key": "autofacturador",
-    "clicks": 25,
-    "impressions": 265,
-    "ctr": 9.43,
-    "position": 2.4,
-    "clicksPrev": 9,
-    "positionPrev": 3
-   },
-   {
-    "key": "catalogo de unidades de medida sat",
-    "clicks": 25,
-    "impressions": 204,
-    "ctr": 12.25,
-    "position": 2.6,
-    "clicksPrev": 32,
-    "positionPrev": 2.9
-   },
-   {
-    "key": "autofacturador bsale",
-    "clicks": 23,
-    "impressions": 27,
-    "ctr": 85.19,
-    "position": 3.3,
-    "clicksPrev": 31,
-    "positionPrev": 1
-   },
-   {
-    "key": "unidad de medida sat",
-    "clicks": 22,
-    "impressions": 1192,
-    "ctr": 1.85,
-    "position": 2.5,
-    "clicksPrev": 21,
-    "positionPrev": 2
+    "clicks": 26,
+    "impressions": 139,
+    "ctr": 18.71,
+    "position": 3.1,
+    "clicksPrev": 23,
+    "positionPrev": 1.7
    },
    {
     "key": "precios bsale",
     "clicks": 19,
-    "impressions": 21,
-    "ctr": 90.48,
-    "position": 1,
+    "impressions": 129,
+    "ctr": 14.73,
+    "position": 5.2,
     "clicksPrev": 13,
-    "positionPrev": 6.5
+    "positionPrev": 5.9
    },
    {
-    "key": "unidades de medida sat",
-    "clicks": 18,
-    "impressions": 416,
-    "ctr": 4.33,
-    "position": 2.3,
-    "clicksPrev": 14,
-    "positionPrev": 1.9
+    "key": "negocios mas rentables en mexico para 2026",
+    "clicks": 16,
+    "impressions": 139,
+    "ctr": 11.51,
+    "position": 1.1,
+    "clicksPrev": 21,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "besale",
+    "clicks": 13,
+    "impressions": 173,
+    "ctr": 7.51,
+    "position": 2,
+    "clicksPrev": 30,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "emprendimientos rentables 2026",
+    "clicks": 12,
+    "impressions": 102,
+    "ctr": 11.76,
+    "position": 1.2,
+    "clicksPrev": 29,
+    "positionPrev": 1.1
+   },
+   {
+    "key": "bsale login",
+    "clicks": 8,
+    "impressions": 4118,
+    "ctr": 0.19,
+    "position": 6.5,
+    "clicksPrev": 5,
+    "positionPrev": 6.1
+   },
+   {
+    "key": "bsales",
+    "clicks": 7,
+    "impressions": 17,
+    "ctr": 41.18,
+    "position": 2.2,
+    "clicksPrev": 16,
+    "positionPrev": 1.4
+   },
+   {
+    "key": "gestionar tu peluquería",
+    "clicks": 7,
+    "impressions": 21,
+    "ctr": 33.33,
+    "position": 5.9,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "negocio rentable 2026",
+    "clicks": 7,
+    "impressions": 170,
+    "ctr": 4.12,
+    "position": 1.6,
+    "clicksPrev": 42,
+    "positionPrev": 1.2
+   },
+   {
+    "key": "negocios rentables",
+    "clicks": 7,
+    "impressions": 864,
+    "ctr": 0.81,
+    "position": 7.1,
+    "clicksPrev": 1,
+    "positionPrev": 7.7
    }
   ],
   "topPages": [
-   {
-    "key": "https://login.bsale.com.mx/",
-    "clicks": 1401,
-    "impressions": 19919,
-    "ctr": 7.03,
-    "position": 6,
-    "clicksPrev": 1228,
-    "positionPrev": 6
-   },
    {
     "key": "https://www.bsale.com.mx/",
     "clicks": 1191,
@@ -635,24 +627,6 @@
     "position": 4.1,
     "clicksPrev": 945,
     "positionPrev": 3.9
-   },
-   {
-    "key": "https://ayuda.bsale.com.mx/support/solutions/articles/151000219761-c%C3%B3digos-de-unidad-de-medida-sat",
-    "clicks": 395,
-    "impressions": 79035,
-    "ctr": 0.5,
-    "position": 5.7,
-    "clicksPrev": 435,
-    "positionPrev": 5.9
-   },
-   {
-    "key": "https://autofacturador.bsale.com.mx/",
-    "clicks": 211,
-    "impressions": 817,
-    "ctr": 25.83,
-    "position": 3.5,
-    "clicksPrev": 168,
-    "positionPrev": 4
    },
    {
     "key": "https://www.bsale.com.mx/article/12-negocios-para-emprender-los-fines-de-semana-en-mexico",
@@ -727,15 +701,6 @@
     "positionPrev": 3.8
    },
    {
-    "key": "https://ayuda.bsale.com.mx/support/home",
-    "clicks": 20,
-    "impressions": 102,
-    "ctr": 19.61,
-    "position": 8.2,
-    "clicksPrev": 25,
-    "positionPrev": 4.4
-   },
-   {
     "key": "https://www.bsale.com.mx/article/farderos-que-significa-y-como-prevenir-robo-en-tienda",
     "clicks": 20,
     "impressions": 10887,
@@ -743,17 +708,62 @@
     "position": 5.6,
     "clicksPrev": 51,
     "positionPrev": 6.8
+   },
+   {
+    "key": "https://www.bsale.com.mx/article/que-negocio-poner-en-una-colonia",
+    "clicks": 20,
+    "impressions": 999,
+    "ctr": 2,
+    "position": 3.6,
+    "clicksPrev": 21,
+    "positionPrev": 3.9
+   },
+   {
+    "key": "https://www.bsale.com.mx/article/como-poner-un-negocio-de-celulares-y-accesorios-en-mexico",
+    "clicks": 19,
+    "impressions": 765,
+    "ctr": 2.48,
+    "position": 5.1,
+    "clicksPrev": 0,
+    "positionPrev": null
+   },
+   {
+    "key": "https://www.bsale.com.mx/article/negocio-de-productos-de-limpieza",
+    "clicks": 18,
+    "impressions": 1872,
+    "ctr": 0.96,
+    "position": 6.1,
+    "clicksPrev": 50,
+    "positionPrev": 5
+   },
+   {
+    "key": "https://www.bsale.com.mx/article/que-negocio-poner-en-un-local-pequeno",
+    "clicks": 18,
+    "impressions": 1527,
+    "ctr": 1.18,
+    "position": 6.5,
+    "clicksPrev": 31,
+    "positionPrev": 5.9
    }
   ],
   "opportunities": [
    {
     "key": "bsale login",
-    "clicks": 1142,
-    "impressions": 16922,
-    "ctr": 6.75,
-    "position": 6.4,
-    "clicksPrev": 986,
-    "positionPrev": 6.6
+    "clicks": 8,
+    "impressions": 4118,
+    "ctr": 0.19,
+    "position": 6.5,
+    "clicksPrev": 5,
+    "positionPrev": 6.1
+   },
+   {
+    "key": "como cancelar una factura en el sat",
+    "clicks": 0,
+    "impressions": 1697,
+    "ctr": 0,
+    "position": 9.1,
+    "clicksPrev": 0,
+    "positionPrev": 8.1
    },
    {
     "key": "concept store",
@@ -774,31 +784,13 @@
     "positionPrev": 7.8
    },
    {
-    "key": "e48 sat",
-    "clicks": 2,
-    "impressions": 879,
-    "ctr": 0.23,
-    "position": 7.3,
-    "clicksPrev": 1,
-    "positionPrev": 7.8
-   },
-   {
     "key": "negocios rentables",
     "clicks": 7,
     "impressions": 864,
     "ctr": 0.81,
     "position": 7.1,
     "clicksPrev": 1,
-    "positionPrev": 7.8
-   },
-   {
-    "key": "codigos sat",
-    "clicks": 2,
-    "impressions": 756,
-    "ctr": 0.26,
-    "position": 8.3,
-    "clicksPrev": 1,
-    "positionPrev": 9.1
+    "positionPrev": 7.7
    },
    {
     "key": "nota de venta",
@@ -810,31 +802,40 @@
     "positionPrev": null
    },
    {
-    "key": "e48 unidad de servicio",
-    "clicks": 3,
-    "impressions": 381,
-    "ctr": 0.79,
-    "position": 4.3,
-    "clicksPrev": 3,
-    "positionPrev": 5.2
-   },
-   {
-    "key": "clave sat pieza",
+    "key": "como sacar el precio de venta de un producto",
     "clicks": 1,
-    "impressions": 376,
-    "ctr": 0.27,
-    "position": 5.5,
-    "clicksPrev": 0,
-    "positionPrev": null
+    "impressions": 337,
+    "ctr": 0.3,
+    "position": 9.1,
+    "clicksPrev": 1,
+    "positionPrev": 9.4
    },
    {
-    "key": "clave de unidad e48",
+    "key": "como cancelar una factura en el portal del sat",
     "clicks": 0,
-    "impressions": 373,
+    "impressions": 293,
     "ctr": 0,
-    "position": 6,
+    "position": 8.3,
+    "clicksPrev": 0,
+    "positionPrev": 7.1
+   },
+   {
+    "key": "como cancelar una factura",
+    "clicks": 1,
+    "impressions": 280,
+    "ctr": 0.36,
+    "position": 5.1,
+    "clicksPrev": 0,
+    "positionPrev": 5.3
+   },
+   {
+    "key": "autofacturador.bsale.com.mx",
+    "clicks": 2,
+    "impressions": 278,
+    "ctr": 0.72,
+    "position": 5.8,
     "clicksPrev": 1,
-    "positionPrev": 7.9
+    "positionPrev": 5.9
    }
   ],
   "losers": [
@@ -850,13 +851,13 @@
    },
    {
     "key": "bsale punto de venta",
-    "clicks": 31,
-    "impressions": 38,
-    "ctr": 81.58,
-    "position": 1.2,
+    "clicks": 32,
+    "impressions": 246,
+    "ctr": 13.01,
+    "position": 1,
     "clicksPrev": 69,
-    "positionPrev": 1.2,
-    "delta": -38
+    "positionPrev": 1.1,
+    "delta": -37
    },
    {
     "key": "negocio rentable 2026",
@@ -871,11 +872,11 @@
    {
     "key": "besale",
     "clicks": 13,
-    "impressions": 40,
-    "ctr": 32.5,
-    "position": 8.1,
+    "impressions": 173,
+    "ctr": 7.51,
+    "position": 2,
     "clicksPrev": 30,
-    "positionPrev": 3,
+    "positionPrev": 1.1,
     "delta": -17
    },
    {
@@ -887,16 +888,6 @@
     "clicksPrev": 29,
     "positionPrev": 1.1,
     "delta": -17
-   },
-   {
-    "key": "clave de unidad sat",
-    "clicks": 4,
-    "impressions": 528,
-    "ctr": 0.76,
-    "position": 2.4,
-    "clicksPrev": 19,
-    "positionPrev": 2.3,
-    "delta": -15
    },
    {
     "key": "negocios rentables 2026 con poco dinero",
@@ -919,24 +910,34 @@
     "delta": -12
    },
    {
-    "key": "bsale mexico",
-    "clicks": 165,
-    "impressions": 205,
-    "ctr": 80.49,
-    "position": 1,
-    "clicksPrev": 176,
-    "positionPrev": 1,
-    "delta": -11
-   },
-   {
     "key": "bsales",
     "clicks": 7,
     "impressions": 17,
     "ctr": 41.18,
     "position": 2.2,
     "clicksPrev": 16,
-    "positionPrev": 4.7,
+    "positionPrev": 1.4,
     "delta": -9
+   },
+   {
+    "key": "negocios 2026",
+    "clicks": 3,
+    "impressions": 24,
+    "ctr": 12.5,
+    "position": 1.5,
+    "clicksPrev": 12,
+    "positionPrev": 1.2,
+    "delta": -9
+   },
+   {
+    "key": "10 negocios más rentables en méxico",
+    "clicks": 5,
+    "impressions": 230,
+    "ctr": 2.17,
+    "position": 3.4,
+    "clicksPrev": 13,
+    "positionPrev": 2.8,
+    "delta": -8
    }
   ],
   "pageLosers": [
@@ -959,16 +960,6 @@
     "clicksPrev": 53,
     "positionPrev": 7.7,
     "delta": -48
-   },
-   {
-    "key": "https://ayuda.bsale.com.mx/support/solutions/articles/151000219761-c%C3%B3digos-de-unidad-de-medida-sat",
-    "clicks": 395,
-    "impressions": 79035,
-    "ctr": 0.5,
-    "position": 5.7,
-    "clicksPrev": 435,
-    "positionPrev": 5.9,
-    "delta": -40
    },
    {
     "key": "https://www.bsale.com.mx/article/ferias-y-expos-en-mexico-para-emprendedores",
@@ -1039,6 +1030,16 @@
     "clicksPrev": 45,
     "positionPrev": 8.2,
     "delta": -22
+   },
+   {
+    "key": "https://www.bsale.com.mx/article/como-hacer-un-pitch-de-ventas-exitoso",
+    "clicks": 0,
+    "impressions": 317,
+    "ctr": 0,
+    "position": 15.4,
+    "clicksPrev": 20,
+    "positionPrev": 10.4,
+    "delta": -20
    }
   ]
  },
@@ -2527,46 +2528,11 @@
    "id": "img_no_alt|https://www.bsale.com.mx/article/vende-mas-con-estos-cinco-trucos-psicologicos"
   },
   {
-   "code": "sitemap_redirect",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/",
-   "id": "sitemap_redirect|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
-  },
-  {
-   "code": "canonical_missing",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "Sin <link rel=\"canonical\">",
-   "id": "canonical_missing|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
-  },
-  {
-   "code": "title_length",
+   "code": "img_no_alt",
    "severity": "baja",
    "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "Title de 17 caracteres: \"Recurso no Activo\"",
-   "id": "title_length|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
-  },
-  {
-   "code": "description_missing",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "Sin meta description",
-   "id": "description_missing|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
-  },
-  {
-   "code": "lang_missing",
-   "severity": "baja",
-   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "Sin atributo lang en <html>",
-   "id": "lang_missing|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
-  },
-  {
-   "code": "thin_content",
-   "severity": "baja",
-   "url": "https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile",
-   "detail": "Solo 15 palabras en el HTML inicial",
-   "id": "thin_content|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
+   "detail": "3 de 8 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/historias-de-exito-la-vinoteca-en-chile"
   },
   {
    "code": "img_no_alt",
@@ -2576,46 +2542,18 @@
    "id": "img_no_alt|https://www.bsale.com.mx/article/como-tener-el-control-del-inventario"
   },
   {
-   "code": "sitemap_redirect",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/",
-   "id": "sitemap_redirect|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
-  },
-  {
-   "code": "canonical_missing",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "Sin <link rel=\"canonical\">",
-   "id": "canonical_missing|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
-  },
-  {
    "code": "title_length",
    "severity": "baja",
    "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "Title de 17 caracteres: \"Recurso no Activo\"",
+   "detail": "Title de 83 caracteres: \"Quién es quién en el almacén. El encargado de control de inventarios | Bsale Mexico\"",
    "id": "title_length|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
   },
   {
-   "code": "description_missing",
-   "severity": "media",
-   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "Sin meta description",
-   "id": "description_missing|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
-  },
-  {
-   "code": "lang_missing",
+   "code": "img_no_alt",
    "severity": "baja",
    "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "Sin atributo lang en <html>",
-   "id": "lang_missing|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
-  },
-  {
-   "code": "thin_content",
-   "severity": "baja",
-   "url": "https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios",
-   "detail": "Solo 15 palabras en el HTML inicial",
-   "id": "thin_content|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
+   "detail": "5 de 10 imágenes sin atributo alt",
+   "id": "img_no_alt|https://www.bsale.com.mx/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios"
   },
   {
    "code": "title_length",
@@ -4062,15 +4000,8 @@
   {
    "code": "lab_score_low",
    "severity": "baja",
-   "url": "https://www.bsale.com.mx/sheet/facturaelectronica",
-   "detail": "Lighthouse mobile: 40/100 (laboratorio, referencial)",
-   "id": "lab_score_low|https://www.bsale.com.mx/sheet/facturaelectronica"
-  },
-  {
-   "code": "lab_score_low",
-   "severity": "baja",
    "url": "https://www.bsale.com.mx/sheet/tiendaonline-b",
-   "detail": "Lighthouse mobile: 33/100 (laboratorio, referencial)",
+   "detail": "Lighthouse mobile: 43/100 (laboratorio, referencial)",
    "id": "lab_score_low|https://www.bsale.com.mx/sheet/tiendaonline-b"
   }
  ]

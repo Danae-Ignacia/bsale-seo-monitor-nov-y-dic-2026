@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | Bsale Chile | 273 | 5 | 24 | 295 | 0 |
 | Bsale Perú | 272 | 5 | 14 | 310 | 0 |
-| Bsale México | 297 | 1 | 57 | 356 | 12 |
+| Bsale México | 297 | 1 | 51 | 352 | 0 |
 
 > Datos medidos automáticamente. Las causas y prioridades deben validarse antes de actuar.
 
@@ -12,7 +12,7 @@
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 273 | 274 | 272 | 2 | 0 | 59 | 351 ms | 5 | 24 | 295 |
+| 273 | 274 | 272 | 2 | 0 | 59 | 332 ms | 5 | 24 | 295 |
 
 ### Cambios desde 2026-12-22
 
@@ -135,10 +135,10 @@ Estacionalidad: el año pasado, 2025-12 tuvo -7 % de clics frente a 2025-11.
 |---|---|---|---|---|---|
 | `/` | 🟢 1862 ms | 🟢 171 ms | 🟢 0.00 | 96 | — |
 | `/sheet/precios` | 🟢 2384 ms | 🟠 213 ms | 🟢 0.00 | 100 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 76 | — |
-| `/sheet/facturaelectronica` | — | — | — | 91 | — |
-| `/sheet/boletaelectronica` | — | — | — | 90 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 75 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 58 | — |
+| `/sheet/facturaelectronica` | — | — | — | 76 | — |
+| `/sheet/boletaelectronica` | — | — | — | 91 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 70 | — |
 | `/sheet/tiendaonline-b` | — | — | — | 90 | — |
 
 Origen completo (usuarios reales): LCP 🟠 2557 ms · INP 🟠 203 ms · CLS 🟢 0.00
@@ -373,7 +373,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 272 | 273 | 269 | 4 | 0 | 106 | 313 ms | 5 | 14 | 310 |
+| 272 | 273 | 269 | 4 | 0 | 106 | 258 ms | 5 | 14 | 310 |
 
 ### Cambios desde 2026-12-22
 
@@ -498,13 +498,13 @@ Estacionalidad: el año pasado, 2025-12 tuvo -21 % de clics frente a 2025-11.
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 1797 ms | 🟢 197 ms | 🟢 0.00 | 96 | — |
-| `/sheet/precios` | 🟢 1821 ms | — | 🟢 0.00 | 99 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 68 | — |
-| `/sheet/facturaelectronica` | — | — | — | 53 | — |
+| `/` | 🟢 1797 ms | 🟢 197 ms | 🟢 0.00 | 98 | — |
+| `/sheet/precios` | 🟢 1821 ms | — | 🟢 0.00 | 100 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 82 | — |
+| `/sheet/facturaelectronica` | — | — | — | 66 | — |
 | `/sheet/softwaredeventa` | — | — | — | 100 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 58 | — |
-| `/sheet/tiendaonline-b` | — | — | — | 40 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 70 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 39 | — |
 
 Origen completo (usuarios reales): LCP 🟢 1898 ms · INP 🟢 196 ms · CLS 🟢 0.00
 
@@ -702,7 +702,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 <details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 1</summary>
 
-- `/sheet/tiendaonline-b` — Lighthouse mobile: 40/100 (laboratorio, referencial)
+- `/sheet/tiendaonline-b` — Lighthouse mobile: 39/100 (laboratorio, referencial)
 
 </details>
 
@@ -710,33 +710,16 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 | URLs en sitemap | Auditadas | 200 OK | Errores | Redirecciones | Con JSON-LD | Resp. media | 🔴 | 🟠 | ⚪ |
 |---|---|---|---|---|---|---|---|---|---|
-| 297 | 297 | 297 | 0 | 2 | 123 | 343 ms | 1 | 57 | 356 |
+| 297 | 297 | 297 | 0 | 0 | 123 | 297 ms | 1 | 51 | 352 |
 
 ### Cambios desde 2026-12-22
 
 - URLs en sitemap: 297 → 297
-- Problemas nuevos: **12** · Resueltos: **3**
-
-**Nuevos**
-
-- 🟠 URL del sitemap que redirige: `/article/historias-de-exito-la-vinoteca-en-chile` — URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/
-- 🟠 Sin canonical: `/article/historias-de-exito-la-vinoteca-en-chile` — Sin <link rel="canonical">
-- 🟠 Sin meta description: `/article/historias-de-exito-la-vinoteca-en-chile` — Sin meta description
-- 🟠 URL del sitemap que redirige: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/
-- 🟠 Sin canonical: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin <link rel="canonical">
-- 🟠 Sin meta description: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin meta description
-- ⚪ Title muy corto o muy largo: `/article/historias-de-exito-la-vinoteca-en-chile` — Title de 17 caracteres: "Recurso no Activo"
-- ⚪ Sin lang en <html>: `/article/historias-de-exito-la-vinoteca-en-chile` — Sin atributo lang en <html>
-- ⚪ Poco texto en el HTML inicial: `/article/historias-de-exito-la-vinoteca-en-chile` — Solo 15 palabras en el HTML inicial
-- ⚪ Sin lang en <html>: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin atributo lang en <html>
-- ⚪ Poco texto en el HTML inicial: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Solo 15 palabras en el HTML inicial
-- ⚪ Puntaje Lighthouse bajo: `/sheet/facturaelectronica` — Lighthouse mobile: 40/100 (laboratorio, referencial)
+- Problemas nuevos: **0** · Resueltos: **1**
 
 **Resueltos**
 
 - ✅ Imágenes sin width/height: `/`
-- ✅ Imágenes sin alt: `/article/historias-de-exito-la-vinoteca-en-chile`
-- ✅ Imágenes sin alt: `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios`
 
 **Variaciones de Core Web Vitals ≥ 10 %**
 
@@ -744,93 +727,93 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 ### Search Console — últimos 28 días
 
-Propiedad `sc-domain:bsale.com.mx` · 2026-11-23 a 2026-12-20, comparado con los 28 días anteriores.
+Propiedad `sc-domain:bsale.com.mx` (solo páginas de https://www.bsale.com.mx; sin login, ayuda ni otros subdominios) · 2026-11-23 a 2026-12-20, comparado con los 28 días anteriores.
 
 | Clics | Impresiones | CTR | Posición media |
 |---|---|---|---|
-| 4.640 (-12 %) | 257.109 (-20 %) | 1.8 % (antes 1.65 %) | 8.4 (empeoró 0.8) |
+| 2.450 (-25 %) | 153.015 (-34 %) | 1.6 % (antes 1.42 %) | 9.7 (empeoró 1.7) |
 
 **Comparado con el año anterior** (mismos días de la semana, 364 días antes)
 
 | Período | Clics | Clics año anterior | Variación | Impresiones vs año anterior | Posición (año anterior) |
 |---|---|---|---|---|---|
-| 28 días (2025-11-24 a 2025-12-21 el año pasado) | 4.640 | 5.591 | -17 % | -14 % | 8.4 (7.4) |
-| Última semana | 1.053 | 1.323 | -20 % | -22 % | 8.4 (7.6) |
-| 28 días, solo marca (aprox.) | 2.574 | 1.899 | +36 % | | |
-| 28 días, sin marca (aprox.) | 2.066 | 3.692 | -44 % | | |
+| 28 días (2025-11-24 a 2025-12-21 el año pasado) | 2.450 | 1.598 | +53 % | -6 % | 9.7 (7.9) |
+| Última semana | 541 | 371 | +46 % | -14 % | 9.8 (8.3) |
+| 28 días, solo marca (aprox.) | 1.131 | 797 | +42 % | | |
+| 28 días, sin marca (aprox.) | 1.319 | 801 | +65 % | | |
 
 **Clics por mes y mismo mes del año anterior**
 
 | Mes | Clics | Año anterior | Variación | Cambio vs mes previo |
 |---|---|---|---|---|
-| 2026-07 | 4.707 | — | — | +1 % |
-| 2026-08 | 4.680 | — | — | -1 % |
-| 2026-09 | 5.837 | 7.469 | -22 % | +25 % |
-| 2026-10 | 5.918 | 7.762 | -24 % | +1 % |
-| 2026-11 | 5.413 | 6.055 | -11 % | -9 % |
-| 2026-12 (parcial) | 3.175 | 5.673 | — | — |
+| 2026-07 | 1.824 | — | — | +2 % |
+| 2026-08 | 2.311 | — | — | +27 % |
+| 2026-09 | 3.766 | 2.813 | +34 % | +63 % |
+| 2026-10 | 3.796 | 2.885 | +32 % | +1 % |
+| 2026-11 | 3.254 | 1.992 | +63 % | -14 % |
+| 2026-12 (parcial) | 1.662 | 1.559 | — | — |
 
-Estacionalidad: el año pasado, 2025-12 tuvo -6 % de clics frente a 2025-11.
+Estacionalidad: el año pasado, 2025-12 tuvo -22 % de clics frente a 2025-11.
 
 **Consultas con más clics**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale login | 1.142 | +156 | 16.922 | 6.75 % | 6.4 (antes 6.6) |
-| bsale | 995 | +55 | 2.414 | 41.22 % | 3.5 (antes 3.9) |
-| bsale mexico | 165 | -11 | 205 | 80.49 % | 1 (antes 1) |
+| bsale | 822 | +31 | 8.116 | 10.13 % | 1.6 (antes 1.6) |
+| bsale mexico | 162 | -2 | 1.078 | 15.03 % | 1 (antes 1.1) |
 | negocios rentables 2026 | 114 | -115 | 953 | 11.96 % | 1.5 (antes 1.2) |
-| autofacturador.bsale.com.mx | 44 | +7 | 59 | 74.58 % | 1 (antes 1) |
-| bsale iniciar sesion | 31 | -6 | 86 | 36.05 % | 5.9 (antes 5.9) |
-| bsale punto de venta | 31 | -38 | 38 | 81.58 % | 1.2 (antes 1.2) |
+| bsale punto de venta | 32 | -37 | 246 | 13.01 % | 1 (antes 1.1) |
 | negocios rentables 2026 con poco dinero | 28 | -12 | 305 | 9.18 % | 1.6 (antes 1.4) |
-| b sale | 27 | +3 | 40 | 67.5 % | 7.2 (antes 3.5) |
-| autofacturador | 25 | +16 | 265 | 9.43 % | 2.4 (antes 3) |
+| b sale | 26 | +3 | 139 | 18.71 % | 3.1 (antes 1.7) |
+| precios bsale | 19 | +6 | 129 | 14.73 % | 5.2 (antes 5.9) |
+| negocios mas rentables en mexico para 2026 | 16 | -5 | 139 | 11.51 % | 1.1 (antes 1.1) |
+| besale | 13 | -17 | 173 | 7.51 % | 2 (antes 1.1) |
+| emprendimientos rentables 2026 | 12 | -17 | 102 | 11.76 % | 1.2 (antes 1.1) |
 
 **Oportunidades: muchas impresiones en posiciones 4–15**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| bsale login | 1.142 | +156 | 16.922 | 6.75 % | 6.4 (antes 6.6) |
+| bsale login | 8 | +3 | 4.118 | 0.19 % | 6.5 (antes 6.1) |
+| como cancelar una factura en el sat | 0 | +0 | 1.697 | 0 % | 9.1 (antes 8.1) |
 | concept store | 4 | +2 | 973 | 0.41 % | 6.6 (antes 6.4) |
 | abarrotes | 0 | +0 | 945 | 0 % | 10.4 (antes 7.8) |
-| e48 sat | 2 | +1 | 879 | 0.23 % | 7.3 (antes 7.8) |
-| negocios rentables | 7 | +6 | 864 | 0.81 % | 7.1 (antes 7.8) |
-| codigos sat | 2 | +1 | 756 | 0.26 % | 8.3 (antes 9.1) |
+| negocios rentables | 7 | +6 | 864 | 0.81 % | 7.1 (antes 7.7) |
 | nota de venta | 1 | +1 | 429 | 0.23 % | 9.3 |
-| e48 unidad de servicio | 3 | +0 | 381 | 0.79 % | 4.3 (antes 5.2) |
-| clave sat pieza | 1 | +1 | 376 | 0.27 % | 5.5 |
-| clave de unidad e48 | 0 | -1 | 373 | 0 % | 6 (antes 7.9) |
+| como sacar el precio de venta de un producto | 1 | +0 | 337 | 0.3 % | 9.1 (antes 9.4) |
+| como cancelar una factura en el portal del sat | 0 | +0 | 293 | 0 % | 8.3 (antes 7.1) |
+| como cancelar una factura | 1 | +1 | 280 | 0.36 % | 5.1 (antes 5.3) |
+| autofacturador.bsale.com.mx | 2 | +1 | 278 | 0.72 % | 5.8 (antes 5.9) |
 
 **Consultas que más clics perdieron**
 
 | Consulta | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
 | negocios rentables 2026 | 114 | -115 | 953 | 11.96 % | 1.5 (antes 1.2) |
-| bsale punto de venta | 31 | -38 | 38 | 81.58 % | 1.2 (antes 1.2) |
+| bsale punto de venta | 32 | -37 | 246 | 13.01 % | 1 (antes 1.1) |
 | negocio rentable 2026 | 7 | -35 | 170 | 4.12 % | 1.6 (antes 1.2) |
-| besale | 13 | -17 | 40 | 32.5 % | 8.1 (antes 3) |
+| besale | 13 | -17 | 173 | 7.51 % | 2 (antes 1.1) |
 | emprendimientos rentables 2026 | 12 | -17 | 102 | 11.76 % | 1.2 (antes 1.1) |
-| clave de unidad sat | 4 | -15 | 528 | 0.76 % | 2.4 (antes 2.3) |
 | negocios rentables 2026 con poco dinero | 28 | -12 | 305 | 9.18 % | 1.6 (antes 1.4) |
 | negocios más rentables en méxico 2026 | 3 | -12 | 20 | 15 % | 1.3 (antes 1.2) |
-| bsale mexico | 165 | -11 | 205 | 80.49 % | 1 (antes 1) |
-| bsales | 7 | -9 | 17 | 41.18 % | 2.2 (antes 4.7) |
+| bsales | 7 | -9 | 17 | 41.18 % | 2.2 (antes 1.4) |
+| negocios 2026 | 3 | -9 | 24 | 12.5 % | 1.5 (antes 1.2) |
+| 10 negocios más rentables en méxico | 5 | -8 | 230 | 2.17 % | 3.4 (antes 2.8) |
 
 **Páginas con más clics**
 
 | Página | Clics | Δ clics | Impresiones | CTR | Posición |
 |---|---|---|---|---|---|
-| https://login.bsale.com.mx/ | 1.401 | +173 | 19.919 | 7.03 % | 6 (antes 6) |
 | / | 1.191 | +26 | 5.003 | 23.81 % | 5.1 (antes 4.2) |
 | /article/10-negocios-rentables-en-mexico-para-2026 | 483 | -462 | 11.100 | 4.35 % | 4.1 (antes 3.9) |
-| https://ayuda.bsale.com.mx/support/solutions/articles/151000219761-c%C3%B3digos-de-unidad- | 395 | -40 | 79.035 | 0.5 % | 5.7 (antes 5.9) |
-| https://autofacturador.bsale.com.mx/ | 211 | +43 | 817 | 25.83 % | 3.5 (antes 4) |
 | /article/12-negocios-para-emprender-los-fines-de-semana-en-mexico | 73 | +45 | 2.465 | 2.96 % | 4.5 (antes 3.7) |
 | /article/como-calcular-el-precio-de-un-producto-para-vender | 57 | -24 | 16.913 | 0.34 % | 7.9 (antes 7.4) |
 | /article/como-abrir-una-licoreria-en-mexico-requisitos-y-pasos | 45 | +8 | 5.824 | 0.77 % | 7.4 (antes 6.7) |
 | /article/que-vender-en-una-ferreteria-o-tlapaleria | 43 | -7 | 5.301 | 0.81 % | 6.1 (antes 5.1) |
 | /article/como-poner-una-tienda-de-mascotas-en-mexico-guia | 41 | +41 | 1.975 | 2.08 % | 5.2 |
+| /sheet/precios | 35 | -6 | 2.041 | 1.71 % | 1.3 (antes 1.2) |
+| /article/los-5-mejores-software-para-hacer-cotizaciones | 23 | -22 | 2.338 | 0.98 % | 9.9 (antes 8.2) |
+| /article/como-poner-una-tienda-de-articulos-deportivos | 22 | -4 | 946 | 2.33 % | 4.8 (antes 3.8) |
 
 **Páginas que más clics perdieron**
 
@@ -838,7 +821,6 @@ Estacionalidad: el año pasado, 2025-12 tuvo -6 % de clics frente a 2025-11.
 |---|---|---|---|---|---|
 | /article/10-negocios-rentables-en-mexico-para-2026 | 483 | -462 | 11.100 | 4.35 % | 4.1 (antes 3.9) |
 | /article/almacen-registros-de-entradas-y-salidas | 5 | -48 | 1.324 | 0.38 % | 10 (antes 7.7) |
-| https://ayuda.bsale.com.mx/support/solutions/articles/151000219761-c%C3%B3digos-de-unidad- | 395 | -40 | 79.035 | 0.5 % | 5.7 (antes 5.9) |
 | /article/ferias-y-expos-en-mexico-para-emprendedores | 17 | -39 | 1.246 | 1.36 % | 16.4 (antes 9) |
 | /article/negocio-de-productos-de-limpieza | 18 | -32 | 1.872 | 0.96 % | 6.1 (antes 5) |
 | /article/farderos-que-significa-y-como-prevenir-robo-en-tienda | 20 | -31 | 10.887 | 0.18 % | 5.6 (antes 6.8) |
@@ -846,6 +828,7 @@ Estacionalidad: el año pasado, 2025-12 tuvo -6 % de clics frente a 2025-11.
 | /article/como-calcular-el-precio-de-un-producto-para-vender | 57 | -24 | 16.913 | 0.34 % | 7.9 (antes 7.4) |
 | /article/como-cancelar-una-factura-electronica-cfdi | 10 | -23 | 7.993 | 0.13 % | 8.4 (antes 7.6) |
 | /article/los-5-mejores-software-para-hacer-cotizaciones | 23 | -22 | 2.338 | 0.98 % | 9.9 (antes 8.2) |
+| /article/como-hacer-un-pitch-de-ventas-exitoso | 0 | -20 | 317 | 0 % | 15.4 (antes 10.4) |
 
 ### Rastreo para buscadores e IA
 
@@ -856,13 +839,13 @@ Estacionalidad: el año pasado, 2025-12 tuvo -6 % de clics frente a 2025-11.
 
 | Página | LCP campo | INP campo | CLS campo | Lighthouse | Elemento LCP |
 |---|---|---|---|---|---|
-| `/` | 🟢 1881 ms | 🟢 146 ms | 🟢 0.02 | 91 | — |
-| `/sheet/precios` | — | — | — | 91 | — |
-| `/sheet/plan-punto-venta` | — | — | — | 55 | — |
-| `/sheet/facturaelectronica` | — | — | — | 40 | — |
-| `/sheet/softwaredeventa` | — | — | — | 67 | — |
-| `/sheet/sistemadeinventario` | — | — | — | 75 | — |
-| `/sheet/tiendaonline-b` | — | — | — | 33 | — |
+| `/` | 🟢 1881 ms | 🟢 146 ms | 🟢 0.02 | 90 | — |
+| `/sheet/precios` | — | — | — | 92 | — |
+| `/sheet/plan-punto-venta` | — | — | — | 66 | — |
+| `/sheet/facturaelectronica` | — | — | — | 56 | — |
+| `/sheet/softwaredeventa` | — | — | — | 58 | — |
+| `/sheet/sistemadeinventario` | — | — | — | 87 | — |
+| `/sheet/tiendaonline-b` | — | — | — | 43 | — |
 
 Origen completo (usuarios reales): LCP 🟢 1948 ms · INP 🟢 147 ms · CLS 🟢 0.00
 
@@ -888,25 +871,6 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>🟠 <b>Poco texto en el HTML inicial</b> — 14</summary>
-
-- `/sheet/sistemadeinventario` — Solo 73 palabras en el HTML inicial
-- `/sheet/boletaelectronica` — Solo 73 palabras en el HTML inicial
-- `/sheet/lectordecodigo` — Solo 73 palabras en el HTML inicial
-- `/sheet/login-pruebas` — Solo 23 palabras en el HTML inicial
-- `/sheet/articulos` — Solo 0 palabras en el HTML inicial
-- `/article/historias-de-exito-la-vinoteca-en-chile` — Solo 15 palabras en el HTML inicial
-- `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Solo 15 palabras en el HTML inicial
-- `/product/test-certificacion-no-comprar` — Solo 172 palabras en el HTML inicial
-- `/product/cambio-de-rfc` — Solo 245 palabras en el HTML inicial
-- `/product/almacen-adicional` — Solo 191 palabras en el HTML inicial
-- `/product/pack-de-10-rollos-termicos-de-80mmx70mm` — Solo 236 palabras en el HTML inicial
-- `/product/implementacion-inventario` — Solo 232 palabras en el HTML inicial
-- `/product/pack-de-10-rollos-termicos-de-57mm-x-40mm` — Solo 240 palabras en el HTML inicial
-- `/product/bolsa-de-1000-mensajes-de-cobranza-por-sms` — Solo 192 palabras en el HTML inicial
-
-</details>
-
 <details><summary>🟠 <b>Enlace de llms.txt con redirección</b> — 13</summary>
 
 - `https://www.bsale.mx/` — Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/. Conviene enlazar la URL final.
@@ -922,6 +886,23 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `https://www.bsale.mx/blog` — Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/blog. Conviene enlazar la URL final.
 - `https://www.bsale.mx/sheet/nosotros` — Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/nosotros. Conviene enlazar la URL final.
 - `https://www.bsale.mx/sheet/centro-ayuda` — Enlace de llms.txt redirige (301) a https://www.bsale.com.mx/sheet/centro-ayuda. Conviene enlazar la URL final.
+
+</details>
+
+<details><summary>🟠 <b>Poco texto en el HTML inicial</b> — 12</summary>
+
+- `/sheet/sistemadeinventario` — Solo 73 palabras en el HTML inicial
+- `/sheet/boletaelectronica` — Solo 73 palabras en el HTML inicial
+- `/sheet/lectordecodigo` — Solo 73 palabras en el HTML inicial
+- `/sheet/login-pruebas` — Solo 23 palabras en el HTML inicial
+- `/sheet/articulos` — Solo 0 palabras en el HTML inicial
+- `/product/test-certificacion-no-comprar` — Solo 172 palabras en el HTML inicial
+- `/product/cambio-de-rfc` — Solo 245 palabras en el HTML inicial
+- `/product/almacen-adicional` — Solo 191 palabras en el HTML inicial
+- `/product/pack-de-10-rollos-termicos-de-80mmx70mm` — Solo 236 palabras en el HTML inicial
+- `/product/implementacion-inventario` — Solo 232 palabras en el HTML inicial
+- `/product/pack-de-10-rollos-termicos-de-57mm-x-40mm` — Solo 240 palabras en el HTML inicial
+- `/product/bolsa-de-1000-mensajes-de-cobranza-por-sms` — Solo 192 palabras en el HTML inicial
 
 </details>
 
@@ -974,29 +955,18 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>🟠 <b>Sin meta description</b> — 5</summary>
+<details><summary>🟠 <b>Sin meta description</b> — 3</summary>
 
 - `/sheet/articulos` — Sin meta description
-- `/article/historias-de-exito-la-vinoteca-en-chile` — Sin meta description
-- `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin meta description
 - `/product/activacion-modulo-pos` — Sin meta description
 - `/product/cambio-de-plantilla-ecommerce` — Sin meta description
 
 </details>
 
-<details><summary>🟠 <b>Sin canonical</b> — 4</summary>
+<details><summary>🟠 <b>Sin canonical</b> — 2</summary>
 
 - `/sheet/login-pruebas` — Sin <link rel="canonical">
 - `/sheet/articulos` — Sin <link rel="canonical">
-- `/article/historias-de-exito-la-vinoteca-en-chile` — Sin <link rel="canonical">
-- `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin <link rel="canonical">
-
-</details>
-
-<details><summary>🟠 <b>URL del sitemap que redirige</b> — 2</summary>
-
-- `/article/historias-de-exito-la-vinoteca-en-chile` — URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/
-- `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — URL del sitemap redirige (302) a https://www.bsale.com.mx/alert/not_access_resource/
 
 </details>
 
@@ -1013,7 +983,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>⚪ <b>Imágenes sin alt</b> — 175</summary>
+<details><summary>⚪ <b>Imágenes sin alt</b> — 177</summary>
 
 - `/sheet/facturaelectronica` — 7 de 10 imágenes sin atributo alt
 - `/sheet/softwaredeventa` — 3 de 10 imágenes sin atributo alt
@@ -1040,11 +1010,11 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/como-empezar-un-emprendimiento-con-menos-de-10-000-pesos` — 6 de 13 imágenes sin atributo alt
 - `/article/sabes-si-tu-negocio-es-exitoso-cuando-se-considera-que-un-negocio-es-exitoso` — 4 de 11 imágenes sin atributo alt
 - `/article/tienes-una-pyme-esto-es-lo-que-tienes-que-saber-acerca-de-tu-pago-de-impuestos` — 4 de 11 imágenes sin atributo alt
-- … y 150 más (ver data/2026-12-23/mx.json)
+- … y 152 más (ver data/2026-12-23/mx.json)
 
 </details>
 
-<details><summary>⚪ <b>Title muy corto o muy largo</b> — 145</summary>
+<details><summary>⚪ <b>Title muy corto o muy largo</b> — 144</summary>
 
 - `/sheet/softwaredeventa` — Title de 66 caracteres: "Software de Venta para Pymes - Ahorra tiempo y modernízate | Bsale"
 - `/sheet/controldeinventario-b` — Title de 67 caracteres: "Control de Inventario en Línea - Ahorra tiempo, modernízate | Bsale"
@@ -1071,7 +1041,7 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 - `/article/top-ten-de-podcast-para-emprender-tu-propio-negocio` — Title de 66 caracteres: "Top ten de podcast para emprender tu propio negocio | Bsale Mexico"
 - `/article/las-mermas-por-robo-o-extravio-pueden-quebrar-tu-negocio` — Title de 71 caracteres: "Las mermas por robo o extravío pueden quebrar tu negocio | Bsale Mexico"
 - `/article/incentivos-para-los-empleados-forma-el-mejor-equipo` — Title de 67 caracteres: "Incentivos para los empleados, forma el mejor equipo | Bsale Mexico"
-- … y 120 más (ver data/2026-12-23/mx.json)
+- … y 119 más (ver data/2026-12-23/mx.json)
 
 </details>
 
@@ -1108,17 +1078,14 @@ _"—" en datos de campo = la URL no tiene tráfico suficiente en CrUX._
 
 </details>
 
-<details><summary>⚪ <b>Sin lang en <html></b> — 3</summary>
+<details><summary>⚪ <b>Sin lang en <html></b> — 1</summary>
 
 - `/sheet/articulos` — Sin atributo lang en <html>
-- `/article/historias-de-exito-la-vinoteca-en-chile` — Sin atributo lang en <html>
-- `/article/quien-es-quien-en-el-almacen-el-encargado-de-control-de-inventarios` — Sin atributo lang en <html>
 
 </details>
 
-<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 2</summary>
+<details><summary>⚪ <b>Puntaje Lighthouse bajo</b> — 1</summary>
 
-- `/sheet/facturaelectronica` — Lighthouse mobile: 40/100 (laboratorio, referencial)
-- `/sheet/tiendaonline-b` — Lighthouse mobile: 33/100 (laboratorio, referencial)
+- `/sheet/tiendaonline-b` — Lighthouse mobile: 43/100 (laboratorio, referencial)
 
 </details>

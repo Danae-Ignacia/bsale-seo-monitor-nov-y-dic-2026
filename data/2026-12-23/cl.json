@@ -12,7 +12,7 @@
   "errors4xx5xx": 2,
   "redirects": 0,
   "withJsonLd": 59,
-  "avgResponseMs": 351,
+  "avgResponseMs": 332,
   "issuesBySeverity": {
    "alta": 5,
    "media": 24,
@@ -94,9 +94,9 @@
    "strategy": "mobile",
    "score": 96,
    "lab": {
-    "LCP": 2804.003042719781,
+    "LCP": 2785.5034583716597,
     "CLS": 0.002565932630264276,
-    "TBT": 22
+    "TBT": 0
    },
    "fieldPage": {
     "category": "AVERAGE",
@@ -135,9 +135,9 @@
    "strategy": "mobile",
    "score": 100,
    "lab": {
-    "LCP": 949.0038534452597,
-    "CLS": 0.003049757681109696,
-    "TBT": 2.5
+    "LCP": 930.0039475768672,
+    "CLS": 0.004141352430987238,
+    "TBT": 0
    },
    "fieldPage": {
     "category": "SLOW",
@@ -174,11 +174,11 @@
   {
    "url": "https://www.bsale.cl/sheet/plan-punto-venta",
    "strategy": "mobile",
-   "score": 76,
+   "score": 58,
    "lab": {
-    "LCP": 3463.146178485238,
-    "CLS": 0.2350191658287212,
-    "TBT": 139
+    "LCP": 6232.505882221354,
+    "CLS": 0.26889899247194005,
+    "TBT": 227
    },
    "fieldPage": null,
    "fieldOrigin": {
@@ -201,10 +201,10 @@
   {
    "url": "https://www.bsale.cl/sheet/facturaelectronica",
    "strategy": "mobile",
-   "score": 91,
+   "score": 76,
    "lab": {
-    "LCP": 2962.0817135655698,
-    "CLS": 0.08966488713369522,
+    "LCP": 2935.8428490494157,
+    "CLS": 0.3480986610069332,
     "TBT": 0
    },
    "fieldPage": null,
@@ -228,10 +228,10 @@
   {
    "url": "https://www.bsale.cl/sheet/boletaelectronica",
    "strategy": "mobile",
-   "score": 90,
+   "score": 91,
    "lab": {
-    "LCP": 3083.6248130650847,
-    "CLS": 0.08966488713369522,
+    "LCP": 3107.165864718384,
+    "CLS": 0.04448433663699621,
     "TBT": 0
    },
    "fieldPage": null,
@@ -255,10 +255,10 @@
   {
    "url": "https://www.bsale.cl/sheet/sistemadeinventario",
    "strategy": "mobile",
-   "score": 75,
+   "score": 70,
    "lab": {
-    "LCP": 5633.884759056029,
-    "CLS": 0.10348344002907936,
+    "LCP": 6176.225162900593,
+    "CLS": 0.1484830076482457,
     "TBT": 0
    },
    "fieldPage": null,
@@ -284,7 +284,7 @@
    "strategy": "mobile",
    "score": 90,
    "lab": {
-    "LCP": 3235.6843473963954,
+    "LCP": 3231.752406055449,
     "CLS": 0.07773179651247769,
     "TBT": 0
    },
@@ -309,6 +309,7 @@
  ],
  "gsc": {
   "property": "https://www.bsale.cl/",
+  "filteredTo": null,
   "period": {
    "startDate": "2026-11-23",
    "endDate": "2026-12-20"
